@@ -1,0 +1,112 @@
+{
+  "experiment": "E20 -- the deployed classifier evaluated on the target",
+  "nonce": 786566040,
+  "manifest_sha256": "3ece7ac5368e45f104e6090f96cc3bb0201ab533c1d74acbea53b8b6a3cbe282",
+  "n_inferences": 66,
+  "n_unique_rows": 65,
+  "arms": {
+    "B_ceiling": 5,
+    "B_edge": 5,
+    "B_gap": 5,
+    "M_miss": 14,
+    "U_unbiased": 36,
+    "A_anchor": 1
+  },
+  "bit_exact": {
+    "k": 66,
+    "n": 66,
+    "all": true,
+    "note": "device int8 output == host BUILTIN_REF int8 output"
+  },
+  "distinct_input_hashes": 65,
+  "anchor_repeat_matches": true,
+  "latency_ms": {
+    "min": 93687,
+    "median": 93688,
+    "max": 93689,
+    "e8_median": 94326
+  },
+  "integrity_problems": [],
+  "unbiased_delta_0.30": {
+    "on_target": {
+      "TP": 17,
+      "FN": 1,
+      "FP": 0,
+      "TN": 18,
+      "n": 36,
+      "accuracy": 0.9722222222222222,
+      "recall": 0.9444444444444444,
+      "n_pos": 18,
+      "n_neg": 18
+    },
+    "checkpoint_same_images": {
+      "TP": 17,
+      "FN": 1,
+      "FP": 0,
+      "TN": 18,
+      "n": 36,
+      "accuracy": 0.9722222222222222,
+      "recall": 0.9444444444444444,
+      "n_pos": 18,
+      "n_neg": 18
+    },
+    "accuracy_ci95": [
+      0.8547107352531467,
+      0.9992969747940952
+    ],
+    "accuracy_lower_one_sided_95": 0.8748837951609477,
+    "recall_ci95": [
+      0.7270564003266314,
+      0.9985944438326306
+    ],
+    "recall_lower_one_sided_95": 0.7623390849253602
+  },
+  "unbiased_delta_0.50": {
+    "on_target": {
+      "TP": 17,
+      "FN": 1,
+      "FP": 0,
+      "TN": 18,
+      "n": 36,
+      "accuracy": 0.9722222222222222,
+      "recall": 0.9444444444444444,
+      "n_pos": 18,
+      "n_neg": 18
+    },
+    "checkpoint_same_images": {
+      "TP": 17,
+      "FN": 1,
+      "FP": 0,
+      "TN": 18,
+      "n": 36,
+      "accuracy": 0.9722222222222222,
+      "recall": 0.9444444444444444,
+      "n_pos": 18,
+      "n_neg": 18
+    },
+    "accuracy_ci95": [
+      0.8547107352531467,
+      0.9992969747940952
+    ],
+    "accuracy_lower_one_sided_95": 0.8748837951609477,
+    "recall_ci95": [
+      0.7270564003266314,
+      0.9985944438326306
+    ],
+    "recall_lower_one_sided_95": 0.7623390849253602
+  },
+  "arm_M": {
+    "n": 14,
+    "reproduced_on_target": 14,
+    "delta": 0.3,
+    "meaning": "rows the checkpoint calls positive and the deployed artifact does not; counted from the board's own output"
+  },
+  "arm_B": {
+    "n_ceiling": 5,
+    "max_out_int8_on_target": 127,
+    "max_score_on_target": 0.99609375,
+    "delta_050_accept_threshold": 0.998244,
+    "accept_region_reachable": false,
+    "distinct_scores_on_target": 22
+  }
+}

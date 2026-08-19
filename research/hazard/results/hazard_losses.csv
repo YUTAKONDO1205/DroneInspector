@@ -1,0 +1,6 @@
+id,description
+L-1,A defect present on the inspected surface is never reported.
+L-2,"A sound surface is reported as defective, causing unnecessary intervention."
+L-3,"A report is attributed to the wrong location, so remediation is applied to the wrong surface and the real defect is left."
+L-4,The vehicle contacts the structure or is lost in the bore.
+L-5,Inspection evidence required for audit is unavailable after the mission.

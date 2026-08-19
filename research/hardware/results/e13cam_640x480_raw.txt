@@ -1,0 +1,54 @@
+﻿#E13CAM_BEGIN
+cycles=30
+w=640
+h=480
+camera_begin=0
+still_format=0
+CAMREC c=0 jpeg_bytes=22944 stored_bytes=22944 hash=5DD09B1 ok=1 fk=0 us_write=183865 us_read=54137
+CAMREC c=1 jpeg_bytes=21952 stored_bytes=21952 hash=8C909F5 ok=1 fk=0 us_write=181882 us_read=53710
+CAMREC c=2 jpeg_bytes=22016 stored_bytes=22016 hash=A6C7D45A ok=1 fk=0 us_write=182431 us_read=53710
+CAMREC c=3 jpeg_bytes=22048 stored_bytes=22048 hash=7AA0CF36 ok=1 fk=0 us_write=181534 us_read=53710
+CAMREC c=4 jpeg_bytes=21792 stored_bytes=21792 hash=20BB6891 ok=1 fk=0 us_write=181607 us_read=53618
+CAMREC c=5 jpeg_bytes=21952 stored_bytes=21952 hash=5BFBEF12 ok=1 fk=0 us_write=181484 us_read=53649
+CAMREC c=6 jpeg_bytes=21952 stored_bytes=21952 hash=7751FE73 ok=1 fk=0 us_write=182767 us_read=53698
+CAMREC c=7 jpeg_bytes=21984 stored_bytes=21984 hash=4508EEF4 ok=1 fk=0 us_write=181179 us_read=53679
+CAMREC c=8 jpeg_bytes=21952 stored_bytes=21952 hash=29FF2E06 ok=1 fk=0 us_write=184262 us_read=53618
+CAMREC c=9 jpeg_bytes=22016 stored_bytes=22016 hash=43151234 ok=1 fk=0 us_write=184677 us_read=53679
+CAMREC c=10 jpeg_bytes=22112 stored_bytes=22112 hash=9E777209 ok=1 fk=0 us_write=184414 us_read=53771
+CAMREC c=11 jpeg_bytes=21952 stored_bytes=21952 hash=A2300BC4 ok=1 fk=0 us_write=183560 us_read=53740
+CAMREC c=12 jpeg_bytes=21888 stored_bytes=21888 hash=235040E0 ok=1 fk=0 us_write=182156 us_read=53618
+CAMREC c=13 jpeg_bytes=21984 stored_bytes=21984 hash=F4A23871 ok=1 fk=0 us_write=182327 us_read=53680
+CAMREC c=14 jpeg_bytes=22048 stored_bytes=22048 hash=16E00D4E ok=1 fk=0 us_write=182156 us_read=53740
+CAMREC c=15 jpeg_bytes=22048 stored_bytes=22048 hash=5AEF89 ok=1 fk=0 us_write=182400 us_read=53740
+CAMREC c=16 jpeg_bytes=22112 stored_bytes=22112 hash=5CDA11DD ok=1 fk=0 us_write=182583 us_read=53740
+CAMREC c=17 jpeg_bytes=22112 stored_bytes=22112 hash=CF8834FA ok=1 fk=0 us_write=181808 us_read=53802
+CAMREC c=18 jpeg_bytes=22016 stored_bytes=22016 hash=8F13B1EB ok=1 fk=0 us_write=182888 us_read=53771
+CAMREC c=19 jpeg_bytes=22080 stored_bytes=22080 hash=B5B145F5 ok=1 fk=0 us_write=181943 us_read=53740
+CAMREC c=20 jpeg_bytes=22176 stored_bytes=22176 hash=FAC112F1 ok=1 fk=0 us_write=184811 us_read=53740
+CAMREC c=21 jpeg_bytes=22112 stored_bytes=22112 hash=6DA64B87 ok=1 fk=0 us_write=182480 us_read=53771
+CAMREC c=22 jpeg_bytes=22112 stored_bytes=22112 hash=21539B6A ok=1 fk=0 us_write=184903 us_read=53831
+CAMREC c=23 jpeg_bytes=21984 stored_bytes=21984 hash=B1A7A82 ok=1 fk=0 us_write=182553 us_read=53679
+CAMREC c=24 jpeg_bytes=22016 stored_bytes=22016 hash=E8CA6574 ok=1 fk=0 us_write=185940 us_read=53740
+CAMREC c=25 jpeg_bytes=22048 stored_bytes=22048 hash=E9F4EF02 ok=1 fk=0 us_write=182114 us_read=53649
+CAMREC c=26 jpeg_bytes=22080 stored_bytes=22080 hash=AAB1936F ok=1 fk=0 us_write=182583 us_read=53771
+CAMREC c=27 jpeg_bytes=22144 stored_bytes=22144 hash=3921E205 ok=1 fk=0 us_write=181881 us_read=53771
+CAMREC c=28 jpeg_bytes=22016 stored_bytes=22016 hash=6644F124 ok=1 fk=0 us_write=182248 us_read=53679
+CAMREC c=29 jpeg_bytes=22080 stored_bytes=22080 hash=BA697A77 ok=1 fk=0 us_write=182023 us_read=53801
+grabfail=0
+jpeg_min=21792
+jpeg_max=22944
+jpeg_mean=22057
+ok=30
+open_fail=0
+write_fail=0
+read_fail=0
+short_fail=0
+crc_fail=0
+us_write_min=181179
+us_write_max=185940
+us_write_mean=182781
+us_read_min=53618
+us_read_max=54137
+us_read_mean=53732
+spif_free=3969024
+#E13CAM_END

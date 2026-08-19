@@ -1,0 +1,199 @@
+2.007290	BLE scanning
+2.182144	BLE found CD:AB:14:06:84:19
+2.294118	BLE connected
+3.278393	BLE subscribed
+10.013424	SERIAL sent: E15ACK 64 200 400 800
+30.022296	PROMPT BLE ドングルを抜いてください
+34.032406	BLE DISCONNECTED
+34.294210	BLE scanning
+34.294989	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+35.296338	BLE scanning
+35.297184	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+36.306151	BLE scanning
+36.308967	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+37.323357	BLE scanning
+37.328760	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+38.333271	BLE scanning
+38.334424	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+39.339241	BLE scanning
+39.343055	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+40.347201	BLE scanning
+40.348209	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+41.352414	BLE scanning
+41.353301	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+42.357653	BLE scanning
+42.359220	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+43.362783	BLE scanning
+43.363904	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+44.368045	BLE scanning
+44.368949	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+45.373348	BLE scanning
+45.374060	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+46.378557	BLE scanning
+46.379598	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+47.385978	BLE scanning
+47.387079	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+48.393106	BLE scanning
+48.393778	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+49.398309	BLE scanning
+49.398884	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+50.404609	BLE scanning
+50.405246	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+51.406726	BLE scanning
+51.410516	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+52.413134	BLE scanning
+52.416578	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+53.423070	BLE scanning
+53.423822	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+54.427132	BLE scanning
+54.428290	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+55.433260	BLE scanning
+55.435473	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+56.439887	BLE scanning
+56.442259	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+57.447793	BLE scanning
+57.452807	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+58.463954	BLE scanning
+58.464845	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+59.471182	BLE scanning
+59.474358	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+60.017249	PROMPT BLE ドングルを挿し直してください
+60.489292	BLE scanning
+60.492938	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+61.501134	BLE scanning
+61.503223	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+62.506893	BLE scanning
+62.508162	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+63.512504	BLE scanning
+63.513063	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+64.517576	BLE scanning
+64.518185	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+65.519377	BLE scanning
+65.520115	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+66.521227	BLE scanning
+66.523556	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+67.528537	BLE scanning
+67.529412	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+68.530141	BLE scanning
+68.532608	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+69.537736	BLE scanning
+69.538410	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+70.551262	BLE scanning
+70.552459	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+71.569252	BLE scanning
+71.570592	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+72.582277	BLE scanning
+72.586834	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+73.588438	BLE scanning
+73.589049	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+74.601341	BLE scanning
+74.602615	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+75.604247	BLE scanning
+75.604922	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+76.607234	BLE scanning
+76.608453	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+77.614225	BLE scanning
+77.618245	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+78.618777	BLE scanning
+78.620422	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+79.630753	BLE scanning
+79.631444	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+80.636188	BLE scanning
+80.639206	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+81.646946	BLE scanning
+81.648723	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+82.651724	BLE scanning
+82.652490	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+83.653413	BLE scanning
+83.655790	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+84.669725	BLE scanning
+84.674806	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+85.679227	BLE scanning
+85.682541	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+86.697406	BLE scanning
+86.701195	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+87.703745	BLE scanning
+87.706378	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+88.707683	BLE scanning
+88.708291	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+89.712909	BLE scanning
+89.717545	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+90.729834	BLE scanning
+90.734494	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+91.744075	BLE scanning
+91.749184	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+92.757420	BLE scanning
+92.760980	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+93.771683	BLE scanning
+93.777401	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+94.789268	BLE scanning
+94.792247	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+95.793899	BLE scanning
+95.794522	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+96.800296	BLE scanning
+96.804998	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+97.813433	BLE scanning
+97.818641	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+98.829706	BLE scanning
+98.834410	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+99.836920	BLE scanning
+99.841263	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+100.845419	BLE scanning
+100.847783	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+101.849156	BLE scanning
+101.851411	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+102.855038	BLE scanning
+102.855543	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+103.869450	BLE scanning
+103.874489	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+104.879850	BLE scanning
+104.883865	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+105.891570	BLE scanning
+105.892377	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+106.903747	BLE scanning
+106.904811	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+107.918559	BLE scanning
+107.919356	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+108.932761	BLE scanning
+108.938552	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+109.944200	BLE scanning
+109.947003	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+110.952011	BLE scanning
+110.956404	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+111.963960	BLE scanning
+111.969491	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+112.977307	BLE scanning
+112.981947	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+113.985814	BLE scanning
+113.988004	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+114.992522	BLE scanning
+114.993783	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+115.996602	BLE scanning
+115.997594	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+117.004318	BLE scanning
+117.006772	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+118.015301	BLE scanning
+118.016155	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+119.030005	BLE scanning
+119.034055	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+120.044833	BLE scanning
+120.047807	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+121.057088	BLE scanning
+121.058557	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+122.058895	BLE scanning
+122.061531	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+123.063712	BLE scanning
+123.066852	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+124.072638	BLE scanning
+124.074752	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+125.081052	BLE scanning
+125.085629	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+126.086966	BLE scanning
+126.088788	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+127.105970	BLE scanning
+127.110164	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+128.116916	BLE scanning
+128.122561	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+129.132206	BLE scanning
+129.132868	BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)
+130.085474	SERIAL saw #E15ACK_END

@@ -1,0 +1,5 @@
+arm,delta,tau_s,stations,captures,reobservations,reobs_episodes,escalations,accepted_positive,accepted_negative,silent_miss,misattributed_records,decided_on_other_patch,identity_lost_episodes,damage_lost_to_identity,elapsed_s,mean_blur_px
+FIXED_0.30,0.3,0.633565,1000,1411,411,317,94,486,420,0,0,0,0,0,2092.19370463692,3.49851182554074
+FIXED_0.60,0.3,0.633565,1000,1441,441,396,45,643,312,20,387,395,396,20,1431.02645033396,4.39151608270001
+PA_1_1,0.3,0.633565,1000,1465,465,390,75,589,336,10,223,229,229,10,2346.54683149084,4.06540833675992
+TEXP_1PX_0.60,0.3,0.627235,1000,1196,196,173,23,566,411,6,140,173,173,6,1096.0669481215,1.86667207283857

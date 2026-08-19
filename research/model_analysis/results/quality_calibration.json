@@ -1,0 +1,109 @@
+{
+  "version": "v3",
+  "per_class": 300,
+  "calib_seed": 42,
+  "eval_seed": 7,
+  "image_shapes": [
+    "(227, 227)"
+  ],
+  "normalization_reference": {
+    "L_ref": 10.142954279589901,
+    "C_ref": 0.019227809594786666,
+    "T_clip": 0.1,
+    "basis": "Negative(smooth-surface) clean p5"
+  },
+  "q_min": 0.98,
+  "q_min_selection": {
+    "split": "calibration",
+    "criterion": "Youden J (clean vs all 9 degradations)",
+    "clean_pass": 0.9483333333333334,
+    "degraded_detect": 0.8245833333333333,
+    "youden_j": 0.7729166666666667
+  },
+  "holdout_by_condition": {
+    "clean": {
+      "median_positive": 0.9999353073223837,
+      "median_negative": 1.0,
+      "frac_below_qmin_positive": 0.03333333333333333,
+      "frac_below_qmin_negative": 0.11,
+      "frac_below_qmin_all": 0.07166666666666667
+    },
+    "gauss_blur_k5": {
+      "median_positive": 1.0,
+      "median_negative": 0.7505470281980036,
+      "frac_below_qmin_positive": 0.27,
+      "frac_below_qmin_negative": 0.87,
+      "frac_below_qmin_all": 0.57
+    },
+    "gauss_blur_k9": {
+      "median_positive": 0.8229316810978463,
+      "median_negative": 0.6151829973139333,
+      "frac_below_qmin_positive": 0.93,
+      "frac_below_qmin_negative": 0.9966666666666667,
+      "frac_below_qmin_all": 0.9633333333333334
+    },
+    "gauss_blur_k15": {
+      "median_positive": 0.6590416019635477,
+      "median_negative": 0.5632958535819613,
+      "frac_below_qmin_positive": 1.0,
+      "frac_below_qmin_negative": 1.0,
+      "frac_below_qmin_all": 1.0
+    },
+    "motion_blur_15": {
+      "median_positive": 0.9987694006877239,
+      "median_negative": 0.7051914640681624,
+      "frac_below_qmin_positive": 0.45,
+      "frac_below_qmin_negative": 0.95,
+      "frac_below_qmin_all": 0.7
+    },
+    "motion_blur_25": {
+      "median_positive": 0.8868454546711216,
+      "median_negative": 0.6441416910683775,
+      "frac_below_qmin_positive": 0.6833333333333333,
+      "frac_below_qmin_negative": 0.9866666666666667,
+      "frac_below_qmin_all": 0.835
+    },
+    "underexpose_0.35": {
+      "median_positive": 0.999287919643717,
+      "median_negative": 0.617584800252662,
+      "frac_below_qmin_positive": 0.37,
+      "frac_below_qmin_negative": 0.9633333333333334,
+      "frac_below_qmin_all": 0.6666666666666666
+    },
+    "overexpose_2.2": {
+      "median_positive": 0.0010000000000000005,
+      "median_negative": 1.0000000000000013e-09,
+      "frac_below_qmin_positive": 1.0,
+      "frac_below_qmin_negative": 1.0,
+      "frac_below_qmin_all": 1.0
+    },
+    "lowcontrast_0.30": {
+      "median_positive": 0.9559188770555855,
+      "median_negative": 0.5526048955173601,
+      "frac_below_qmin_positive": 0.5466666666666666,
+      "frac_below_qmin_negative": 0.9866666666666667,
+      "frac_below_qmin_all": 0.7666666666666667
+    }
+  },
+  "headline_holdout": {
+    "clean_pass_all": 0.9283333333333333,
+    "clean_pass_positive": 0.9666666666666667,
+    "clean_pass_negative": 0.89,
+    "clean_class_gap": 0.07666666666666666
+  },
+  "class_gap_by_condition": {
+    "clean": 0.07666666666666666,
+    "gauss_blur_k5": 0.6,
+    "gauss_blur_k9": 0.06666666666666665,
+    "gauss_blur_k15": 0.0,
+    "motion_blur_15": 0.49999999999999994,
+    "motion_blur_25": 0.30333333333333334,
+    "underexpose_0.35": 0.5933333333333334,
+    "overexpose_2.2": 0.0,
+    "lowcontrast_0.30": 0.44000000000000006
+  },
+  "worst_class_gap": {
+    "condition": "gauss_blur_k5",
+    "gap": 0.6
+  }
+}

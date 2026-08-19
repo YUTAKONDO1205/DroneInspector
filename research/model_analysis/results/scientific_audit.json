@@ -1,0 +1,177 @@
+{
+  "input": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\joint_table.csv",
+  "input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636",
+  "seed": 20260807,
+  "n_split": 200,
+  "alpha": 0.062,
+  "monitor_statistic": "abs(damage_score - delta); reject when margin < tau",
+  "fixed_operating_points": {
+    "0.3": {
+      "delta": 0.3,
+      "q_min": 0.98,
+      "decision_margin_tau": 0.298584,
+      "n_degraded_positive": 4000,
+      "n_miss": 88,
+      "gate_caught": 82,
+      "gate_residual": 6,
+      "monitor_caught": 81,
+      "union_caught": 87,
+      "clean_gate_rejected": 62,
+      "clean_monitor_rejected": 62,
+      "clean_both_rejected": 7,
+      "clean_union_rejected": 117,
+      "degraded_gate_reject_pct": 84.26249999999999,
+      "degraded_monitor_reject_pct": 20.5875
+    },
+    "0.5": {
+      "delta": 0.5,
+      "q_min": 0.98,
+      "decision_margin_tau": 0.498244,
+      "n_degraded_positive": 4000,
+      "n_miss": 125,
+      "gate_caught": 116,
+      "gate_residual": 9,
+      "monitor_caught": 117,
+      "union_caught": 124,
+      "clean_gate_rejected": 62,
+      "clean_monitor_rejected": 62,
+      "clean_both_rejected": 7,
+      "clean_union_rejected": 117,
+      "degraded_gate_reject_pct": 84.26249999999999,
+      "degraded_monitor_reject_pct": 27.55
+    }
+  },
+  "patch_disjoint_split_sensitivity": {
+    "0.3": {
+      "gate": {
+        "q_min_median": 0.975609,
+        "tau_median": 0.0,
+        "test_misses_median": 43.0,
+        "caught_median": 39.0,
+        "capture_pct_median": 91.20772946859904,
+        "capture_pct_iqr": [
+          88.63636363636364,
+          94.36582809224319
+        ],
+        "residual_incidence_pct_median": 0.2,
+        "selective_risk_pct_median": 0.6106884463340045,
+        "coverage_pct_median": 29.775,
+        "clean_cost_pct_median": 5.2,
+        "deg_cost_pct_median": 83.525,
+        "joint_beats_gate_frac": null
+      },
+      "monitor": {
+        "q_min_median": 0.0,
+        "tau_median": 0.298,
+        "test_misses_median": 43.0,
+        "caught_median": 39.0,
+        "capture_pct_median": 91.48936170212765,
+        "capture_pct_iqr": [
+          89.17450058754406,
+          93.33333333333333
+        ],
+        "residual_incidence_pct_median": 0.15,
+        "selective_risk_pct_median": 0.15600624024961,
+        "coverage_pct_median": 96.65,
+        "clean_cost_pct_median": 4.6,
+        "deg_cost_pct_median": 18.3625,
+        "joint_beats_gate_frac": null
+      },
+      "joint": {
+        "q_min_median": 0.821794,
+        "tau_median": 0.297896,
+        "test_misses_median": 43.0,
+        "caught_median": 41.0,
+        "capture_pct_median": 96.96969696969697,
+        "capture_pct_iqr": [
+          94.55705705705705,
+          97.91666666666666
+        ],
+        "residual_incidence_pct_median": 0.05,
+        "selective_risk_pct_median": 0.10319961403983356,
+        "coverage_pct_median": 55.175,
+        "clean_cost_pct_median": 4.2,
+        "deg_cost_pct_median": 68.8625,
+        "joint_beats_gate_frac": 0.805,
+        "joint_beats_monitor_frac": 0.8,
+        "joint_ties_or_beats_both_frac": 0.82
+      },
+      "_alpha": 0.062,
+      "_n_split": 200
+    },
+    "0.5": {
+      "gate": {
+        "q_min_median": 0.975609,
+        "tau_median": 0.0,
+        "test_misses_median": 61.0,
+        "caught_median": 56.0,
+        "capture_pct_median": 91.97701149425288,
+        "capture_pct_iqr": [
+          89.73416289592761,
+          94.05179982440738
+        ],
+        "residual_incidence_pct_median": 0.25,
+        "selective_risk_pct_median": 0.86881038647343,
+        "coverage_pct_median": 29.25,
+        "clean_cost_pct_median": 5.4,
+        "deg_cost_pct_median": 83.75,
+        "joint_beats_gate_frac": null
+      },
+      "monitor": {
+        "q_min_median": 0.0,
+        "tau_median": 0.497964,
+        "test_misses_median": 61.0,
+        "caught_median": 57.0,
+        "capture_pct_median": 94.02985074626866,
+        "capture_pct_iqr": [
+          91.86973859105007,
+          95.45454545454545
+        ],
+        "residual_incidence_pct_median": 0.175,
+        "selective_risk_pct_median": 0.21798157539009697,
+        "coverage_pct_median": 79.875,
+        "clean_cost_pct_median": 5.0,
+        "deg_cost_pct_median": 26.200000000000003,
+        "joint_beats_gate_frac": null
+      },
+      "joint": {
+        "q_min_median": 0.852454,
+        "tau_median": 0.497848,
+        "test_misses_median": 61.0,
+        "caught_median": 59.0,
+        "capture_pct_median": 97.31531531531533,
+        "capture_pct_iqr": [
+          94.86074270557029,
+          98.4188988095238
+        ],
+        "residual_incidence_pct_median": 0.1,
+        "selective_risk_pct_median": 0.21310753244865893,
+        "coverage_pct_median": 45.275000000000006,
+        "clean_cost_pct_median": 4.3999999999999995,
+        "deg_cost_pct_median": 73.6625,
+        "joint_beats_gate_frac": 0.865,
+        "joint_beats_monitor_frac": 0.74,
+        "joint_ties_or_beats_both_frac": 0.84
+      },
+      "_alpha": 0.062,
+      "_n_split": 200
+    }
+  },
+  "random_rejection_exact": {
+    "population": 8000,
+    "misses": 125,
+    "rejected": 6741,
+    "observed_or_more": 116,
+    "expected_caught": 105.328125,
+    "p_ge_observed_exact_hypergeometric": 0.0032856100586342624,
+    "central_95_count_interval": [
+      97,
+      113
+    ]
+  },
+  "limitations": [
+    "Patch-disjoint splits are not source-image-disjoint because source IDs are unavailable.",
+    "Threshold optimization uses labeled degradation misses on each calibration half.",
+    "Repeated random splits quantify split variability; they are not an independent external test."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "experiment": "E12 hazard analysis (STPA + component FMEA)",
+  "method": "Leveson STPA: losses -> hazards -> control structure -> unsafe control actions -> loss scenarios; component FMEA alongside",
+  "generated_by": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_hazard\\tools\\build_hazard_tables.py",
+  "generated_at_unix": 1786540507,
+  "runtime_seconds": 0.005404472351074219,
+  "environment": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "gates": [
+    {
+      "gate": "G1 every loss has a hazard",
+      "pass": true,
+      "detail": "5/5 losses covered"
+    },
+    {
+      "gate": "G2 every hazard has a UCA",
+      "pass": true,
+      "detail": "9/9 hazards covered"
+    },
+    {
+      "gate": "G3 UCA references resolve",
+      "pass": true,
+      "detail": "all resolve"
+    },
+    {
+      "gate": "G4 every UCA has a scenario",
+      "pass": true,
+      "detail": "17/17 UCAs covered"
+    },
+    {
+      "gate": "G5 statuses are in the vocabulary",
+      "pass": true,
+      "detail": "all valid"
+    },
+    {
+      "gate": "G6 every VERIFIED row points at an artifact that exists",
+      "pass": true,
+      "detail": "47 artifact references checked"
+    },
+    {
+      "gate": "G7 every OPEN row states the residual risk",
+      "pass": true,
+      "detail": "all stated"
+    }
+  ],
+  "all_gates_pass": true,
+  "counts": {
+    "losses": 5,
+    "hazards": 9,
+    "control_actions": 9,
+    "feedback_signals": 6,
+    "ucas": 17,
+    "scenarios": 27,
+    "fmea_rows": 10,
+    "scenarios_verified": 23,
+    "scenarios_analysed": 1,
+    "scenarios_open": 3,
+    "fmea_verified": 9,
+    "fmea_open": 1,
+    "artifact_references_checked": 47
+  }
+}

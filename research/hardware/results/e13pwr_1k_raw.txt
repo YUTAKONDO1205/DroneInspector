@@ -1,0 +1,166 @@
+﻿[20:31:30.362] === E13 power-cut arm: tag=1k bytes=1024 trials=8 ===
+[20:31:30.945] ---- TRIAL 1/8 (port=COM4) ----
+#TRIALCHK 1
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3252224
+journal=absent
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:31:31.010] PWR loop started (bytes=1024)
+#LASTSEEN C 9 | J 9 | W 10 | C 10 | J 10 | W 11
+#LASTPHASE in_write
+[20:31:39.642] port back on COM4
+[20:31:39.898] ---- TRIAL 2/8 (port=COM4) ----
+#TRIALCHK 2
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=10
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:31:40.044] PWR loop started (bytes=1024)
+#LASTSEEN J 3 | W 4 | C 4 | J 4 | W 5 | C 5
+#LASTPHASE after_close
+[20:31:46.814] port back on COM4
+[20:31:47.060] ---- TRIAL 3/8 (port=COM4) ----
+#TRIALCHK 3
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal=absent
+record_magic_ok=1
+record_seq=5
+record_declared_len=1024
+record_declared_crc=930190B0
+record_bytes_total=1040
+record_payload_bytes=1024
+record_payload_crc=930190B0
+stale_vs_journal=0
+verdict=valid
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:31:47.226] PWR loop started (bytes=1024)
+#LASTSEEN J 2 | W 3 | C 3 | J 3 | W 4 | C 4
+#LASTPHASE after_close
+[20:31:53.551] port back on COM4
+[20:31:53.794] ---- TRIAL 4/8 (port=COM4) ----
+#TRIALCHK 4
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal=absent
+record_magic_ok=1
+record_seq=4
+record_declared_len=1024
+record_declared_crc=1FFD9184
+record_bytes_total=1040
+record_payload_bytes=1024
+record_payload_crc=1FFD9184
+stale_vs_journal=0
+verdict=valid
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:31:53.962] PWR loop started (bytes=1024)
+#LASTSEEN C 2 | J 2 | W 3 | C 3 | J 3 | W 4
+#LASTPHASE in_write
+[20:32:00.066] port back on COM4
+[20:32:00.300] ---- TRIAL 5/8 (port=COM4) ----
+#TRIALCHK 5
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=3
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:32:00.450] PWR loop started (bytes=1024)
+#LASTSEEN J 2 | W 3 | C 3 | J 3 | W 4 | C 4
+#LASTPHASE after_close
+[20:32:06.757] port back on COM4
+[20:32:06.984] ---- TRIAL 6/8 (port=COM4) ----
+#TRIALCHK 6
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal=absent
+record_magic_ok=1
+record_seq=4
+record_declared_len=1024
+record_declared_crc=1FFD9184
+record_bytes_total=1040
+record_payload_bytes=1024
+record_payload_crc=1FFD9184
+stale_vs_journal=0
+verdict=valid
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:32:07.147] PWR loop started (bytes=1024)
+#LASTSEEN J 1 | W 2 | C 2 | J 2 | W 3 | C 3
+#LASTPHASE after_close
+[20:32:13.221] port back on COM4
+[20:32:13.458] ---- TRIAL 7/8 (port=COM4) ----
+#TRIALCHK 7
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=3
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:32:13.610] PWR loop started (bytes=1024)
+#LASTSEEN J 1 | W 2 | C 2 | J 2 | W 3 | C 3
+#LASTPHASE after_close
+[20:32:18.688] port back on COM4
+[20:32:18.934] ---- TRIAL 8/8 (port=COM4) ----
+#TRIALCHK 8
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal=absent
+record_magic_ok=1
+record_seq=3
+record_declared_len=1024
+record_declared_crc=7BB24D53
+record_bytes_total=1040
+record_payload_bytes=1024
+record_payload_crc=7BB24D53
+stale_vs_journal=0
+verdict=valid
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[20:32:19.104] PWR loop started (bytes=1024)
+#LASTSEEN J 1 | W 2 | C 2 | J 2 | W 3 | C 3
+#LASTPHASE after_close
+[20:32:25.159] port back on COM4
+#TRIALCHK final
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=3
+record=absent
+verdict=absent
+#E13CHK_END
+[20:32:25.428] === done ===

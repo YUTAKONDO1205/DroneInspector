@@ -1,0 +1,1495 @@
+{
+  "experiment": "E15 store-and-forward over a real wireless link",
+  "link": "Bluetooth Low Energy GATT. Vehicle = peripheral on a BLE1507 (nRF52832) add-on board; ground station = BLE central on the host. The wired serial channel carries experiment control only.",
+  "outage_method": "the central's radio is physically unplugged mid-run, which is an ungraceful loss: the peripheral does not learn of it until link supervision expires.",
+  "arms": {
+    "unack": {
+      "kv": {
+        "n": 300,
+        "period_ms": 100,
+        "rec_len": 20,
+        "produced": 300,
+        "send_ok": 300,
+        "send_fail": 0,
+        "send_ok_while_unsubscribed": 0,
+        "elapsed_ms": 30000
+      },
+      "n_send_lines": 300,
+      "send_ok": 300,
+      "send_fail": 0,
+      "notifications_received": 300,
+      "crc_valid": 300,
+      "crc_bad": 0,
+      "unique_received": 300,
+      "duplicates": 0,
+      "silent_loss": 0,
+      "longest_silent_window": {
+        "records": 0,
+        "first_id": null,
+        "last_id": null,
+        "ms": 0.0
+      },
+      "events": [
+        {
+          "t": 2.00707,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 2.529478,
+          "e": "BLE found CD:AB:14:06:84:19"
+        },
+        {
+          "t": 2.629001,
+          "e": "BLE connected"
+        },
+        {
+          "t": 3.488581,
+          "e": "BLE subscribed"
+        },
+        {
+          "t": 10.008198,
+          "e": "SERIAL sent: E15UNACK 300 100"
+        },
+        {
+          "t": 40.024493,
+          "e": "SERIAL saw #E15UNACK_END"
+        },
+        {
+          "t": 40.268387,
+          "e": "BLE DISCONNECTED"
+        }
+      ]
+    },
+    "unack_outage": {
+      "kv": {
+        "n": 600,
+        "period_ms": 100,
+        "rec_len": 20,
+        "produced": 600,
+        "send_ok": 181,
+        "send_fail": 419,
+        "send_ok_while_unsubscribed": 0,
+        "elapsed_ms": 66597
+      },
+      "n_send_lines": 600,
+      "send_ok": 181,
+      "send_fail": 419,
+      "notifications_received": 173,
+      "crc_valid": 173,
+      "crc_bad": 0,
+      "unique_received": 173,
+      "duplicates": 0,
+      "silent_loss": 8,
+      "longest_silent_window": {
+        "records": 8,
+        "first_id": 173,
+        "last_id": 180,
+        "ms": 715.2840000000004
+      },
+      "events": [
+        {
+          "t": 2.014961,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 2.188809,
+          "e": "BLE found CD:AB:14:06:84:19"
+        },
+        {
+          "t": 2.291806,
+          "e": "BLE connected"
+        },
+        {
+          "t": 3.211645,
+          "e": "BLE subscribed"
+        },
+        {
+          "t": 10.025734,
+          "e": "SERIAL sent: E15UNACK 600 100"
+        },
+        {
+          "t": 25.02736,
+          "e": "PROMPT BLE \u30c9\u30f3\u30b0\u30eb\u3092\u629c\u3044\u3066\u304f\u3060\u3055\u3044"
+        },
+        {
+          "t": 27.432017,
+          "e": "BLE DISCONNECTED"
+        },
+        {
+          "t": 27.697509,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 27.698606,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 28.702662,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 28.704926,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 29.705997,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 29.706614,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 30.708482,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 30.709307,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 31.712297,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 31.716957,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 32.731517,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 32.736594,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 33.749089,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 33.75343,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 34.767267,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 34.771183,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 35.775776,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 35.776968,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 36.780662,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 36.781286,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 37.795849,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 37.796916,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 38.811156,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 38.811846,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 39.812907,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 39.81377,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 40.818083,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 40.818829,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 41.825024,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 41.827184,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 42.840701,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 42.846368,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 43.850215,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 43.850816,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 44.858636,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 44.862431,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 45.864828,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 45.865626,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 46.870667,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 46.905778,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 47.91267,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 47.917298,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 48.931945,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 48.936576,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 49.951493,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 49.953019,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 50.031667,
+          "e": "PROMPT BLE \u30c9\u30f3\u30b0\u30eb\u3092\u633f\u3057\u76f4\u3057\u3066\u304f\u3060\u3055\u3044"
+        },
+        {
+          "t": 50.956847,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 50.958075,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 51.967917,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 51.971131,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 52.989077,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 52.99349,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 54.011394,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 54.012154,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 55.015215,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 55.0191,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 56.025511,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 56.026338,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 57.030104,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 57.033311,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 58.03901,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 58.042077,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 59.052713,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 59.055669,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 60.063324,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 60.065856,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 61.07613,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 61.079095,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 62.081041,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 62.081791,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 63.088167,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 63.089675,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 64.090962,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 64.092375,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 65.104678,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 65.109652,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 66.124663,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 66.126415,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 67.131378,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 67.134735,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 68.143733,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 68.144469,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 69.158135,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 69.162777,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 70.168053,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 70.168774,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 71.172051,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 71.176379,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 72.178302,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 72.178946,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 73.183546,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 73.185522,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 74.189796,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 74.193689,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 75.211065,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 75.213114,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 76.216611,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 76.218983,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 76.637812,
+          "e": "SERIAL saw #E15UNACK_END"
+        }
+      ]
+    },
+    "ack": {
+      "kv": {
+        "qmax": 64,
+        "n": 300,
+        "period_ms": 100,
+        "ack_timeout_ms": 800,
+        "produced": 300,
+        "acked": 209,
+        "dropped_full": 91,
+        "resends": 0,
+        "send_fail": 0,
+        "residual_in_queue": 0,
+        "peak_queue": 64,
+        "write_cb_count": 209,
+        "elapsed_ms": 43005
+      },
+      "n_send_lines": 0,
+      "send_ok": null,
+      "send_fail": null,
+      "notifications_received": 209,
+      "crc_valid": 209,
+      "crc_bad": 0,
+      "unique_received": 209,
+      "duplicates": 0,
+      "silent_loss": null,
+      "longest_silent_window": {},
+      "events": [
+        {
+          "t": 2.006893,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 2.409609,
+          "e": "BLE found CD:AB:14:06:84:19"
+        },
+        {
+          "t": 2.523194,
+          "e": "BLE connected"
+        },
+        {
+          "t": 3.385313,
+          "e": "BLE subscribed"
+        },
+        {
+          "t": 10.009925,
+          "e": "SERIAL sent: E15ACK 64 300 100 800"
+        },
+        {
+          "t": 53.035511,
+          "e": "SERIAL saw #E15ACK_END"
+        },
+        {
+          "t": 53.125293,
+          "e": "BLE DISCONNECTED"
+        }
+      ],
+      "failed_transmit_attempts": 0,
+      "sustained_acked_per_s": 4.859900011626555,
+      "ms_per_acked_record": 205.76555023923444
+    },
+    "ack_slow": {
+      "kv": {
+        "qmax": 64,
+        "n": 150,
+        "period_ms": 400,
+        "ack_timeout_ms": 800,
+        "produced": 150,
+        "acked": 150,
+        "dropped_full": 0,
+        "resends": 0,
+        "send_fail": 0,
+        "residual_in_queue": 0,
+        "peak_queue": 1,
+        "write_cb_count": 359,
+        "elapsed_ms": 60001
+      },
+      "n_send_lines": 0,
+      "send_ok": null,
+      "send_fail": null,
+      "notifications_received": 150,
+      "crc_valid": 150,
+      "crc_bad": 0,
+      "unique_received": 150,
+      "duplicates": 0,
+      "silent_loss": null,
+      "longest_silent_window": {},
+      "events": [
+        {
+          "t": 2.007151,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 2.360658,
+          "e": "BLE found CD:AB:14:06:84:19"
+        },
+        {
+          "t": 2.471197,
+          "e": "BLE connected"
+        },
+        {
+          "t": 5.314858,
+          "e": "BLE subscribed"
+        },
+        {
+          "t": 10.009771,
+          "e": "SERIAL sent: E15ACK 64 150 400 800"
+        },
+        {
+          "t": 70.03013,
+          "e": "SERIAL saw #E15ACK_END"
+        },
+        {
+          "t": 70.233961,
+          "e": "BLE DISCONNECTED"
+        }
+      ],
+      "failed_transmit_attempts": 0,
+      "sustained_acked_per_s": 2.4999583340277662,
+      "ms_per_acked_record": 400.00666666666666
+    },
+    "ack_outage": {
+      "kv": {
+        "qmax": 64,
+        "n": 200,
+        "period_ms": 400,
+        "ack_timeout_ms": 800,
+        "produced": 200,
+        "acked": 60,
+        "dropped_full": 76,
+        "resends": 10,
+        "send_fail": 7739711,
+        "residual_in_queue": 64,
+        "peak_queue": 64,
+        "write_cb_count": 419,
+        "elapsed_ms": 120051
+      },
+      "n_send_lines": 0,
+      "send_ok": null,
+      "send_fail": null,
+      "notifications_received": 60,
+      "crc_valid": 60,
+      "crc_bad": 0,
+      "unique_received": 60,
+      "duplicates": 0,
+      "silent_loss": null,
+      "longest_silent_window": {},
+      "events": [
+        {
+          "t": 2.00729,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 2.182144,
+          "e": "BLE found CD:AB:14:06:84:19"
+        },
+        {
+          "t": 2.294118,
+          "e": "BLE connected"
+        },
+        {
+          "t": 3.278393,
+          "e": "BLE subscribed"
+        },
+        {
+          "t": 10.013424,
+          "e": "SERIAL sent: E15ACK 64 200 400 800"
+        },
+        {
+          "t": 30.022296,
+          "e": "PROMPT BLE \u30c9\u30f3\u30b0\u30eb\u3092\u629c\u3044\u3066\u304f\u3060\u3055\u3044"
+        },
+        {
+          "t": 34.032406,
+          "e": "BLE DISCONNECTED"
+        },
+        {
+          "t": 34.29421,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 34.294989,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 35.296338,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 35.297184,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 36.306151,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 36.308967,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 37.323357,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 37.32876,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 38.333271,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 38.334424,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 39.339241,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 39.343055,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 40.347201,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 40.348209,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 41.352414,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 41.353301,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 42.357653,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 42.35922,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 43.362783,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 43.363904,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 44.368045,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 44.368949,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 45.373348,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 45.37406,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 46.378557,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 46.379598,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 47.385978,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 47.387079,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 48.393106,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 48.393778,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 49.398309,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 49.398884,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 50.404609,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 50.405246,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 51.406726,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 51.410516,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 52.413134,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 52.416578,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 53.42307,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 53.423822,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 54.427132,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 54.42829,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 55.43326,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 55.435473,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 56.439887,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 56.442259,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 57.447793,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 57.452807,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 58.463954,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 58.464845,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 59.471182,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 59.474358,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 60.017249,
+          "e": "PROMPT BLE \u30c9\u30f3\u30b0\u30eb\u3092\u633f\u3057\u76f4\u3057\u3066\u304f\u3060\u3055\u3044"
+        },
+        {
+          "t": 60.489292,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 60.492938,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 61.501134,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 61.503223,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 62.506893,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 62.508162,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 63.512504,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 63.513063,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 64.517576,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 64.518185,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 65.519377,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 65.520115,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 66.521227,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 66.523556,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 67.528537,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 67.529412,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 68.530141,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 68.532608,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 69.537736,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 69.53841,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 70.551262,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 70.552459,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 71.569252,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 71.570592,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 72.582277,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 72.586834,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 73.588438,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 73.589049,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 74.601341,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 74.602615,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 75.604247,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 75.604922,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 76.607234,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 76.608453,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 77.614225,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 77.618245,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 78.618777,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 78.620422,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 79.630753,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 79.631444,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 80.636188,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 80.639206,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 81.646946,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 81.648723,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 82.651724,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 82.65249,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 83.653413,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 83.65579,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 84.669725,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 84.674806,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 85.679227,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 85.682541,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 86.697406,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 86.701195,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 87.703745,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 87.706378,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 88.707683,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 88.708291,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 89.712909,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 89.717545,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 90.729834,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 90.734494,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 91.744075,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 91.749184,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 92.75742,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 92.76098,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 93.771683,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 93.777401,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 94.789268,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 94.792247,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 95.793899,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 95.794522,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 96.800296,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 96.804998,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 97.813433,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 97.818641,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 98.829706,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 98.83441,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 99.83692,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 99.841263,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 100.845419,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 100.847783,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 101.849156,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 101.851411,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 102.855038,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 102.855543,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 103.86945,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 103.874489,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 104.87985,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 104.883865,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 105.89157,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 105.892377,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 106.903747,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 106.904811,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 107.918559,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 107.919356,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 108.932761,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 108.938552,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 109.9442,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 109.947003,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 110.952011,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 110.956404,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 111.96396,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 111.969491,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 112.977307,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 112.981947,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 113.985814,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 113.988004,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 114.992522,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 114.993783,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 115.996602,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 115.997594,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 117.004318,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 117.006772,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 118.015301,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 118.016155,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 119.030005,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 119.034055,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 120.044833,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 120.047807,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 121.057088,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 121.058557,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 122.058895,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 122.061531,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 123.063712,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 123.066852,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 124.072638,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 124.074752,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 125.081052,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 125.085629,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 126.086966,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 126.088788,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 127.10597,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 127.110164,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 128.116916,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 128.122561,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 129.132206,
+          "e": "BLE scanning"
+        },
+        {
+          "t": 129.132868,
+          "e": "BLE error: BleakBluetoothNotAvailableError: ('No Bluetooth adapter found', <BleakBluetoothNotAvailableReason.NO_BLUETOOTH: 1>)"
+        },
+        {
+          "t": 130.085474,
+          "e": "SERIAL saw #E15ACK_END"
+        }
+      ],
+      "failed_transmit_attempts": 7739711
+    }
+  },
+  "checks": [
+    {
+      "name": "W1 the unacknowledged arm's delivery claim is tested against the receiver",
+      "pass": true,
+      "detail": "unack: device counted 300 sent, receiver holds 300; unack_outage: device counted 181 sent, receiver holds 173"
+    },
+    {
+      "name": "W2 the silent window is quantified",
+      "pass": true,
+      "detail": "unack_outage: 8 records / 715 ms"
+    },
+    {
+      "name": "W3 acknowledged arm: device-acked == receiver-received",
+      "pass": true,
+      "detail": "3 arms agree"
+    },
+    {
+      "name": "W4 no duplicate delivery despite retransmission",
+      "pass": true,
+      "detail": "0 duplicates across 10 retransmissions"
+    },
+    {
+      "name": "W5 acked + dropped + still-queued == produced (nothing unaccounted)",
+      "pass": true,
+      "detail": "all 3 arms balance; residual at cutoff {'ack': 0, 'ack_slow': 0, 'ack_outage': 64}"
+    }
+  ],
+  "not_established": "indoor bench range, one radio pair, no field environment, no multipath or interference characterisation, and no image payload over the radio."
+}

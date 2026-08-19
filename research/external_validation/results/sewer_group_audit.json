@@ -1,0 +1,228 @@
+{
+  "rule": "strip one terminal _000 or __001 augmentation suffix from the filename stem",
+  "total_repository_images": 1952,
+  "normalized_groups": 1146,
+  "groups_spanning_published_splits": 273,
+  "examples": [
+    {
+      "group_id": "00000002",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000002_000.png",
+        "Sewer pipe defects/images/val/00000002.png"
+      ]
+    },
+    {
+      "group_id": "00000025",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000025_000.png",
+        "Sewer pipe defects/images/val/00000025.png"
+      ]
+    },
+    {
+      "group_id": "00000144",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000144_000.png",
+        "Sewer pipe defects/images/train/00000144.png"
+      ]
+    },
+    {
+      "group_id": "00000165",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000165_000.png",
+        "Sewer pipe defects/images/train/00000165.png"
+      ]
+    },
+    {
+      "group_id": "00000183",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000183_000.png",
+        "Sewer pipe defects/images/train/00000183.png"
+      ]
+    },
+    {
+      "group_id": "00000195",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000195.png",
+        "Sewer pipe defects/images/val/00000195_000.png"
+      ]
+    },
+    {
+      "group_id": "00000228",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000228_000.png",
+        "Sewer pipe defects/images/train/00000228.png"
+      ]
+    },
+    {
+      "group_id": "00000480",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000480.png",
+        "Sewer pipe defects/images/train/00000480_000.png"
+      ]
+    },
+    {
+      "group_id": "00000560",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000560.png",
+        "Sewer pipe defects/images/val/00000560_000.png"
+      ]
+    },
+    {
+      "group_id": "00000641",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000641.png",
+        "Sewer pipe defects/images/val/00000641_000.png"
+      ]
+    },
+    {
+      "group_id": "00000643",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000643_000.png",
+        "Sewer pipe defects/images/train/00000643.png"
+      ]
+    },
+    {
+      "group_id": "00000708",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000708.png",
+        "Sewer pipe defects/images/val/00000708_000.png"
+      ]
+    },
+    {
+      "group_id": "00000722",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000722_000.png",
+        "Sewer pipe defects/images/val/00000722.png"
+      ]
+    },
+    {
+      "group_id": "00000886",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00000886.png",
+        "Sewer pipe defects/images/train/00000886_000.png"
+      ]
+    },
+    {
+      "group_id": "00000979",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00000979.png",
+        "Sewer pipe defects/images/val/00000979_000.png"
+      ]
+    },
+    {
+      "group_id": "00001053",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00001053_000.png",
+        "Sewer pipe defects/images/train/00001053.png"
+      ]
+    },
+    {
+      "group_id": "00001059",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        "Sewer pipe defects/images/train/00001059_000.png",
+        "Sewer pipe defects/images/val/00001059.png"
+      ]
+    },
+    {
+      "group_id": "00001243",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00001243_000.png",
+        "Sewer pipe defects/images/train/00001243.png"
+      ]
+    },
+    {
+      "group_id": "00001318",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00001318.png",
+        "Sewer pipe defects/images/train/00001318_000.png"
+      ]
+    },
+    {
+      "group_id": "00001363",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        "Sewer pipe defects/images/test/00001363_000.png",
+        "Sewer pipe defects/images/train/00001363.png"
+      ]
+    }
+  ]
+}

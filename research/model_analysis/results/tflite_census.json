@@ -1,0 +1,28 @@
+{
+  "path": "C:\\Users\\PC_User\\DroneInspector\\crack_classifier_mobilenetv2.tflite",
+  "sha256": "7b1755d363eeb12d2cfcc5bf03a4ff5e7345ed454bb6d37000fe50affa6f4be3",
+  "bytes": 2508992,
+  "tf_version": "2.20.0",
+  "file_graph_census": {
+    "float32": 129,
+    "int32": 1,
+    "int8": 49
+  },
+  "file_graph_tensors": 179,
+  "runtime_graph_census_after_allocate": {
+    "float32": 144,
+    "int32": 16,
+    "int8": 64
+  },
+  "input_dtype": "float32",
+  "output_dtype": "float32",
+  "input_quantization": [
+    0.0,
+    0
+  ],
+  "output_quantization": [
+    0.0,
+    0
+  ],
+  "interpretation": "float32 input and output with int8 weight constants = dynamic-range (weights-only) post-training quantization"
+}

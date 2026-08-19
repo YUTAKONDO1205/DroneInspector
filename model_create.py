@@ -3,7 +3,9 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 TFLITE_PATH = PROJECT_ROOT / "crack_classifier_mobilenetv2.tflite"
-MODELS_DIR = PROJECT_ROOT / "models"
+# Arduino のビルダは src/ 以下しかコンパイルしない。
+# トップレベルの models/ に出すと、生成しても一度もビルドに入らない。
+MODELS_DIR = PROJECT_ROOT / "src" / "model"
 HEADER_PATH = MODELS_DIR / "model_data.h"
 CPP_PATH = MODELS_DIR / "model_data.cpp"
 

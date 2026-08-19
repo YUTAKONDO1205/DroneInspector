@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "experiment": "E19 -- the target artifact scored on the E3 stimulus",
+  "target_artifact": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_hardware\\results\\mnv2_full_int8_160.tflite",
+  "target_sha256": "521aae7441a53ee195b54007b1932c3b89a90d4df39b4da6aebc0938de103903",
+  "target_bytes": 2711968,
+  "target_weight_bytes": 2259279,
+  "target_provenance": "E7 `full_int8 @ 160`, rebuilt by build_int8_artifact.py from checkpoint ac3081...2e5c; the artifact E8 ran on the board",
+  "interpreter": "BUILTIN_REF (the resolver E8 matched the board against)",
+  "input_quantization": {
+    "scale": 0.003921568859368563,
+    "zero_point": -128,
+    "lossless_for_uint8_pixels": true
+  },
+  "output_quantization": {
+    "scale": 0.00390625,
+    "zero_point": -128,
+    "score_levels": 256
+  },
+  "baseline_log": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\deployment_inference.csv",
+  "observations": 9000,
+  "images": 1000,
+  "conditions": 9,
+  "preprocessing_gate": {
+    "rows": 1800,
+    "max_abs_gap_vs_recorded_score_tflite": 4.997863234379452e-10,
+    "artifact": "C:\\Users\\PC_User\\DroneInspector\\crack_classifier_mobilenetv2.tflite"
+  },
+  "score_gap_vs_keras": {
+    "max": 0.939322174,
+    "median": 0.003887623500000048,
+    "p99": 0.5152884200000006,
+    "mean": 0.022309772158555556
+  },
+  "score_gap_vs_shipped_dynamic_range": {
+    "max": 0.952973604,
+    "median": 0.0038822889999999832,
+    "p99": 0.5008960356200001,
+    "mean": 0.021422883056111112
+  },
+  "reference_interpreter_latency_ms": {
+    "median": 103.59890013933182,
+    "mean": 105.56944171251315
+  },
+  "decisions": {
+    "delta_0.30": {
+      "class_positive_keras": 4418,
+      "margin_reject_keras": 1710,
+      "fused_reject_keras": 6923,
+      "class_positive_shipped": 4405,
+      "margin_reject_shipped": 1600,
+      "fused_reject_shipped": 6931,
+      "class_positive_int8": 4304,
+      "margin_reject_int8": 1902,
+      "fused_reject_int8": 6980,
+      "class_flips_vs_keras": 122,
+      "margin_flips_vs_keras": 1528,
+      "fused_flips_vs_keras": 155,
+      "class_flips_vs_shipped": 115,
+      "margin_flips_vs_shipped": 1574,
+      "fused_flips_vs_shipped": 141
+    },
+    "delta_0.50": {
+      "class_positive_keras": 4378,
+      "margin_reject_keras": 2266,
+      "fused_reject_keras": 7086,
+      "class_positive_shipped": 4362,
+      "margin_reject_shipped": 2291,
+      "fused_reject_shipped": 7117,
+      "class_positive_int8": 4241,
+      "margin_reject_int8": 6092,
+      "fused_reject_int8": 8556,
+      "class_flips_vs_keras": 153,
+      "margin_flips_vs_keras": 4958,
+      "fused_flips_vs_keras": 1554,
+      "class_flips_vs_shipped": 147,
+      "margin_flips_vs_shipped": 4889,
+      "fused_flips_vs_shipped": 1509
+    }
+  },
+  "claim_boundary": "Host execution of the target artifact under the reference resolver. E8 established that the board reproduces this resolver bit-exactly on 12 synthetic patterns covering all 68 ops; the board did not score these images."
+}

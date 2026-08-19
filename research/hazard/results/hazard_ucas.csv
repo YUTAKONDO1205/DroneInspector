@@ -1,0 +1,18 @@
+id,control_action,guide_word,description,hazards
+UCA-1,CA-2,provided,ACCEPT is provided when q_image is below the calibrated bound.,H-1
+UCA-2,CA-2,provided,"ACCEPT is provided when the decision margin |s - delta| is below the calibrated margin, i.e. the classifier is not separating the classes.",H-1
+UCA-3,CA-2,provided,ACCEPT is provided on a frame whose imaged surface is not the station's.,H-2
+UCA-4,CA-3,not provided,"RETRY is not provided after a rejected observation, so the station is left with no valid evidence.",H-1;H-3
+UCA-5,CA-3,applied too long,"RETRY is repeated without bound, so the mission never terminates and the remaining stations are never inspected.",H-3
+UCA-6,CA-3,provided,"RETRY is provided while the vehicle is downstream of the ordered station, so the re-observation images a different surface.",H-2;H-7
+UCA-7,CA-4,not provided,"ESCALATE is not provided after the retry budget is exhausted, so the mission continues without the required evidence.",H-3
+UCA-8,CA-4,provided,ESCALATE is provided on evidence that met both gates.,H-4
+UCA-9,CA-5,not provided,"LATCH is not provided after escalation, so a later good frame returns the supervisor to normal operation and the failed station is silently cleared.",H-3
+UCA-10,CA-6,not provided,COMMIT is not provided for an accepted observation.,H-5
+UCA-11,CA-6,provided,"COMMIT is provided but the write does not survive, and the supervisor treats the unacknowledged write as complete.",H-5
+UCA-12,CA-7,not provided,"TRANSMIT is not provided while the queue is full, so records are discarded without being recorded as discarded.",H-8
+UCA-13,CA-8,provided,SET_SPEED commands a traverse speed above the evidence-identity bound.,H-7
+UCA-14,CA-9,provided,SCORE is run with a model whose numerics differ from the validated one.,H-6
+UCA-15,CA-9,too late,SCORE completes so long after the shutter that the vehicle has left the station before the verdict exists.,H-2;H-7
+UCA-16,CA-1,provided,"CAPTURE returns a buffer that was not refreshed, so the same frame is scored twice and counted as an independent re-observation.",H-1;H-2
+UCA-17,CA-3,provided,"RETRY commands an arrest whose real overshoot exceeds the kinematic design value, placing the re-capture further downstream than planned.",H-9;H-2

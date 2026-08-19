@@ -1,0 +1,35 @@
+ISR/SIAS MATLAB pipeline started 2026/08/12 12:41:55
+MATLAB 24.1.0.2603908 (R2024a) Update 3 | win64
+[parity] delta=0.30: miss=88 gate=82 margin=81 union=87 clean_gate=62 clean_margin=62 degraded_margin=20.5875%
+[parity] delta=0.50: miss=125 gate=116 margin=117 legacy=117 union=124 clean_gate=62 clean_margin=62 degraded_margin=27.5500%
+[parity] q_image max abs error = 1.11e-16
+[model] generated C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\matlab\models\inspection_mil.slx
+[fault] Simulink logging smoke PASS: 13 rows x 32 outports
+[fault] Simulink full campaign: 1200 trials, 1200 reset + 66222 live rows, 32 outports
+[fault] yout-only aggregate; oracle mismatches=0, family violations=0, duplicate tuple mismatches=0
+    configuration    delta    margin_min    seed_offset    trials    fault_types    total_consumed    total_audit_attempts    total_image_retained    total_complete_retained    weighted_image_retention_pct    weighted_complete_retention_pct    total_overflow    total_sent    safe_termination_count    total_damage_events    total_human_reviews    total_duplicates_ignored    ack_timeout_coincidences    same_uid_retry_violations    duplicate_tuple_mismatches    transition_count
+    _____________    _____    __________    ___________    ______    ___________    ______________    ____________________    ____________________    _______________________    ____________________________    _______________________________    ______________    __________    ______________________    ___________________    ___________________    ________________________    ________________________    _________________________    __________________________    ________________
+
+     "delta_030"      0.3      0.29858           0          600           5             32031                32031                   31311                     29839                        97.752                           93.157                     10384           16532                240                     4241                   8667                      1080                        843                           0                            0                      33111      
+     "delta_050"      0.5      0.49824           0          600           5             32031                32031                   31311                     29839                        97.752                           93.157                     10384           16532                240                     3888                   8808                      1080                        843                           0                            0                      33111      
+
+[diagrams] exported 3 systems to C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\matlab\diagrams
+[diagrams] exported 3 systems to C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\matlab\diagrams\print
+TestDualConfigurationCampaign を実行しています
+...
+TestDualConfigurationCampaign が完了しました
+__________
+
+TestISRCore を実行しています
+..........
+TestISRCore が完了しました
+__________
+
+TestModelArtifact を実行しています
+[model] generated C:\Users\PC_User\AppData\Local\Temp\tp9e4c3b23_bf0b_4089_8697_d0057720a1f1\inspection_mil.slx
+..
+TestModelArtifact が完了しました
+__________
+
+[tests] 15/15 PASS
+ISR/SIAS MATLAB pipeline completed in 152.7 s

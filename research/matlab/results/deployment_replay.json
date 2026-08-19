@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "generatedUtc": "2026-08-12T12:47:15Z",
+  "model": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\models\\inspection_sf.slx",
+  "supervisor_implementation": "Stateflow chart",
+  "baseline_trace": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\mil_yout_trace.csv",
+  "baseline_format": "Keras checkpoint ac3081...2e5c (training format)",
+  "replay_format": "TensorFlow Lite crack_classifier_mobilenetv2.tflite",
+  "replay_score_column": "score_tflite",
+  "deployment_log": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\deployment_inference.csv",
+  "scores_replaced": 66222,
+  "max_input_score_shift": 0.646298517,
+  "live_rows": 66222,
+  "rows_with_any_behaviour_difference": 1181,
+  "differing_rows_by_signal": {
+    "transition_id": 1159,
+    "damage_event": 107,
+    "human_review": 820,
+    "enqueue": 0,
+    "image_retained": 0,
+    "complete_retained": 0,
+    "safe_termination": 0,
+    "fused_reject": 420,
+    "consume": 0,
+    "audit_record": 0,
+    "queue_sent_count": 0,
+    "queue_overflow": 0
+  },
+  "aggregate_totals": {
+    "damage_event": {
+      "training_format": 8129,
+      "deployment_format": 8090,
+      "difference": -39
+    },
+    "human_review": {
+      "training_format": 17475,
+      "deployment_format": 17521,
+      "difference": 46
+    },
+    "enqueue": {
+      "training_format": 62622,
+      "deployment_format": 62622,
+      "difference": 0
+    },
+    "safe_termination": {
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    "complete_retained": {
+      "training_format": 59678,
+      "deployment_format": 59678,
+      "difference": 0
+    }
+  },
+  "transitions": [
+    {
+      "transition_id": 1,
+      "transition": "DUPLICATE_IGNORED",
+      "training_format": 2160,
+      "deployment_format": 2160,
+      "difference": 0
+    },
+    {
+      "transition_id": 2,
+      "transition": "CAPTURE_RETRY",
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    {
+      "transition_id": 3,
+      "transition": "SAFE_CAPTURE",
+      "training_format": 240,
+      "deployment_format": 240,
+      "difference": 0
+    },
+    {
+      "transition_id": 4,
+      "transition": "STORAGE_RETRY",
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    {
+      "transition_id": 5,
+      "transition": "SAFE_STORAGE",
+      "training_format": 240,
+      "deployment_format": 240,
+      "difference": 0
+    },
+    {
+      "transition_id": 6,
+      "transition": "REOBSERVE",
+      "training_format": 37029,
+      "deployment_format": 37122,
+      "difference": 93
+    },
+    {
+      "transition_id": 7,
+      "transition": "ESCALATE",
+      "training_format": 13717,
+      "deployment_format": 13758,
+      "difference": 41
+    },
+    {
+      "transition_id": 8,
+      "transition": "ACCEPT_POSITIVE",
+      "training_format": 8129,
+      "deployment_format": 8090,
+      "difference": -39
+    },
+    {
+      "transition_id": 9,
+      "transition": "ACCEPT_NEGATIVE",
+      "training_format": 3747,
+      "deployment_format": 3652,
+      "difference": -95
+    }
+  ],
+  "by_configuration": [
+    {
+      "configuration": "delta_030",
+      "live_rows": 33111,
+      "rows_with_difference": 444,
+      "damage_event_difference": -2,
+      "human_review_difference": 13
+    },
+    {
+      "configuration": "delta_050",
+      "live_rows": 33111,
+      "rows_with_difference": 737,
+      "damage_event_difference": -37,
+      "human_review_difference": 33
+    }
+  ],
+  "claim_boundary": "The deployment artifact was executed on a host CPU, not on Spresense; latency and power on the target are not measured here. On-device inference itself is not open: E8 ran the full-integer build on the board, and E19 replayed that build through this same supervisor."
+}

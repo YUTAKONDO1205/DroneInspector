@@ -1,0 +1,41 @@
+﻿#E10WDT_BEGIN
+target_crc=B70B4C26
+bytes=1024
+armed=120ms
+_assert: Current Version: NuttX  12.3.0 SDK3.4.5-10d4df6 Sep 24 2025 19:17:41 arm
+_assert: Assertion failed panic: at file: :0 task: Idle_Task 0xd00f959
+up_dump_register: R0: 0d0354b0 R1: 00000000 R2: 0d036760  R3: 0d034f4c
+up_dump_register: R4: 0d034f4c R5: 0d0354b0 R6: 00000000  FP: 0d034068
+up_dump_register: R8: 0d024b30 SB: 00000000 SL: 0d033968 R11: 23e3a942
+up_dump_register: IP: 00000000 SP: 0d034050 LR: 0d00fdf1  PC: 0d00fdf1
+up_dump_register: xPSR: 60000002 BASEPRI: 00000080 CONTROL: 00000000
+up_dump_register: EXC_RETURN: 8e475db7
+dump_stack: IRQ Stack:
+dump_stack:   base: 0xd033970
+dump_stack:   size: 00002048
+dump_stack:     sp: 0xd034050
+stack_dump: 0xd034040: 0d0354b0 00000000 0d034068 0d00fee1 00000240 00000000 0d034fd8 0d00f959
+stack_dump: 0xd034060: deadbeef deadbeef 0d034050 00000080 00000000 0d036858 000003f8 00000001
+stack_dump: 0xd034080: 0d034f4c 0d0354b0 0d024b30 00000000 00000000 7474754e dead0058 deadbeef
+stack_dump: 0xd0340a0: deadbeef deadbeef dead00ef deadbeef deadbeef deadbeef deadbeef deadbeef
+stack_dump: 0xd0340c0: deadbeef deadbeef 2e323100 00302e33 0d03bda0 0d03b510 0d034f4c 44530271
+stack_dump: 0xd0340e0: 342e334b 312d352e 64346430 53203666 32207065 30322034 31203532 37313a39
+stack_dump: 0xd034100: 0031343a 000000e0 0d034f4c 0d010ab3 6d726190 0d034100 00000000 0d004155
+stack_dump: 0xd034120: 00000000 00000001 00500100 0d036760 0d035008 0d035004 0d034f44 980c9aa8
+stack_dump: 0xd034140: 038c282e 6be8cb3a 23e3a942 0d005951 00000080 0d00fbcb 0d00fbb5 0d00556f
+dump_stack: User Stack:
+dump_stack:   base: 0xd036460
+dump_stack:   size: 00001016
+dump_stack:     sp: 0xd036838
+stack_dump: 0xd036820: 27f398f5 fbedc67e dce58a62 ddc7fbf2 00000000 0d00fa67 0d036858 001497a8
+dump_tasks:    PID GROUP PRI POLICY   TYPE    NPX STATE   EVENT      SIGMASK          STACKBASE  STACKSIZE      USED   FILLED    COMMAND
+dump_tasks:   ----   --- --- -------- ------- --- ------- ---------- ---------------- 0xd033970      2048       608    29.6%    irq
+dump_task:       0     0   0 FIFO     Kthread N-- Running            0000000000000000 0xd036460      1016       568    55.9%    Idle_Task
+dump_task:       1     1 224 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd037a18      1992       312    15.6%    hpwork 0xd0356f8 0xd03570c
+dump_task:       2     2 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd0385f8      1992       312    15.6%    lpwork 0xd035720 0xd035734
+dump_task:       3     3 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd0391d8      1992       312    15.6%    lpwork 0xd035720 0xd035748
+dump_task:       4     4 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd039db8      1992       312    15.6%    lpwork 0xd035720 0xd03575c
+dump_task:       6     6 200 RR       Task    --- Waiting MQ empty   0000000000000000 0xd03b928       992       464    46.7%    cxd56_pm_task
+dump_task:       7     7 255 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd03ffd0       992       312    31.4%    gnss_receiver
+dump_task:       8     8 100 RR       Task    --- Waiting Semaphore  0000000000000000 0xd040a68      8160      1696    20.7%    spresense_main
+#LINKSTORE_READY

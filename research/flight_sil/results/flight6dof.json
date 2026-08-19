@@ -1,0 +1,78 @@
+{
+  "experiment": "E11 six-degree-of-freedom virtual flight",
+  "generated_by": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_flight_sil\\tools\\flight6dof_run.py",
+  "runtime_seconds": 107.97988080978394,
+  "environment": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5"
+  },
+  "integrator": {
+    "scheme": "semi-implicit Euler",
+    "dt_s": 0.002
+  },
+  "vehicle_derivation": {
+    "rotor_radius_m": 0.0635290287978653,
+    "arm_m": 0.08984361413033204,
+    "span_m": 0.17968722826066408,
+    "Jxx": 0.00217940625,
+    "Jzz": 0.0043588125,
+    "tau_d_s": 0.6022,
+    "derived_from": [
+      "sigma_rotor_D1p5",
+      "D_bore",
+      "tau_v",
+      "u_ret_D1p5",
+      "v_jit"
+    ],
+    "assumed_here": {
+      "mass_kg": [
+        0.6,
+        0.9,
+        1.2
+      ],
+      "rotor_mass_fraction": 0.15,
+      "attitude_loop_rad_s": 20.0
+    }
+  },
+  "turbulence": {
+    "model": "Ornstein-Uhlenbeck, RMS u_ret, integral scale D_bore",
+    "why_not_dryden": "Dryden is an atmospheric model with integral scales of hundreds of metres; this vehicle is inside a 1.5 m bore where the scale is the duct diameter",
+    "span_gradient_scaling": "(b/Lambda)^(1/3), inertial subrange"
+  },
+  "arrest_validation": {
+    "x_stop_measured": 0.21454484266958743,
+    "x_stop_published": 0.19196,
+    "v_1_measured": 0.3461251001919391,
+    "v_1_published": 0.3,
+    "window_s": 0.60063,
+    "dt_s": 0.002,
+    "attitude_bw_rad_s": 20.0,
+    "v_residual": 0.10556436575977536,
+    "x_stop_fast_limit": 0.1921836645122839,
+    "attitude_lag_excess_m": 0.022584842669587435
+  },
+  "self_checks": [
+    {
+      "name": "x_stop converges to the published value as the attitude loop -> inf",
+      "pass": true,
+      "got": "0.19218 m vs 0.19196 m",
+      "want": "|delta| < 0.005 m"
+    },
+    {
+      "name": "v_1 corner falls out of the gains",
+      "pass": true,
+      "got": "0.3005 m/s vs 0.3000 m/s",
+      "want": "|delta| < 0.02 m/s"
+    },
+    {
+      "name": "derived omega increases monotonically with turbulence intensity",
+      "pass": true,
+      "got": "0.247 -> 0.948 -> 1.060 -> 1.581",
+      "want": "non-decreasing"
+    }
+  ],
+  "all_checks_pass": true,
+  "rows": 11
+}

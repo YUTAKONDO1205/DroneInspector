@@ -1,0 +1,443 @@
+10.021893	#E15ACK_BEGIN
+10.021997	qmax=64
+10.022108	n=200
+10.022263	period_ms=400
+10.023550	ack_timeout_ms=800
+10.326403	onWrite [BLE] start
+10.326730	handle : 13
+10.327077	uuid : 4a02
+10.327467	value_len : 5
+10.332088	value : 41 00 00 00 00 
+10.332522	onWrite [BLE] end
+10.332755	K 0 299
+10.736394	onWrite [BLE] start
+10.736582	handle : 13
+10.736765	uuid : 4a02
+10.736964	value_len : 5
+10.741818	value : 41 01 00 00 00 
+10.742074	onWrite [BLE] end
+10.742201	K 1 709
+10.946559	onWrite [BLE] start
+10.946895	handle : 13
+10.947250	uuid : 4a02
+10.947709	value_len : 5
+10.952000	value : 41 02 00 00 00 
+10.952385	onWrite [BLE] end
+10.952557	K 2 919
+11.357376	onWrite [BLE] start
+11.358067	handle : 13
+11.358622	uuid : 4a02
+11.359192	value_len : 5
+11.362089	value : 41 03 00 00 00 
+11.362457	onWrite [BLE] end
+11.362649	K 3 1329
+11.766569	onWrite [BLE] start
+11.766957	handle : 13
+11.767295	uuid : 4a02
+11.767670	value_len : 5
+11.772216	value : 41 04 00 00 00 
+11.772618	onWrite [BLE] end
+11.773013	K 4 1739
+12.176086	onWrite [BLE] start
+12.176254	handle : 13
+12.176436	uuid : 4a02
+12.176598	value_len : 5
+12.181825	value : 41 05 00 00 00 
+12.182032	onWrite [BLE] end
+12.182123	K 5 2149
+12.586727	onWrite [BLE] start
+12.587196	handle : 13
+12.587489	uuid : 4a02
+12.587763	value_len : 5
+12.591909	value : 41 06 00 00 00 
+12.592255	onWrite [BLE] end
+12.592419	K 6 2559
+12.996130	onWrite [BLE] start
+12.996336	handle : 13
+12.996540	uuid : 4a02
+12.996782	value_len : 5
+13.002074	value : 41 07 00 00 00 
+13.002615	onWrite [BLE] end
+13.003056	K 7 2969
+13.408305	onWrite [BLE] start
+13.409718	handle : 13
+13.411838	uuid : 4a02
+13.412403	value_len : 5
+13.413130	value : 41 08 00 00 00 
+13.413680	onWrite [BLE] end
+13.413894	K 8 3379
+13.816072	onWrite [BLE] start
+13.816243	handle : 13
+13.816449	uuid : 4a02
+13.816670	value_len : 5
+13.821914	value : 41 09 00 00 00 
+13.822206	onWrite [BLE] end
+13.822355	K 9 3789
+14.226712	onWrite [BLE] start
+14.227132	handle : 13
+14.227650	uuid : 4a02
+14.228047	value_len : 5
+14.232109	value : 41 0a 00 00 00 
+14.232502	onWrite [BLE] end
+14.233144	K 10 4199
+14.636107	onWrite [BLE] start
+14.636205	handle : 13
+14.636297	uuid : 4a02
+14.636404	value_len : 5
+14.641764	value : 41 0b 00 00 00 
+14.641986	onWrite [BLE] end
+14.642118	K 11 4610
+15.045911	onWrite [BLE] start
+15.046006	handle : 13
+15.046098	uuid : 4a02
+15.046207	value_len : 5
+15.051735	value : 41 0c 00 00 00 
+15.052515	onWrite [BLE] end
+15.052958	K 12 5019
+15.457145	onWrite [BLE] start
+15.457571	handle : 13
+15.457984	uuid : 4a02
+15.458397	value_len : 5
+15.461996	value : 41 0d 00 00 00 
+15.462346	onWrite [BLE] end
+15.462560	K 13 5429
+15.867059	onWrite [BLE] start
+15.868288	handle : 13
+15.869704	uuid : 4a02
+15.870409	value_len : 5
+15.872009	value : 41 0e 00 00 00 
+15.872359	onWrite [BLE] end
+15.872586	K 14 5840
+16.276128	onWrite [BLE] start
+16.276352	handle : 13
+16.276567	uuid : 4a02
+16.276826	value_len : 5
+16.282086	value : 41 0f 00 00 00 
+16.282541	onWrite [BLE] end
+16.282804	K 15 6250
+16.685998	onWrite [BLE] start
+16.686126	handle : 13
+16.686231	uuid : 4a02
+16.686348	value_len : 5
+16.691681	value : 41 10 00 00 00 
+16.691851	onWrite [BLE] end
+16.691942	K 16 6660
+17.096462	onWrite [BLE] start
+17.096718	handle : 13
+17.096954	uuid : 4a02
+17.097221	value_len : 5
+17.101889	value : 41 11 00 00 00 
+17.102193	onWrite [BLE] end
+17.102370	K 17 7070
+17.505931	onWrite [BLE] start
+17.506030	handle : 13
+17.506127	uuid : 4a02
+17.506240	value_len : 5
+17.511642	value : 41 12 00 00 00 
+17.511834	onWrite [BLE] end
+17.511920	K 18 7480
+17.916138	onWrite [BLE] start
+17.916355	handle : 13
+17.916549	uuid : 4a02
+17.916770	value_len : 5
+17.921826	value : 41 13 00 00 00 
+17.922033	onWrite [BLE] end
+17.922177	K 19 7890
+18.126123	onWrite [BLE] start
+18.126307	handle : 13
+18.126475	uuid : 4a02
+18.126665	value_len : 5
+18.131755	value : 41 14 00 00 00 
+18.131993	onWrite [BLE] end
+18.132134	K 20 8100
+18.536683	onWrite [BLE] start
+18.537380	handle : 13
+18.538128	uuid : 4a02
+18.540036	value_len : 5
+18.541962	value : 41 15 00 00 00 
+18.542679	onWrite [BLE] end
+18.542869	K 21 8510
+19.145928	onWrite [BLE] start
+19.146031	handle : 13
+19.146142	uuid : 4a02
+19.146263	value_len : 5
+19.151656	value : 41 16 00 00 00 
+19.151819	onWrite [BLE] end
+19.151915	K 22 9120
+19.356294	onWrite [BLE] start
+19.356541	handle : 13
+19.356638	uuid : 4a02
+19.356749	value_len : 5
+19.361685	value : 41 17 00 00 00 
+19.361861	onWrite [BLE] end
+19.361990	K 23 9330
+19.765847	onWrite [BLE] start
+19.765945	handle : 13
+19.766040	uuid : 4a02
+19.766149	value_len : 5
+19.771929	value : 41 18 00 00 00 
+19.772169	onWrite [BLE] end
+19.772325	K 24 9740
+20.175846	onWrite [BLE] start
+20.175938	handle : 13
+20.176028	uuid : 4a02
+20.176145	value_len : 5
+20.182813	value : 41 19 00 00 00 
+20.182951	onWrite [BLE] end
+20.183047	K 25 10150
+20.586212	onWrite [BLE] start
+20.586475	handle : 13
+20.586700	uuid : 4a02
+20.586962	value_len : 5
+20.592074	value : 41 1a 00 00 00 
+20.592366	onWrite [BLE] end
+20.592549	K 26 10560
+20.996012	onWrite [BLE] start
+20.996139	handle : 13
+20.996237	uuid : 4a02
+20.996382	value_len : 5
+21.001986	value : 41 1b 00 00 00 
+21.002160	onWrite [BLE] end
+21.002263	K 27 10970
+21.406460	onWrite [BLE] start
+21.406767	handle : 13
+21.407029	uuid : 4a02
+21.407369	value_len : 5
+21.412175	value : 41 1c 00 00 00 
+21.412531	onWrite [BLE] end
+21.412757	K 28 11380
+21.816319	onWrite [BLE] start
+21.817014	handle : 13
+21.817222	uuid : 4a02
+21.817715	value_len : 5
+21.822185	value : 41 1d 00 00 00 
+21.822531	onWrite [BLE] end
+21.822742	K 29 11790
+22.226060	onWrite [BLE] start
+22.226240	handle : 13
+22.226408	uuid : 4a02
+22.226591	value_len : 5
+22.232016	value : 41 1e 00 00 00 
+22.232404	onWrite [BLE] end
+22.233134	K 30 12200
+22.637757	onWrite [BLE] start
+22.638353	handle : 13
+22.639184	uuid : 4a02
+22.640124	value_len : 5
+22.642363	value : 41 1f 00 00 00 
+22.643324	onWrite [BLE] end
+22.643804	K 31 12610
+23.046288	onWrite [BLE] start
+23.046612	handle : 13
+23.046824	uuid : 4a02
+23.047046	value_len : 5
+23.052041	value : 41 20 00 00 00 
+23.052299	onWrite [BLE] end
+23.052461	K 32 13020
+23.455899	onWrite [BLE] start
+23.455997	handle : 13
+23.456085	uuid : 4a02
+23.456187	value_len : 5
+23.461873	value : 41 21 00 00 00 
+23.462012	onWrite [BLE] end
+23.462104	K 33 13430
+23.866272	onWrite [BLE] start
+23.866467	handle : 13
+23.866644	uuid : 4a02
+23.866841	value_len : 5
+23.874747	value : 41 22 00 00 00 
+23.876567	onWrite [BLE] end
+23.877241	K 34 13840
+24.275909	onWrite [BLE] start
+24.276006	handle : 13
+24.276104	uuid : 4a02
+24.276219	value_len : 5
+24.281866	value : 41 23 00 00 00 
+24.281997	onWrite [BLE] end
+24.282089	K 35 14250
+24.685962	onWrite [BLE] start
+24.686070	handle : 13
+24.686170	uuid : 4a02
+24.686287	value_len : 5
+24.691826	value : 41 24 00 00 00 
+24.691976	onWrite [BLE] end
+24.692071	K 36 14660
+25.095905	onWrite [BLE] start
+25.096069	handle : 13
+25.096205	uuid : 4a02
+25.096374	value_len : 5
+25.101888	value : 41 25 00 00 00 
+25.102028	onWrite [BLE] end
+25.102116	K 37 15070
+25.505773	onWrite [BLE] start
+25.505861	handle : 13
+25.505948	uuid : 4a02
+25.506046	value_len : 5
+25.511845	value : 41 26 00 00 00 
+25.511976	onWrite [BLE] end
+25.512060	K 38 15480
+25.915942	onWrite [BLE] start
+25.916061	handle : 13
+25.916159	uuid : 4a02
+25.916267	value_len : 5
+25.921875	value : 41 27 00 00 00 
+25.922060	onWrite [BLE] end
+25.922172	K 39 15890
+26.326577	onWrite [BLE] start
+26.328245	handle : 13
+26.328556	uuid : 4a02
+26.328823	value_len : 5
+26.332206	value : 41 28 00 00 00 
+26.332610	onWrite [BLE] end
+26.332887	K 40 16300
+26.536592	onWrite [BLE] start
+26.536710	handle : 13
+26.536823	uuid : 4a02
+26.536958	value_len : 5
+26.542041	value : 41 29 00 00 00 
+26.542266	onWrite [BLE] end
+26.542420	K 41 16510
+26.947630	onWrite [BLE] start
+26.948267	handle : 13
+26.948789	uuid : 4a02
+26.949389	value_len : 5
+26.952435	value : 41 2a 00 00 00 
+26.952933	onWrite [BLE] end
+26.953236	K 42 16920
+27.556032	onWrite [BLE] start
+27.556177	handle : 13
+27.556297	uuid : 4a02
+27.556451	value_len : 5
+27.561859	value : 41 2b 00 00 00 
+27.562007	onWrite [BLE] end
+27.562100	K 43 17530
+27.767725	onWrite [BLE] start
+27.768469	handle : 13
+27.769252	uuid : 4a02
+27.769770	value_len : 5
+27.772071	value : 41 2c 00 00 00 
+27.772413	onWrite [BLE] end
+27.772761	K 44 17740
+28.178426	onWrite [BLE] start
+28.179699	handle : 13
+28.180888	uuid : 4a02
+28.182427	value_len : 5
+28.182640	value : 41 2d 00 00 00 
+28.183060	onWrite [BLE] end
+28.183351	K 45 18150
+28.586130	onWrite [BLE] start
+28.586306	handle : 13
+28.586742	uuid : 4a02
+28.587209	value_len : 5
+28.592099	value : 41 2e 00 00 00 
+28.592392	onWrite [BLE] end
+28.592569	K 46 18560
+28.996952	onWrite [BLE] start
+28.997412	handle : 13
+28.997846	uuid : 4a02
+28.998351	value_len : 5
+29.002205	value : 41 2f 00 00 00 
+29.002672	onWrite [BLE] end
+29.003126	K 47 18970
+29.405877	onWrite [BLE] start
+29.405970	handle : 13
+29.406060	uuid : 4a02
+29.406165	value_len : 5
+29.411845	value : 41 30 00 00 00 
+29.411985	onWrite [BLE] end
+29.412074	K 48 19380
+29.815844	onWrite [BLE] start
+29.815945	handle : 13
+29.816040	uuid : 4a02
+29.816177	value_len : 5
+29.821837	value : 41 31 00 00 00 
+29.821982	onWrite [BLE] end
+29.822075	K 49 19790
+30.225884	onWrite [BLE] start
+30.225986	handle : 13
+30.226101	uuid : 4a02
+30.226229	value_len : 5
+30.231828	value : 41 32 00 00 00 
+30.231971	onWrite [BLE] end
+30.232063	K 50 20200
+30.635984	onWrite [BLE] start
+30.636142	handle : 13
+30.636299	uuid : 4a02
+30.636483	value_len : 5
+30.642139	value : 41 33 00 00 00 
+30.642407	onWrite [BLE] end
+30.642656	K 51 20610
+31.046660	onWrite [BLE] start
+31.046984	handle : 13
+31.047286	uuid : 4a02
+31.047574	value_len : 5
+31.052029	value : 41 34 00 00 00 
+31.052319	onWrite [BLE] end
+31.052495	K 52 21020
+31.456268	onWrite [BLE] start
+31.456574	handle : 13
+31.456854	uuid : 4a02
+31.457159	value_len : 5
+31.462133	value : 41 35 00 00 00 
+31.462503	onWrite [BLE] end
+31.462731	K 53 21430
+31.866779	onWrite [BLE] start
+31.867251	handle : 13
+31.867741	uuid : 4a02
+31.868326	value_len : 5
+31.872532	value : 41 36 00 00 00 
+31.873015	onWrite [BLE] end
+31.873311	K 54 21840
+32.275877	onWrite [BLE] start
+32.275970	handle : 13
+32.276061	uuid : 4a02
+32.276170	value_len : 5
+32.281837	value : 41 37 00 00 00 
+32.281974	onWrite [BLE] end
+32.282071	K 55 22250
+32.686442	onWrite [BLE] start
+32.686781	handle : 13
+32.687089	uuid : 4a02
+32.687447	value_len : 5
+32.692334	value : 41 38 00 00 00 
+32.693497	onWrite [BLE] end
+32.694653	K 56 22660
+33.097926	onWrite [BLE] start
+33.099076	handle : 13
+33.100076	uuid : 4a02
+33.100952	value_len : 5
+33.103518	value : 41 39 00 00 00 
+33.104819	onWrite [BLE] end
+33.105156	K 57 23070
+33.505760	onWrite [BLE] start
+33.505850	handle : 13
+33.505934	uuid : 4a02
+33.506031	value_len : 5
+33.511822	value : 41 3a 00 00 00 
+33.511975	onWrite [BLE] end
+33.512074	K 58 23480
+33.917000	onWrite [BLE] start
+33.917673	handle : 13
+33.918199	uuid : 4a02
+33.918754	value_len : 5
+33.922418	value : 41 3b 00 00 00 
+33.923122	onWrite [BLE] end
+33.923641	K 59 23890
+42.476368	writeNotify [BLE] Send data failed. ret = -16
+42.876235	writeNotify [BLE] Send data failed. ret = -16
+43.276459	writeNotify [BLE] Send data failed. ret = -16
+43.676516	writeNotify [BLE] Send data failed. ret = -16
+43.693668	[BLE_GATT] Connect status ADDR:3C:DC:03:60:8B:45, status:Disconnected, reason:8
+43.694301	writeNotify [BLE] Send data failed. ret = -1
+46.366595	[BLE_GATT] onSaveBondInfo num: 0 
+46.369194	    ble_bondinfo_s.ble_addr_s:  3:60:8B:45
+130.072610	produced=200
+130.073061	acked=60
+130.073917	dropped_full=76
+130.074437	resends=10
+130.077402	send_fail=7739711
+130.078342	residual_in_queue=64
+130.078963	peak_queue=64
+130.082172	write_cb_count=419
+130.084368	elapsed_ms=120051
+130.085464	#E15ACK_END

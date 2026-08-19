@@ -1,0 +1,945 @@
+﻿#RECAP2_BEGIN
+camera_begin=0
+still_format=0
+crop=227
+exp_degraded=16
+max_retry=2
+#PILOT_BEGIN
+REC tag=PILOT i=0 attempt=0 phase=nominal
+mean=97.827670
+V=1172.925429
+C=0.353187
+clip=0.022279
+q=0.919419
+hash=79D9BFD3
+us_capture=521078
+us_score=293592
+ms=17837
+REC tag=PILOT i=1 attempt=0 phase=nominal
+mean=90.931146
+V=1069.455793
+C=0.346434
+clip=0.021231
+q=0.923533
+hash=7205E7A0
+us_capture=306573
+us_score=291651
+ms=18456
+REC tag=PILOT i=2 attempt=0 phase=nominal
+mean=90.972249
+V=1069.346269
+C=0.346389
+clip=0.021192
+q=0.923684
+hash=F2EE8B92
+us_capture=308516
+us_score=291712
+ms=19077
+REC tag=PILOT i=3 attempt=0 phase=nominal
+mean=92.110055
+V=1054.544902
+C=0.343973
+clip=0.021211
+q=0.923608
+hash=3384029E
+us_capture=308404
+us_score=292861
+ms=19699
+REC tag=PILOT i=4 attempt=0 phase=nominal
+mean=92.159910
+V=1056.108345
+C=0.343947
+clip=0.021250
+q=0.923457
+hash=7DBBCF71
+us_capture=307306
+us_score=292902
+ms=20320
+REC tag=PILOT i=5 attempt=0 phase=nominal
+mean=92.200450
+V=1057.109130
+C=0.343861
+clip=0.021192
+q=0.923684
+hash=EFEA6FFC
+us_capture=307233
+us_score=292872
+ms=20940
+REC tag=PILOT i=6 attempt=0 phase=nominal
+mean=92.203885
+V=1057.817063
+C=0.343900
+clip=0.021211
+q=0.923608
+hash=13EB5FA1
+us_capture=307276
+us_score=292902
+ms=21561
+REC tag=PILOT i=7 attempt=0 phase=nominal
+mean=92.254168
+V=1059.757956
+C=0.343841
+clip=0.021231
+q=0.923533
+hash=A5F6F87E
+us_capture=307264
+us_score=292872
+ms=22182
+REC tag=PILOT i=8 attempt=0 phase=nominal
+mean=92.280987
+V=1057.702901
+C=0.343792
+clip=0.021270
+q=0.923381
+hash=2AA1B75A
+us_capture=307245
+us_score=293073
+ms=22803
+REC tag=PILOT i=9 attempt=0 phase=nominal
+mean=92.251664
+V=1059.265038
+C=0.343908
+clip=0.021211
+q=0.923608
+hash=2A901AEB
+us_capture=307123
+us_score=292841
+ms=23423
+REC tag=PILOT i=10 attempt=0 phase=nominal
+mean=92.307691
+V=1065.662130
+C=0.343810
+clip=0.021231
+q=0.923533
+hash=64DD473E
+us_capture=307295
+us_score=292902
+ms=24044
+REC tag=PILOT i=11 attempt=0 phase=nominal
+mean=92.496322
+V=1057.736104
+C=0.343311
+clip=0.021231
+q=0.923533
+hash=9B8EF460
+us_capture=307154
+us_score=293135
+ms=24665
+REC tag=PILOT i=12 attempt=0 phase=nominal
+mean=92.507404
+V=1057.212772
+C=0.343286
+clip=0.021231
+q=0.923533
+hash=475F69F
+us_capture=306910
+us_score=293116
+ms=25286
+REC tag=PILOT i=13 attempt=0 phase=nominal
+mean=92.539405
+V=1064.594960
+C=0.343198
+clip=0.021211
+q=0.923608
+hash=C5F6686E
+us_capture=307050
+us_score=293055
+ms=25907
+REC tag=PILOT i=14 attempt=0 phase=nominal
+mean=92.548487
+V=1056.721555
+C=0.343213
+clip=0.021270
+q=0.923381
+hash=BF94189C
+us_capture=306971
+us_score=293207
+ms=26528
+REC tag=PILOT i=0 attempt=0 phase=degraded
+mean=30.029964
+V=0.116536
+C=0.000813
+clip=0.000000
+q=0.078618
+hash=63CFAEFB
+us_capture=198177
+us_score=273177
+ms=27721
+REC tag=PILOT i=1 attempt=0 phase=degraded
+mean=30.030371
+V=0.116478
+C=0.000820
+clip=0.000000
+q=0.078838
+hash=596085B6
+us_capture=167539
+us_score=253047
+ms=28162
+REC tag=PILOT i=2 attempt=0 phase=degraded
+mean=30.030798
+V=0.120748
+C=0.000830
+clip=0.000000
+q=0.080085
+hash=4222854E
+us_capture=187619
+us_score=273207
+ms=28643
+REC tag=PILOT i=3 attempt=0 phase=degraded
+mean=30.029964
+V=0.114537
+C=0.000805
+clip=0.000000
+q=0.077917
+hash=C782D6F
+us_capture=167508
+us_score=273157
+ms=29104
+REC tag=PILOT i=4 attempt=0 phase=degraded
+mean=30.029323
+V=0.111005
+C=0.000787
+clip=0.000000
+q=0.076510
+hash=DC46858A
+us_capture=167599
+us_score=273127
+ms=29565
+REC tag=PILOT i=5 attempt=0 phase=degraded
+mean=30.029498
+V=0.107842
+C=0.000800
+clip=0.000000
+q=0.076200
+hash=292201B1
+us_capture=167557
+us_score=273097
+ms=30026
+REC tag=PILOT i=6 attempt=0 phase=degraded
+mean=30.029692
+V=0.109278
+C=0.000802
+clip=0.000000
+q=0.076604
+hash=2A379BB1
+us_capture=167569
+us_score=273096
+ms=30487
+REC tag=PILOT i=7 attempt=0 phase=degraded
+mean=30.030410
+V=0.114072
+C=0.000819
+clip=0.000000
+q=0.078256
+hash=BA2DE114
+us_capture=167588
+us_score=273158
+ms=30948
+REC tag=PILOT i=8 attempt=0 phase=degraded
+mean=30.030624
+V=0.113121
+C=0.000822
+clip=0.000000
+q=0.078132
+hash=5635358D
+us_capture=167569
+us_score=273158
+ms=31410
+REC tag=PILOT i=9 attempt=0 phase=degraded
+mean=30.030158
+V=0.122087
+C=0.000809
+clip=0.000000
+q=0.079698
+hash=4D013763
+us_capture=167508
+us_score=273207
+ms=31871
+REC tag=PILOT i=10 attempt=0 phase=degraded
+mean=30.030624
+V=0.118982
+C=0.000825
+clip=0.000000
+q=0.079540
+hash=6D20249B
+us_capture=167508
+us_score=273188
+ms=32332
+REC tag=PILOT i=11 attempt=0 phase=degraded
+mean=30.030197
+V=0.115527
+C=0.000817
+clip=0.000000
+q=0.078527
+hash=5A5BDC83
+us_capture=167386
+us_score=273176
+ms=32793
+REC tag=PILOT i=12 attempt=0 phase=degraded
+mean=30.030274
+V=0.119350
+C=0.000809
+clip=0.000000
+q=0.079096
+hash=91F9D045
+us_capture=167447
+us_score=253138
+ms=33234
+REC tag=PILOT i=13 attempt=0 phase=degraded
+mean=30.029808
+V=0.109841
+C=0.000814
+clip=0.000000
+q=0.077120
+hash=D8BA7683
+us_capture=187435
+us_score=273146
+ms=33715
+REC tag=PILOT i=14 attempt=0 phase=degraded
+mean=30.030662
+V=0.118050
+C=0.000818
+clip=0.000000
+q=0.079121
+hash=228172AF
+us_capture=167477
+us_score=272517
+ms=34176
+#PILOT_END
+#THRESHOLD
+frozen_q_min=0.980000
+selected=0.919419
+youden_j=1.000000
+#TRIALS_BEGIN
+REC tag=TRIAL i=0 attempt=0 phase=degraded
+mean=30.030216
+V=0.116789
+C=0.000822
+clip=0.000000
+q=0.078945
+hash=19EADBFA
+us_capture=181576
+us_score=273157
+ms=35362
+REC tag=TRIAL i=0 attempt=1 phase=recapture
+mean=92.616138
+V=1053.803610
+C=0.343245
+clip=0.021211
+q=0.923608
+hash=869AFF88
+us_capture=201565
+us_score=293177
+ms=36578
+OUTCOME t=0 result=recovered attempts=1 recovery_ms=1691
+REC tag=TRIAL i=1 attempt=0 phase=degraded
+mean=30.029808
+V=0.114402
+C=0.000803
+clip=0.000000
+q=0.077805
+hash=FE6F9427
+us_capture=193051
+us_score=273176
+ms=37771
+REC tag=TRIAL i=1 attempt=1 phase=recapture
+mean=92.620621
+V=1051.401148
+C=0.343340
+clip=0.021211
+q=0.923608
+hash=14040EFD
+us_capture=201554
+us_score=293054
+ms=38987
+OUTCOME t=1 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=2 attempt=0 phase=degraded
+mean=30.030701
+V=0.122242
+C=0.000827
+clip=0.000000
+q=0.080340
+hash=13EB90C3
+us_capture=193203
+us_score=272547
+ms=40180
+REC tag=TRIAL i=2 attempt=1 phase=recapture
+mean=92.681364
+V=1053.886283
+C=0.343192
+clip=0.021192
+q=0.923684
+hash=2AEE2785
+us_capture=202175
+us_score=293054
+ms=41396
+OUTCOME t=2 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=3 attempt=0 phase=degraded
+mean=30.031050
+V=0.130839
+C=0.000826
+clip=0.000000
+q=0.082139
+hash=9404AF8B
+us_capture=193142
+us_score=253047
+ms=42569
+REC tag=TRIAL i=3 attempt=1 phase=recapture
+mean=92.668536
+V=1056.107474
+C=0.343277
+clip=0.021231
+q=0.923533
+hash=3B508EAA
+us_capture=221675
+us_score=293135
+ms=43805
+OUTCOME t=3 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=4 attempt=0 phase=degraded
+mean=30.029886
+V=0.111374
+C=0.000804
+clip=0.000000
+q=0.077135
+hash=FD9D2537
+us_capture=193131
+us_score=273127
+ms=44999
+REC tag=TRIAL i=4 attempt=1 phase=recapture
+mean=92.727299
+V=1053.506284
+C=0.343136
+clip=0.021250
+q=0.923457
+hash=9278CD8E
+us_capture=201564
+us_score=293177
+ms=46215
+OUTCOME t=4 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=5 attempt=0 phase=degraded
+mean=30.030585
+V=0.121330
+C=0.000819
+clip=0.000000
+q=0.079872
+hash=24EE9B33
+us_capture=193051
+us_score=273219
+ms=47408
+REC tag=TRIAL i=5 attempt=1 phase=recapture
+mean=92.767160
+V=1049.078090
+C=0.343002
+clip=0.021211
+q=0.923608
+hash=E7D5A034
+us_capture=201503
+us_score=293227
+ms=48624
+OUTCOME t=5 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=6 attempt=0 phase=degraded
+mean=30.030682
+V=0.121369
+C=0.000822
+clip=0.000000
+q=0.079979
+hash=5EEE3F1C
+us_capture=192989
+us_score=253005
+ms=49797
+REC tag=TRIAL i=6 attempt=1 phase=recapture
+mean=92.694987
+V=1054.196895
+C=0.343247
+clip=0.021289
+q=0.923305
+hash=DA966D17
+us_capture=221756
+us_score=293207
+ms=51033
+OUTCOME t=6 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=7 attempt=0 phase=degraded
+mean=30.030740
+V=0.122184
+C=0.000824
+clip=0.000000
+q=0.080210
+hash=C6FA0693
+us_capture=193020
+us_score=273189
+ms=52226
+REC tag=TRIAL i=7 attempt=1 phase=recapture
+mean=92.723340
+V=1054.424280
+C=0.343312
+clip=0.021270
+q=0.923381
+hash=A2F48ACE
+us_capture=201504
+us_score=293207
+ms=53442
+OUTCOME t=7 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=8 attempt=0 phase=degraded
+mean=30.030546
+V=0.127656
+C=0.000817
+clip=0.000000
+q=0.081177
+hash=F5E32D23
+us_capture=193020
+us_score=273237
+ms=54636
+REC tag=TRIAL i=8 attempt=1 phase=recapture
+mean=92.708145
+V=1051.554817
+C=0.343376
+clip=0.021192
+q=0.923684
+hash=1E6ADBB5
+us_capture=201503
+us_score=293196
+ms=55852
+OUTCOME t=8 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=9 attempt=0 phase=degraded
+mean=30.031477
+V=0.135128
+C=0.000841
+clip=0.000000
+q=0.083519
+hash=CF59C13B
+us_capture=193100
+us_score=273249
+ms=57045
+REC tag=TRIAL i=9 attempt=1 phase=recapture
+mean=92.758059
+V=1049.713452
+C=0.343281
+clip=0.021250
+q=0.923457
+hash=D3E2C0B5
+us_capture=201443
+us_score=293207
+ms=58261
+OUTCOME t=9 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=10 attempt=0 phase=degraded
+mean=30.031128
+V=0.133789
+C=0.000832
+clip=0.000000
+q=0.082966
+hash=A97CB19F
+us_capture=193050
+us_score=273249
+ms=59454
+REC tag=TRIAL i=10 attempt=1 phase=recapture
+mean=92.772924
+V=1047.989562
+C=0.343284
+clip=0.021250
+q=0.923457
+hash=F20CC97F
+us_capture=201382
+us_score=293134
+ms=60670
+OUTCOME t=10 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=11 attempt=0 phase=degraded
+mean=30.031283
+V=0.133381
+C=0.000828
+clip=0.000000
+q=0.082747
+hash=AC8BA4EF
+us_capture=192898
+us_score=273298
+ms=61863
+REC tag=TRIAL i=11 attempt=1 phase=recapture
+mean=92.770770
+V=1048.764706
+C=0.343339
+clip=0.021211
+q=0.923608
+hash=7F0B05A4
+us_capture=201370
+us_score=293146
+ms=63079
+OUTCOME t=11 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=12 attempt=0 phase=degraded
+mean=30.030992
+V=0.132721
+C=0.000830
+clip=0.000000
+q=0.082670
+hash=2213ACD4
+us_capture=192898
+us_score=273218
+ms=64273
+REC tag=TRIAL i=12 attempt=1 phase=recapture
+mean=92.787013
+V=1045.355195
+C=0.343295
+clip=0.021192
+q=0.923684
+hash=92A9AE9D
+us_capture=201351
+us_score=293208
+ms=65489
+OUTCOME t=12 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=13 attempt=0 phase=degraded
+mean=30.030662
+V=0.119952
+C=0.000824
+clip=0.000000
+q=0.079732
+hash=B9A4D643
+us_capture=192837
+us_score=272536
+ms=66681
+REC tag=TRIAL i=13 attempt=1 phase=recapture
+mean=92.767277
+V=1045.501692
+C=0.343367
+clip=0.021231
+q=0.923533
+hash=AAC531C
+us_capture=202133
+us_score=293208
+ms=67898
+OUTCOME t=13 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=14 attempt=0 phase=degraded
+mean=30.030740
+V=0.128374
+C=0.000823
+clip=0.000000
+q=0.081518
+hash=1EC97A6B
+us_capture=192928
+us_score=273219
+ms=69091
+REC tag=TRIAL i=14 attempt=1 phase=recapture
+mean=92.808787
+V=1047.816349
+C=0.343292
+clip=0.021231
+q=0.923533
+hash=94C6376F
+us_capture=201412
+us_score=293177
+ms=70307
+OUTCOME t=14 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=15 attempt=0 phase=degraded
+mean=30.031012
+V=0.125580
+C=0.000831
+clip=0.000000
+q=0.081200
+hash=F5B58C3B
+us_capture=192898
+us_score=273189
+ms=71500
+REC tag=TRIAL i=15 attempt=1 phase=recapture
+mean=92.800442
+V=1045.504054
+C=0.343332
+clip=0.021270
+q=0.923381
+hash=C43D8A79
+us_capture=201381
+us_score=293318
+ms=72716
+OUTCOME t=15 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=16 attempt=0 phase=degraded
+mean=30.030856
+V=0.132275
+C=0.000822
+clip=0.000000
+q=0.082297
+hash=2A941CA7
+us_capture=192765
+us_score=273249
+ms=73910
+REC tag=TRIAL i=16 attempt=1 phase=recapture
+mean=92.804518
+V=1045.726705
+C=0.343369
+clip=0.021308
+q=0.923229
+hash=5311CAB1
+us_capture=201381
+us_score=293177
+ms=75126
+OUTCOME t=16 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=17 attempt=0 phase=degraded
+mean=30.031536
+V=0.130354
+C=0.000844
+clip=0.000000
+q=0.082621
+hash=11A40BC8
+us_capture=192867
+us_score=273249
+ms=76319
+REC tag=TRIAL i=17 attempt=1 phase=recapture
+mean=92.819112
+V=1041.579526
+C=0.343366
+clip=0.021250
+q=0.923457
+hash=F28451CB
+us_capture=201351
+us_score=293146
+ms=77535
+OUTCOME t=17 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=18 attempt=0 phase=degraded
+mean=30.031691
+V=0.137631
+C=0.000842
+clip=0.000000
+q=0.084057
+hash=73154D78
+us_capture=192928
+us_score=273940
+ms=78729
+REC tag=TRIAL i=18 attempt=1 phase=recapture
+mean=92.816647
+V=1040.627608
+C=0.343414
+clip=0.021231
+q=0.923533
+hash=7AACCEEA
+us_capture=200730
+us_score=293207
+ms=79944
+OUTCOME t=18 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=19 attempt=0 phase=degraded
+mean=30.031633
+V=0.123911
+C=0.000846
+clip=0.000000
+q=0.081320
+hash=59E9B1BB
+us_capture=192837
+us_score=273859
+ms=81138
+REC tag=TRIAL i=19 attempt=1 phase=recapture
+mean=92.883910
+V=1036.280045
+C=0.343217
+clip=0.021211
+q=0.923608
+hash=D35289CE
+us_capture=200741
+us_score=293146
+ms=82353
+OUTCOME t=19 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=20 attempt=0 phase=degraded
+mean=30.031458
+V=0.123542
+C=0.000843
+clip=0.000000
+q=0.081124
+hash=33A1B0C
+us_capture=192898
+us_score=273829
+ms=83547
+REC tag=TRIAL i=20 attempt=1 phase=recapture
+mean=92.876633
+V=1035.324652
+C=0.343315
+clip=0.021231
+q=0.923533
+hash=EC098185
+us_capture=200832
+us_score=293135
+ms=84762
+OUTCOME t=20 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=21 attempt=0 phase=degraded
+mean=30.031303
+V=0.128394
+C=0.000836
+clip=0.000000
+q=0.081955
+hash=2A65AB58
+us_capture=192978
+us_score=273859
+ms=85956
+REC tag=TRIAL i=21 attempt=1 phase=recapture
+mean=92.868909
+V=1040.753823
+C=0.343305
+clip=0.021211
+q=0.923608
+hash=BC43A507
+us_capture=200740
+us_score=293238
+ms=87172
+OUTCOME t=21 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=22 attempt=0 phase=degraded
+mean=30.031322
+V=0.139941
+C=0.000836
+clip=0.000000
+q=0.084323
+hash=209D80D5
+us_capture=192776
+us_score=273311
+ms=88365
+REC tag=TRIAL i=22 attempt=1 phase=recapture
+mean=92.856469
+V=1031.302171
+C=0.343372
+clip=0.021231
+q=0.923533
+hash=F5A98F7A
+us_capture=201321
+us_score=293299
+ms=89581
+OUTCOME t=22 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=23 attempt=0 phase=degraded
+mean=30.031885
+V=0.131635
+C=0.000852
+clip=0.000000
+q=0.083172
+hash=BB90C77E
+us_capture=192776
+us_score=273909
+ms=90775
+REC tag=TRIAL i=23 attempt=1 phase=recapture
+mean=92.871859
+V=1030.581753
+C=0.343327
+clip=0.021250
+q=0.923457
+hash=3248C771
+us_capture=200729
+us_score=293238
+ms=91990
+OUTCOME t=23 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=24 attempt=0 phase=degraded
+mean=30.031691
+V=0.133556
+C=0.000838
+clip=0.000000
+q=0.083090
+hash=3A733E22
+us_capture=192807
+us_score=273951
+ms=93184
+REC tag=TRIAL i=24 attempt=1 phase=recapture
+mean=92.862854
+V=1032.037561
+C=0.343361
+clip=0.021250
+q=0.923457
+hash=137FAE01
+us_capture=200680
+us_score=293177
+ms=94399
+OUTCOME t=24 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=25 attempt=0 phase=degraded
+mean=30.030701
+V=0.119622
+C=0.000830
+clip=0.000000
+q=0.079855
+hash=4DD01419
+us_capture=192867
+us_score=253078
+ms=95572
+REC tag=TRIAL i=25 attempt=1 phase=recapture
+mean=92.885715
+V=1026.386560
+C=0.343430
+clip=0.021250
+q=0.923457
+hash=E513769D
+us_capture=221554
+us_score=293256
+ms=96809
+OUTCOME t=25 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=26 attempt=0 phase=degraded
+mean=30.030895
+V=0.124512
+C=0.000829
+clip=0.000000
+q=0.080890
+hash=3BBA83DF
+us_capture=192825
+us_score=273219
+ms=98002
+REC tag=TRIAL i=26 attempt=1 phase=recapture
+mean=92.881717
+V=1034.367408
+C=0.343434
+clip=0.021250
+q=0.923457
+hash=FB0BD94F
+us_capture=201382
+us_score=293116
+ms=99218
+OUTCOME t=26 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=27 attempt=0 phase=degraded
+mean=30.031167
+V=0.124377
+C=0.000830
+clip=0.000000
+q=0.080902
+hash=73E10BD1
+us_capture=192929
+us_score=273218
+ms=100411
+REC tag=TRIAL i=27 attempt=1 phase=recapture
+mean=92.883871
+V=1033.689068
+C=0.343432
+clip=0.021250
+q=0.923457
+hash=D46182F4
+us_capture=201321
+us_score=293165
+ms=101627
+OUTCOME t=27 result=recovered attempts=1 recovery_ms=1703
+REC tag=TRIAL i=28 attempt=0 phase=degraded
+mean=30.031749
+V=0.131052
+C=0.000849
+clip=0.000000
+q=0.082943
+hash=B23BBC3D
+us_capture=192776
+us_score=273909
+ms=102821
+REC tag=TRIAL i=28 attempt=1 phase=recapture
+mean=92.951464
+V=1029.762897
+C=0.343287
+clip=0.021250
+q=0.923457
+hash=45C15FD7
+us_capture=200668
+us_score=293147
+ms=104036
+OUTCOME t=28 result=recovered attempts=1 recovery_ms=1702
+REC tag=TRIAL i=29 attempt=0 phase=degraded
+mean=30.031322
+V=0.129694
+C=0.000839
+clip=0.000000
+q=0.082318
+hash=89EF8559
+us_capture=192806
+us_score=273219
+ms=105229
+REC tag=TRIAL i=29 attempt=1 phase=recapture
+mean=92.920821
+V=1028.544824
+C=0.343327
+clip=0.021250
+q=0.923457
+hash=C40175A4
+us_capture=201290
+us_score=293208
+ms=106445
+OUTCOME t=29 result=recovered attempts=1 recovery_ms=1702
+#TRIALS_END
+#RECAP2_END

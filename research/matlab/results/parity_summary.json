@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.1",
+  "generatedUtc": "2026-08-12T12:42:00Z",
+  "definition": {
+    "classification": "positive iff score >= delta",
+    "primaryOutputMonitor": "abs(score-delta) < margin_min",
+    "inputMonitor": "q_image < 0.98",
+    "fusion": "quality_reject OR margin_reject",
+    "legacy": "max(score,1-score) < 0.998244; applicable only at delta=0.5",
+    "thresholdSelection": "post-hoc on all 1000 clean rows; largest strict threshold not exceeding the gate's 62-row clean budget",
+    "interpretation": "cross-language parity and delta sensitivity only; not held-out performance"
+  },
+  "source": {
+    "path": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\joint_table.csv",
+    "componentsPath": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\components_1000.csv",
+    "joinKeys": "uid+condition",
+    "joinComplete": true,
+    "rows": 9000,
+    "patches": 1000,
+    "conditions": 9,
+    "cleanRows": 1000,
+    "degradedRows": 8000,
+    "maxStoredVsRecomputedQ": 4.9992601847126394E-7
+  },
+  "componentParity": {
+    "available": true,
+    "rows": 9000,
+    "maxAbsError": 1.1102230246251565E-16
+  },
+  "pythonReference": {
+    "delta": 0.5,
+    "miss": 125,
+    "gateCaught": 116,
+    "legacyCaught": 117,
+    "legacyUnionCaught": 124,
+    "cleanCount": 62,
+    "legacyDegradedPct": 27.55
+  },
+  "regressionReference": {
+    "delta030": {
+      "delta": 0.3,
+      "miss": 88,
+      "gateCaught": 82,
+      "marginCaught": 81,
+      "unionCaught": 87,
+      "cleanGateCount": 62,
+      "cleanMarginCount": 62,
+      "marginDegradedPct": 20.5875
+    },
+    "delta050": {
+      "delta": 0.5,
+      "miss": 125,
+      "gateCaught": 116,
+      "marginCaught": 117,
+      "unionCaught": 124,
+      "cleanGateCount": 62,
+      "cleanMarginCount": 62,
+      "marginDegradedPct": 27.55
+    }
+  },
+  "checks": {
+    "delta030Miss88": true,
+    "delta030Gate82": true,
+    "delta030Margin81": true,
+    "delta030Union87": true,
+    "delta030CleanGate62": true,
+    "delta030CleanMargin62": true,
+    "delta030DegradedMargin205875": true,
+    "miss125": true,
+    "gate116": true,
+    "legacy117": true,
+    "legacyUnion124": true,
+    "cleanBudget62": true,
+    "legacyDegraded2755": true,
+    "marginEqualsLegacy": true,
+    "qualityEquationParity": true
+  },
+  "rows": [
+    {
+      "delta": 0.3,
+      "margin_min": 0.298584,
+      "n_degraded_positive": 4000,
+      "n_miss": 88,
+      "gate_caught": 82,
+      "margin_caught": 81,
+      "fused_caught": 87,
+      "gate_clean_count": 62,
+      "margin_clean_count": 62,
+      "gate_clean_pct": 6.2,
+      "margin_clean_pct": 6.2,
+      "gate_degraded_pct": 84.262499999999989,
+      "margin_degraded_pct": 20.5875,
+      "legacy_applicable": false,
+      "legacy_tau": 0.998244,
+      "legacy_caught": null,
+      "legacy_clean_count": null,
+      "legacy_clean_pct": null,
+      "legacy_degraded_pct": null,
+      "legacy_union_caught": null
+    },
+    {
+      "delta": 0.5,
+      "margin_min": 0.498244,
+      "n_degraded_positive": 4000,
+      "n_miss": 125,
+      "gate_caught": 116,
+      "margin_caught": 117,
+      "fused_caught": 124,
+      "gate_clean_count": 62,
+      "margin_clean_count": 62,
+      "gate_clean_pct": 6.2,
+      "margin_clean_pct": 6.2,
+      "gate_degraded_pct": 84.262499999999989,
+      "margin_degraded_pct": 27.55,
+      "legacy_applicable": true,
+      "legacy_tau": 0.998244,
+      "legacy_caught": 117,
+      "legacy_clean_count": 62,
+      "legacy_clean_pct": 6.2,
+      "legacy_degraded_pct": 27.55,
+      "legacy_union_caught": 124
+    }
+  ]
+}

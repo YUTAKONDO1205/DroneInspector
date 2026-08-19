@@ -1,0 +1,28 @@
+{
+  "generated": "2026-08-12T21:47:18",
+  "matlabVersion": "24.1.0.2603908 (R2024a) Update 3",
+  "surface": {
+    "file": "blur_response_concrete.csv",
+    "patches": 1000,
+    "levels": 40
+  },
+  "stations": 1000,
+  "delta": 0.3,
+  "marginMin": 0.298584,
+  "gateExtent_m": 0.500081,
+  "tau_M7_s": 0.633565,
+  "arms": {
+    "name": [
+      "FIXED_0.30",
+      "FIXED_0.60",
+      "PA_1_1",
+      "TEXP_1PX_0.60"
+    ],
+    "elapsed_s": [
+      2092.1937046369194,
+      1431.0264503339622,
+      2346.5468314908367,
+      1096.0669481214995
+    ]
+  }
+}

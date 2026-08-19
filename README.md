@@ -1,116 +1,184 @@
 # DroneInspector
 
-開発者: 近藤悠太
+開発者: 近藤悠太 (近畿大学 工学部)
 
-DroneInspector は、狭小インフラ空間を対象にした Sony Spresense ベースの点検支援システムです。
-機体側で画像取得、IMU 記録、microSD 保存、BLE 通知を行い、軽量なエッジ処理で点検作業を補助します。
+狭小インフラ空間を対象にした、Sony Spresense ベースの点検支援システム。
+機体側で画像取得・画質評価・分類・証跡保存・BLE 通知を行い、
+**使えないフレームを黙って通さない** ことを設計の中心に置いている。
 
-## 概要
+> **English summary.** Runtime-supervised robotic infrastructure inspection on a
+> Sony Spresense (Cortex-M4F). The firmware pairs a frozen image-quality gate with
+> an explicit five-state supervisor, a bounded retry, a latched safe stop, and an
+> evidence store whose index is rebuilt by scanning rather than persisted. Every
+> design choice here traces to a measurement in [`research/`](research/).
 
-このリポジトリは、次の 2 つの要素で構成されています。
+---
 
-- Sony Spresense 向けの組み込みファームウェア
-- ひび割れ分類モデルの学習 / 変換スクリプト
+## なぜ画質ゲートが要るのか
 
-組み込み側では、画像取得、IMU 読み取り、microSD への証跡保存、BLE クライアントへの通知を扱います。
-機械学習側では、MobileNetV2 ベースの 2 値分類モデルを学習し、`.tflite` を `models/model_data.cpp` へ変換します。
+遠隔点検はトンネル・配管・危険構造物にカメラを置く。そこには、使えないフレームを
+弾く人がいない。分類器はぼけた画像・白飛びした画像・低コントラストな画像にも
+スコアを返すので、**入力の棄却も委譲もないまま陰性と判定された損傷は silent miss
+になる**。
 
-## 現在の状態
+品質ゲートも、モデル出力の棄却も、どちらも既知の手法である。このリポジトリが持って
+いるのは、それらが監督制御の判断へどう伝播するかを固定した証拠の上で 1 層ずつ
+入れ替えて測った結果と、その結果に合わせて書いたファームウェアである。
 
-本リポジトリは、Spresense アプリケーションとして動かしやすい形に整理されており、現時点では次の処理に対応しています。
+測ってみると、6 つの候補改善のうち **5 つが、それを動機づけている直感とは違う
+振る舞いをした**。詳細は [`research/README.md`](research/README.md)。
 
-- JPEG 画像の microSD 保存
-- IMU サンプリングと CSV ログ保存
-- BLE 通知の土台実装
-- TensorFlow Lite Micro モデルの読み込み
+---
 
-重要:
-同梱しているモデルは `160x160` 入力で学習されていますが、現在のカメラ経路は JPEG 優先です。
-そのため、画像取得 / ログ / 保存の流れは動きますが、完全な機体側推論には、推論用の生画像入力経路を追加する必要があります。
+## 構成
 
-現場テストを止めないため、ファームウェアには保存フォールバックモードを入れています。
+```text
+DroneInspector/
+├── DroneInspector.ino
+├── src/
+│   ├── app/          ループ本体、ラッチ解除コマンド
+│   ├── core/         設定・型・小道具
+│   ├── model/        モデルのバイト配列
+│   └── modules/
+│       ├── camera/       撮像 (YUV422 / JPEG)
+│       ├── quality/      画質指標 q  (Eq.1)
+│       ├── classifier/   TensorFlow Lite Micro
+│       ├── supervisor/   5 状態の監督制御
+│       ├── evidence/     1 レコード 1 不変ファイルのストア
+│       ├── storage/      microSD・イベント CSV
+│       ├── imu/          IMU
+│       ├── ble/          BLE 通知
+│       └── logger/       シリアルログ
+├── docs/ARCHITECTURE.md  設計の根拠と限界
+├── tools/
+│   ├── replay_supervisor.py   SD の証跡から判定を再生する
+│   └── test/                  ホスト側テスト
+├── research/          測定と解析の一次資料
+├── img/
+├── model_create.py, uav_model.py
+└── crack_classifier_mobilenetv2.tflite
+```
 
-- 推論用フレームが取れない場合でも、JPEG と IMU ログは保存する
-- BLE 通知は、実際の推論結果がある場合にだけ送る
+## 動作
+
+```
+撮像 (227x227 グレースケール)
+  → ハッシュ
+  → 画質 q  (Eq.1)
+  → 分類 score
+  → 証跡コミット (1 レコード 1 不変ファイル)
+  → 監督制御 (5 状態)
+      ├─ 受理     → BLE 通知
+      ├─ 再撮像   → N_max = 2 で飽和
+      └─ 安全停止 → ラッチ。解除コマンドが来るまで点検しない
+```
+
+守っている不変条件:
+
+- すべての frame ID が監査の対象になる
+- 棄却は N_max = 2 で飽和する。回復試行は無限に続かない
+- 再撮像をまたいで保持するのは (q, score, frame_id) のタプル 1 組
+- **コミット済みの観測しかタプル候補にならない**
+- 安全ラッチに入ったあとは、受理し得る良いフレームでも通常状態へ戻らない
+- **スコアが無い観測は受理しない**
+
+これらは `tools/test/` でホスト実行して確認している。
 
 ## 使用ハードウェア
 
-- Sony Spresense メインボード
+- Sony Spresense メインボード (CXD5602, Cortex-M4F)
 - Sony HDR Camera Board
 - Spresense Multi-IMU Add-on Board `CXD5602PWBIMU1J`
-- NUS firmware 書き込み済み BLE1507
+- NUS firmware 書き込み済み BLE1507 (nRF52832)
 - microSD カード
 
 ## 使用ソフトウェア
 
-- Arduino for Spresense
+- Arduino for Spresense (core 3.4.5 で確認)
 - TensorFlow Lite for Microcontrollers
-- Camera ライブラリ
-- SDHCI ストレージ
+- Camera / SDHCI / File ライブラリ
 - `Serial2` 経由の BLE UART 通信
 
-## ディレクトリ構成
+## ビルド
 
-```text
-DroneInspector/
-|- app/
-|  |- App.cpp
-|  `- App.h
-|- models/
-|  |- model_data.cpp
-|  `- model_data.h
-|- src/
-|  |- core/
-|  |  |- config.h
-|  |  |- pins.h
-|  |  |- types.h
-|  |  |- utils.cpp
-|  |  `- utils.h
-|  `- modules/
-|     |- ble/
-|     |- camera/
-|     |- classifier/
-|     |- imu/
-|     |- logger/
-|     `- storage/
-|- img/
-|- crack_classifier_mobilenetv2.tflite
-|- DroneInspector.ino
-|- model_create.py
-|- mdoel_create.py
-|- uav_model.py
-`- README.md
-```
-
-## ファームウェアの流れ
-
-1. `storage` / `camera` / `IMU` / `BLE` / `classifier` を初期化する
-2. JPEG フレームを取得する
-3. IMU サンプルを更新する
-4. 推論用フレームの取得を試す
-5. 画像保存とイベントログ追記を行う
-6. 実際の検出結果がある場合だけ BLE 通知を送る
-
-## モデル変換フロー
-
-`uav_model.py` には、Colab ベースの MobileNetV2 学習フローが入っています。
-学習済み `.tflite` を C++ 配列へ変換するには、次を実行します。
+Arduino IDE で `DroneInspector.ino` を開く。または arduino-cli:
 
 ```bash
-python model_create.py
+arduino-cli compile -b SPRESENSE:spresense:spresense .
 ```
 
-`mdoel_create.py` は、古い参照との互換のために残しているエイリアスです。
+TensorFlow Lite Micro ライブラリを入れていない環境ではリンクに失敗する。
+分類器を外した構成での確認もできる (`src/modules/classifier/classifier_module.cpp`
+をスタブに差し替える)。
 
-## Arduino 向けメモ
+> **注意:** Arduino のビルダがコンパイルするのはスケッチ直下と `src/` 以下だけである。
+> 新しい `.cpp` は必ず `src/` の下に置くこと。
 
-- Arduino IDE 上では、環境依存で include 警告が出ることがあります
-- 重要なのは、Spresense のボード環境と必要ライブラリが正しく入っていることです
-- このリポジトリは、`camera` / `BLE` / `IMU` / `storage` を個別に切り分けて確認しやすい構成にしています
+## ホスト側テスト
+
+監督制御と画質ゲートは実機ライブラリに依存しない純粋なロジックなので、
+ホストでビルドして走らせられる。
+
+```powershell
+pwsh tools/test/run_tests.ps1
+```
+
+MSVC または g++ と Python 3 が要る。q はホスト参照実装 (float64) と突き合わせる。
+
+## 証跡の読み出し
+
+SD カードの `EV/` を回収して:
+
+```bash
+python tools/replay_supervisor.py /path/to/SD/EV --csv replay.csv
+python tools/replay_supervisor.py /path/to/SD/EV --check-q   # q を計算し直す
+```
+
+証跡レコードに入っているのは観測だけで、監督制御の判定は入っていない。
+コミットは監督制御より前に走るので、順序上そこには書けないからである。
+代わりに監督制御は観測列の純関数として設計してあり、判定は再生できる。
+
+## 設定
+
+主要なパラメータは `src/core/config.h` にある。
+
+| | 既定値 | 出どころ |
+|---|---|---|
+| `QUALITY_GATE_ENABLED` | `true` | 切ると初期版の JPEG 保存経路に戻る |
+| `Q_V_REF` / `Q_C_REF` | 10.142954… / 0.019227… | 校正 split (seed 42) の clean negative p5 |
+| `Q_MIN` | 0.98 | 同 split で Youden J 最大 |
+| `CONF_THRESHOLD` (δ) | 0.30 | — |
+| `MARGIN_M_MIN` | 0.298584 | δ=0.30 での事後フィット |
+| `SUP_N_MAX` | 2 | 再撮像の飽和回数 |
+
+**閾値は移植しない。** `Q_MIN = 0.98` は撮像系に依存する。実機のカメラで表示ターゲット
+を撮ると、この凍結値は公称フレームを 15 枚中 0 枚しか通さなかった。
+別のカメラ・別の被写体に移すときは、値ではなく手順を移して選び直すこと
+(`research/bench_firmware/QRecapture3`)。
+
+## 主張していないこと
+
+このリポジトリが支えていない主張を、支えているように読ませないための一覧。
+
+- **飛行・現場試験** — 実機の検証は台上条件のみ。表示した対象 1 つ、屋内の無線ペア 1 組
+- **消費電力** — 測定していない。オンターゲット推論の 94.3 s に対する電力は不明
+- **現場精度** — 現場サイトでの評価はしていない
+- **送信元認証** — ラッチ解除の完全性検査は鍵なし CRC-32 で、ナンスは平文で出る。
+  破損・誤アドレス・再送は弾けるが、経路を読める者は受理されるコマンドを組み立てられる
+- **学習の再現** — チェックポイントと学習マニフェストは同梱していない
+- **原子性の証明** — 316 回の中断掃引は「観測された範囲で損失窓がない」であって証明ではない
+- **分類器の実機入力経路** — 未実装。有効にしない限りすべての観測が人へ回る
 
 ## 今後の課題
 
-- 機体側の完全推論に向けて、生画像からモデル入力へつなぐ経路を追加する
-- 配備モデルに合わせて tensor arena とメモリ使用量を調整する
-- 異常時のみ保存するイベント方針をより明確にする
-- Colab 以外でも再現しやすい評価 / 自動化フローを追加する
+- 227×227 グレースケール (ゲート) と 160×160 RGB (分類器) をつなぐ入力経路
+- 配備モデルに合わせた tensor arena とメモリ使用量の調整
+- 消費電力の実測
+- 機体の製作と実飛行
+
+## ライセンス
+
+MIT License — [`LICENSE`](LICENSE) を参照。
+
+外部データセットはこのリポジトリに含まれておらず、それぞれの提供元の条件に従う。
+取得元と固定リビジョンは [`research/external_validation/SOURCES.md`](research/external_validation/SOURCES.md)。

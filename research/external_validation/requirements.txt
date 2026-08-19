@@ -1,0 +1,4 @@
+# The experiment uses the workspace-managed `.venv-tf` environment.
+# Actual package versions are captured in `results/external_summary.json`.
+tensorflow==2.20.0
+keras==3.15.1

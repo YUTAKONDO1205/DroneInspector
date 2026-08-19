@@ -1,0 +1,10 @@
+id,description,losses
+H-1,The supervisor accepts an observation whose image quality is below the calibrated validity bound.,L-1
+H-2,The supervisor retains an evidence tuple whose frame identifier does not correspond to the surface actually imaged.,L-3
+H-3,The supervisor continues the mission after evidence acquisition has persistently failed.,L-1
+H-4,The supervisor escalates although the evidence was valid.,L-2
+H-5,Evidence committed to storage is not recoverable afterwards.,L-5
+H-6,The classifier executed on the target differs numerically from the one that was validated.,L-1;L-2
+H-7,The vehicle traverses at a speed at which a re-observation cannot image the patch it was ordered to re-observe.,L-3
+H-8,The evidence link discards records that the mission required to be delivered.,L-5
+H-9,The vehicle's arrest overshoots the commanded station by more than the design allows.,L-3;L-4

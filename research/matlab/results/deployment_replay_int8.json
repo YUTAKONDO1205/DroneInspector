@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "generatedUtc": "2026-08-11T17:36:19Z",
+  "model": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\models\\inspection_sf.slx",
+  "supervisor_implementation": "Stateflow chart",
+  "baseline_trace": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\mil_yout_trace.csv",
+  "baseline_format": "Keras checkpoint ac3081...2e5c (training format)",
+  "replay_format": "TensorFlow Lite mnv2_full_int8_160.tflite (full-integer int8; the artifact E8 executed on the Spresense)",
+  "replay_score_column": "score_int8",
+  "deployment_log": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_hardware\\results\\int8_target_inference.csv",
+  "scores_replaced": 66222,
+  "max_input_score_shift": 0.93932175,
+  "live_rows": 66222,
+  "rows_with_any_behaviour_difference": 13638,
+  "differing_rows_by_signal": {
+    "transition_id": 13385,
+    "damage_event": 3971,
+    "human_review": 9366,
+    "enqueue": 0,
+    "image_retained": 0,
+    "complete_retained": 0,
+    "safe_termination": 0,
+    "fused_reject": 5179,
+    "consume": 0,
+    "audit_record": 0,
+    "queue_sent_count": 0,
+    "queue_overflow": 0
+  },
+  "aggregate_totals": {
+    "damage_event": {
+      "training_format": 8129,
+      "deployment_format": 4180,
+      "difference": -3949
+    },
+    "human_review": {
+      "training_format": 17475,
+      "deployment_format": 19681,
+      "difference": 2206
+    },
+    "enqueue": {
+      "training_format": 62622,
+      "deployment_format": 62622,
+      "difference": 0
+    },
+    "safe_termination": {
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    "complete_retained": {
+      "training_format": 59678,
+      "deployment_format": 59678,
+      "difference": 0
+    }
+  },
+  "transitions": [
+    {
+      "transition_id": 1,
+      "transition": "DUPLICATE_IGNORED",
+      "training_format": 2160,
+      "deployment_format": 2160,
+      "difference": 0
+    },
+    {
+      "transition_id": 2,
+      "transition": "CAPTURE_RETRY",
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    {
+      "transition_id": 3,
+      "transition": "SAFE_CAPTURE",
+      "training_format": 240,
+      "deployment_format": 240,
+      "difference": 0
+    },
+    {
+      "transition_id": 4,
+      "transition": "STORAGE_RETRY",
+      "training_format": 480,
+      "deployment_format": 480,
+      "difference": 0
+    },
+    {
+      "transition_id": 5,
+      "transition": "SAFE_STORAGE",
+      "training_format": 240,
+      "deployment_format": 240,
+      "difference": 0
+    },
+    {
+      "transition_id": 6,
+      "transition": "REOBSERVE",
+      "training_format": 37029,
+      "deployment_format": 39017,
+      "difference": 1988
+    },
+    {
+      "transition_id": 7,
+      "transition": "ESCALATE",
+      "training_format": 13717,
+      "deployment_format": 16049,
+      "difference": 2332
+    },
+    {
+      "transition_id": 8,
+      "transition": "ACCEPT_POSITIVE",
+      "training_format": 8129,
+      "deployment_format": 4180,
+      "difference": -3949
+    },
+    {
+      "transition_id": 9,
+      "transition": "ACCEPT_NEGATIVE",
+      "training_format": 3747,
+      "deployment_format": 3376,
+      "difference": -371
+    }
+  ],
+  "by_configuration": [
+    {
+      "configuration": "delta_030",
+      "live_rows": 33111,
+      "rows_with_difference": 1379,
+      "damage_event_difference": -61,
+      "human_review_difference": 98
+    },
+    {
+      "configuration": "delta_050",
+      "live_rows": 33111,
+      "rows_with_difference": 12259,
+      "damage_event_difference": -3888,
+      "human_review_difference": 2108
+    }
+  ],
+  "claim_boundary": "Scored on a host CPU with the TFLite reference resolver, the resolver E8 showed the board reproduces bit-exactly on 12 synthetic patterns covering all 68 operators. The board did not score these 9,000 images, and no on-target latency or power is claimed here."
+}

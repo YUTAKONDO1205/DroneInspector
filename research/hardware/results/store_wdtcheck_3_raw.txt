@@ -1,0 +1,5 @@
+﻿#E10CHECK_BEGIN
+wdt_file=absent
+spif_free=1609728
+fs_mounted=1
+#E10CHECK_END

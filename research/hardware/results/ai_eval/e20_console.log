@@ -1,0 +1,73 @@
+[ok] manifest 66 inferences, sha256=3ece7ac5368e45f1...
+[ok] campaign nonce 786559232 echoed by the device
+[ok] plan loaded: arena=768000 weights=2396736 in_bytes=76800
+[..] pinned pattern 0 (94 s)
+[ok] pattern 0 reproduces E8 exactly: out=-86 hash=01658DC5
+[..] pinned pattern 3 (94 s)
+[ok] pattern 3 reproduces E8 exactly: out=-122 hash=F38D8C09
+[ 1/66] P_01386.jpg|gauss_blur_k9|B_ceiling                  out= 127 host= 127 OK 93.7s  ETA 110m
+[ 2/66] P_08754.jpg|gauss_blur_k15|B_ceiling                 out= 127 host= 127 OK 93.7s  ETA 108m
+[ 3/66] P_07653.jpg|gauss_blur_k15|B_ceiling                 out= 127 host= 127 OK 93.7s  ETA 106m
+[ 4/66] P_05184.jpg|motion_blur_15|B_ceiling                 out= 127 host= 127 OK 93.7s  ETA 105m
+[ 5/66] P_00347.jpg|overexpose_2.2|B_ceiling                 out= 127 host= 127 OK 93.7s  ETA 103m
+[ 6/66] P_00889.jpg|gauss_blur_k9|B_edge                     out= -50 host= -50 OK 93.7s  ETA 101m
+[ 7/66] P_07916.jpg|lowcontrast_0.30|B_edge                  out= -50 host= -50 OK 93.7s  ETA 100m
+[ 8/66] P_05762.jpg|lowcontrast_0.30|B_edge                  out= -50 host= -50 OK 93.7s  ETA 98m
+[ 9/66] P_00178.jpg|lowcontrast_0.30|B_edge                  out= -50 host= -50 OK 93.7s  ETA 96m
+[10/66] P_08954.jpg|lowcontrast_0.30|B_edge                  out= -50 host= -50 OK 93.7s  ETA 94m
+[11/66] P_03945.jpg|motion_blur_15|B_gap                     out=-115 host=-115 OK 93.7s  ETA 93m
+[12/66] P_05697.jpg|lowcontrast_0.30|B_gap                   out=-122 host=-122 OK 93.7s  ETA 91m
+[13/66] P_07106.jpg|underexpose_0.35|B_gap                   out=-113 host=-113 OK 93.7s  ETA 89m
+[14/66] P_04763.jpg|lowcontrast_0.30|B_gap                   out=-113 host=-113 OK 93.7s  ETA 88m
+[15/66] P_01524.jpg|lowcontrast_0.30|B_gap                   out=-115 host=-115 OK 93.7s  ETA 86m
+[16/66] P_06848.jpg|gauss_blur_k15|M_miss                    out= -66 host= -66 OK 93.7s  ETA 84m
+[17/66] P_07038.jpg|gauss_blur_k15|M_miss                    out= -86 host= -86 OK 93.7s  ETA 83m
+[18/66] P_07029.jpg|gauss_blur_k5|M_miss                     out= -74 host= -74 OK 93.7s  ETA 81m
+[19/66] P_01521.jpg|gauss_blur_k9|M_miss                     out=-113 host=-113 OK 93.7s  ETA 79m
+[20/66] P_03878.jpg|gauss_blur_k9|M_miss                     out= -58 host= -58 OK 93.7s  ETA 78m
+[21/66] P_00526.jpg|lowcontrast_0.30|M_miss                  out= -66 host= -66 OK 93.7s  ETA 76m
+[22/66] P_05773.jpg|lowcontrast_0.30|M_miss                  out=-123 host=-123 OK 93.7s  ETA 74m
+[23/66] P_02352.jpg|motion_blur_15|M_miss                    out=-120 host=-120 OK 93.7s  ETA 73m
+[24/66] P_05355.jpg|motion_blur_15|M_miss                    out=-111 host=-111 OK 93.7s  ETA 71m
+[25/66] P_07702.jpg|motion_blur_25|M_miss                    out= -92 host= -92 OK 93.7s  ETA 69m
+[26/66] P_00263.jpg|motion_blur_25|M_miss                    out= -66 host= -66 OK 93.7s  ETA 68m
+[27/66] P_02255.jpg|underexpose_0.35|M_miss                  out=-101 host=-101 OK 93.7s  ETA 66m
+[28/66] P_03454.jpg|underexpose_0.35|M_miss                  out=-119 host=-119 OK 93.7s  ETA 64m
+[29/66] P_05681.jpg|lowcontrast_0.30|M_miss                  out=-120 host=-120 OK 93.7s  ETA 62m
+[30/66] P_00118.jpg|clean|U_unbiased                         out= 127 host= 127 OK 93.7s  ETA 61m
+[31/66] P_00831.jpg|clean|U_unbiased                         out= 127 host= 127 OK 93.7s  ETA 59m
+[32/66] N_00347.jpg|clean|U_unbiased                         out=-128 host=-128 OK 93.7s  ETA 57m
+[33/66] N_07566.jpg|clean|U_unbiased                         out=-127 host=-127 OK 93.7s  ETA 56m
+[34/66] P_04835.jpg|gauss_blur_k5|U_unbiased                 out= 127 host= 127 OK 93.7s  ETA 54m
+[35/66] P_07764.jpg|gauss_blur_k5|U_unbiased                 out= 127 host= 127 OK 93.7s  ETA 52m
+[36/66] N_01475.jpg|gauss_blur_k5|U_unbiased                 out=-128 host=-128 OK 93.7s  ETA 51m
+[37/66] N_01624.jpg|gauss_blur_k5|U_unbiased                 out=-128 host=-128 OK 93.7s  ETA 49m
+[38/66] P_00926.jpg|gauss_blur_k9|U_unbiased                 out= 127 host= 127 OK 93.7s  ETA 47m
+[39/66] P_05300.jpg|gauss_blur_k9|U_unbiased                 out= 127 host= 127 OK 93.7s  ETA 46m
+[40/66] N_02642.jpg|gauss_blur_k9|U_unbiased                 out=-128 host=-128 OK 93.7s  ETA 44m
+[41/66] N_02236.jpg|gauss_blur_k9|U_unbiased                 out=-128 host=-128 OK 93.7s  ETA 42m
+[42/66] P_08315.jpg|gauss_blur_k15|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 41m
+[43/66] P_06677.jpg|gauss_blur_k15|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 39m
+[44/66] N_03925.jpg|gauss_blur_k15|U_unbiased                out=-128 host=-128 OK 93.7s  ETA 37m
+[45/66] N_07475.jpg|gauss_blur_k15|U_unbiased                out=-127 host=-127 OK 93.7s  ETA 35m
+[46/66] P_00952.jpg|motion_blur_15|U_unbiased                out=  40 host=  40 OK 93.7s  ETA 34m
+[47/66] P_08112.jpg|motion_blur_15|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 32m
+[48/66] N_07097.jpg|motion_blur_15|U_unbiased                out=-128 host=-128 OK 93.7s  ETA 30m
+[49/66] N_00799.jpg|motion_blur_15|U_unbiased                out=-128 host=-128 OK 93.7s  ETA 29m
+[50/66] P_08144.jpg|motion_blur_25|U_unbiased                out=-121 host=-121 OK 93.7s  ETA 27m
+[51/66] P_09592.jpg|motion_blur_25|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 25m
+[52/66] N_08117.jpg|motion_blur_25|U_unbiased                out=-128 host=-128 OK 93.7s  ETA 24m
+[53/66] N_00228.jpg|motion_blur_25|U_unbiased                out=-128 host=-128 OK 93.7s  ETA 22m
+[54/66] P_05504.jpg|underexpose_0.35|U_unbiased              out= 127 host= 127 OK 93.7s  ETA 20m
+[55/66] P_03177.jpg|underexpose_0.35|U_unbiased              out= 127 host= 127 OK 93.7s  ETA 19m
+[56/66] N_06314.jpg|underexpose_0.35|U_unbiased              out=-128 host=-128 OK 93.7s  ETA 17m
+[57/66] N_03478.jpg|underexpose_0.35|U_unbiased              out=-128 host=-128 OK 93.7s  ETA 15m
+[58/66] P_08954.jpg|overexpose_2.2|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 14m
+[59/66] P_00295.jpg|overexpose_2.2|U_unbiased                out= 127 host= 127 OK 93.7s  ETA 12m
+[60/66] N_05181.jpg|overexpose_2.2|U_unbiased                out=-117 host=-117 OK 93.7s  ETA 10m
+[61/66] N_00429.jpg|overexpose_2.2|U_unbiased                out=-117 host=-117 OK 93.7s  ETA 8m
+[62/66] P_07653.jpg|lowcontrast_0.30|U_unbiased              out= 108 host= 108 OK 93.7s  ETA 7m
+[63/66] P_07973.jpg|lowcontrast_0.30|U_unbiased              out= 126 host= 126 OK 93.7s  ETA 5m
+[64/66] N_05046.jpg|lowcontrast_0.30|U_unbiased              out=-127 host=-127 OK 93.7s  ETA 3m
+[65/66] N_07208.jpg|lowcontrast_0.30|U_unbiased              out=-127 host=-127 OK 93.7s  ETA 2m
+[FATAL] duplicate on-device input hash 8AB38F90: P_00118.jpg|clean|A_anchor and P_00118.jpg|clean|U_unbiased -- the board is not seeing distinct tensors

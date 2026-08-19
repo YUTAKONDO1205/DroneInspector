@@ -1,0 +1,364 @@
+{
+  "checks": [
+    {
+      "check": "keras_checkpoint_sha256",
+      "pass": true,
+      "actual": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+      "expected": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+      "note": ""
+    },
+    {
+      "check": "shipped_tflite_sha256",
+      "pass": true,
+      "actual": "7b1755d363eeb12d...",
+      "expected": "7b1755d363eeb12d...",
+      "note": ""
+    },
+    {
+      "check": "shipped_tflite_bytes",
+      "pass": true,
+      "actual": 2508992,
+      "expected": 2508992,
+      "note": ""
+    },
+    {
+      "check": "our_dr_int8_160_bytes",
+      "pass": true,
+      "actual": 2508728,
+      "expected": 2508728,
+      "note": "differs from shipped by 264 bytes"
+    },
+    {
+      "check": "uid_set_equals_joint_table",
+      "pass": true,
+      "actual": "1000 uids, equal=True",
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "cache_shape_is_9x1000x160x160x3",
+      "pass": true,
+      "actual": [
+        9,
+        1000,
+        160,
+        160,
+        3
+      ],
+      "expected": [
+        9,
+        1000,
+        160,
+        160,
+        3
+      ],
+      "note": ""
+    },
+    {
+      "check": "cache_res_matches_IMG_SIZE",
+      "pass": true,
+      "actual": [
+        160,
+        160
+      ],
+      "expected": [
+        160,
+        160
+      ],
+      "note": ""
+    },
+    {
+      "check": "cache_reproduces_independent_decode_degrade_resize",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "note": "8 uids x 9 conditions, max abs uint8 diff"
+    },
+    {
+      "check": "checkpoint_has_exactly_one_mobilenet_submodel",
+      "pass": true,
+      "actual": [
+        "mobilenetv2_1.00_160"
+      ],
+      "expected": "one",
+      "note": ""
+    },
+    {
+      "check": "checkpoint_params_2259265",
+      "pass": true,
+      "actual": 2259265,
+      "expected": 2259265,
+      "note": ""
+    },
+    {
+      "check": "weight_tensor_count_260",
+      "pass": true,
+      "actual": [
+        260,
+        260
+      ],
+      "expected": 260,
+      "note": ""
+    },
+    {
+      "check": "rebuild_equivalence_at_160_max_abs_delta",
+      "pass": true,
+      "actual": 0.0,
+      "expected": "< 1e-6",
+      "note": "64 real clean patches; INDEPENDENT rebuild (Rescaling layers, not lambda arithmetic)"
+    },
+    {
+      "check": "rebuild_outputs_are_not_degenerate",
+      "pass": true,
+      "actual": [
+        4.2e-05,
+        1.0
+      ],
+      "expected": "spans the 0.5 threshold -- the comparison is not over a constant vector",
+      "note": ""
+    },
+    {
+      "check": "weight_values_bit_identical_at_R128",
+      "pass": true,
+      "actual": {
+        "tensors_differing": 0,
+        "max_abs_delta": 0.0
+      },
+      "expected": 0,
+      "note": "260 tensors, 2,257,984 scalars"
+    },
+    {
+      "check": "weight_values_bit_identical_at_R96",
+      "pass": true,
+      "actual": {
+        "tensors_differing": 0,
+        "max_abs_delta": 0.0
+      },
+      "expected": 0,
+      "note": "260 tensors, 2,257,984 scalars"
+    },
+    {
+      "check": "weight_values_bit_identical_at_R64",
+      "pass": true,
+      "actual": {
+        "tensors_differing": 0,
+        "max_abs_delta": 0.0
+      },
+      "expected": 0,
+      "note": "260 tensors, 2,257,984 scalars"
+    },
+    {
+      "check": "no_join_failures_ds",
+      "pass": true,
+      "actual": {
+        "n": 1800,
+        "nan": 0
+      },
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "no_join_failures_q",
+      "pass": true,
+      "actual": {
+        "n": 1800,
+        "nan": 0
+      },
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "keras_reference_reproduces_joint_table",
+      "pass": true,
+      "actual": 4.996795653910979e-07,
+      "expected": "< 1e-6",
+      "note": "1800 observations (200 uids x 9 conditions); joint_table stores 6 decimals so 5e-7 is the floor"
+    },
+    {
+      "check": "our_dr_int8_160_reproduces_shipped_artifact",
+      "pass": true,
+      "actual": {
+        "max": 0.0,
+        "median": 0.0,
+        "n": 1800
+      },
+      "expected": "< 1e-6",
+      "note": "two DIFFERENT flatbuffers (sha and size differ) scored independently"
+    },
+    {
+      "check": "shipped_scores_are_not_constant",
+      "pass": true,
+      "actual": {
+        "std": 0.1552094102716267,
+        "min": 0.00018706150876823813,
+        "max": 1.0
+      },
+      "expected": "> 0.01",
+      "note": "guards against a degenerate all-equal comparison"
+    },
+    {
+      "check": "E3_csv_rows_9000",
+      "pass": true,
+      "actual": 9000,
+      "expected": 9000,
+      "note": ""
+    },
+    {
+      "check": "E3_csv_no_nan_scores",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "E3_score_gap_max_recomputed",
+      "pass": true,
+      "actual": {
+        "recomputed": 0.646298588,
+        "published": 0.6462985873222351,
+        "delta": 6.777648442479745e-10
+      },
+      "expected": "|delta| < 5e-9",
+      "note": ""
+    },
+    {
+      "check": "E3_score_gap_median_recomputed",
+      "pass": true,
+      "actual": {
+        "recomputed": 9.12294999999784e-05,
+        "published": 9.122927258431446e-05,
+        "delta": 2.274156639370771e-10
+      },
+      "expected": "|delta| < 5e-9",
+      "note": ""
+    },
+    {
+      "check": "E3_score_gap_mean_recomputed",
+      "pass": true,
+      "actual": {
+        "recomputed": 0.005090497592222222,
+        "published": 0.005090497603424663,
+        "delta": -1.1202440884650056e-11
+      },
+      "expected": "|delta| < 5e-9",
+      "note": ""
+    },
+    {
+      "check": "E3_score_gap_p99_recomputed",
+      "pass": true,
+      "actual": {
+        "recomputed": 0.1373976304300005,
+        "published": 0.13739762991666846,
+        "delta": 5.133320435390942e-10
+      },
+      "expected": "|delta| < 5e-9",
+      "note": ""
+    },
+    {
+      "check": "E3_class_flips_d0.30",
+      "pass": true,
+      "actual": 25,
+      "expected": 25,
+      "note": ""
+    },
+    {
+      "check": "E3_margin_flips_d0.30",
+      "pass": true,
+      "actual": 394,
+      "expected": 394,
+      "note": ""
+    },
+    {
+      "check": "E3_fused_flips_d0.30",
+      "pass": true,
+      "actual": 42,
+      "expected": 42,
+      "note": ""
+    },
+    {
+      "check": "E3_class_positive_keras_d0.30",
+      "pass": true,
+      "actual": 4418,
+      "expected": 4418,
+      "note": ""
+    },
+    {
+      "check": "E3_class_positive_tflite_d0.30",
+      "pass": true,
+      "actual": 4405,
+      "expected": 4405,
+      "note": ""
+    },
+    {
+      "check": "E3_class_flips_d0.50",
+      "pass": true,
+      "actual": 40,
+      "expected": 40,
+      "note": ""
+    },
+    {
+      "check": "E3_margin_flips_d0.50",
+      "pass": true,
+      "actual": 485,
+      "expected": 485,
+      "note": ""
+    },
+    {
+      "check": "E3_fused_flips_d0.50",
+      "pass": true,
+      "actual": 85,
+      "expected": 85,
+      "note": ""
+    },
+    {
+      "check": "E3_class_positive_keras_d0.50",
+      "pass": true,
+      "actual": 4378,
+      "expected": 4378,
+      "note": ""
+    },
+    {
+      "check": "E3_class_positive_tflite_d0.50",
+      "pass": true,
+      "actual": 4362,
+      "expected": 4362,
+      "note": ""
+    },
+    {
+      "check": "E7_shipped_arm_matches_E3_score_tflite",
+      "pass": true,
+      "actual": {
+        "max": 4.997863234379452e-10,
+        "n": 1800
+      },
+      "expected": "< 1e-6",
+      "note": "E3 stores 6 decimals"
+    },
+    {
+      "check": "E7_keras_ref_matches_E3_score_keras",
+      "pass": true,
+      "actual": {
+        "max": 4.983825574456091e-10,
+        "n": 1800
+      },
+      "expected": "< 1e-6",
+      "note": ""
+    },
+    {
+      "check": "E7_subset_max_gap_does_not_exceed_E3_full_set_max",
+      "pass": true,
+      "actual": {
+        "subset_max": 0.47633400559425354,
+        "E3_full_max": 0.6462985873222351
+      },
+      "expected": "subset max <= full-set max",
+      "note": ""
+    }
+  ],
+  "n_fail": 0,
+  "fails": [],
+  "rebuild_equivalence_delta": 0.5,
+  "keras_vs_joint_table_max": 4.996795653910979e-07,
+  "shipped_vs_ours_max": 0.0,
+  "n_observations_cross_checked": 1800
+}

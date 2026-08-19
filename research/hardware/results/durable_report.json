@@ -1,0 +1,1397 @@
+{
+  "experiment": "E13 evidence-store durability: image payloads, extended endurance, and real loss of rail voltage",
+  "medium": "on-board SPI-Flash, SmartFS, mount /mnt/spif",
+  "image_payload_arms": {
+    "320x240": {
+      "cycles": 30,
+      "w": 320,
+      "h": 240,
+      "camera_begin": 0,
+      "still_format": 0,
+      "grabfail": 0,
+      "jpeg_min": 4416,
+      "jpeg_max": 4640,
+      "jpeg_mean": 4487,
+      "ok": 30,
+      "open_fail": 0,
+      "write_fail": 0,
+      "read_fail": 0,
+      "short_fail": 0,
+      "crc_fail": 0,
+      "us_write_min": 89537,
+      "us_write_max": 91612,
+      "us_write_mean": 90416,
+      "us_read_min": 20221,
+      "us_read_max": 20324,
+      "us_read_mean": 20268,
+      "spif_free": 4100096,
+      "n_records": 30,
+      "distinct_hashes": 30,
+      "truncated": 0,
+      "us_write_median": 90254.0,
+      "us_read_median": 20263.5
+    },
+    "640x480": {
+      "cycles": 30,
+      "w": 640,
+      "h": 480,
+      "camera_begin": 0,
+      "still_format": 0,
+      "grabfail": 0,
+      "jpeg_min": 21792,
+      "jpeg_max": 22944,
+      "jpeg_mean": 22057,
+      "ok": 30,
+      "open_fail": 0,
+      "write_fail": 0,
+      "read_fail": 0,
+      "short_fail": 0,
+      "crc_fail": 0,
+      "us_write_min": 181179,
+      "us_write_max": 185940,
+      "us_write_mean": 182781,
+      "us_read_min": 53618,
+      "us_read_max": 54137,
+      "us_read_mean": 53732,
+      "spif_free": 3969024,
+      "n_records": 30,
+      "distinct_hashes": 30,
+      "truncated": 0,
+      "us_write_median": 182415.5,
+      "us_read_median": 53740.0
+    },
+    "1280x960": {
+      "cycles": 30,
+      "w": 1280,
+      "h": 960,
+      "camera_begin": 0,
+      "still_format": 0,
+      "grabfail": 0,
+      "jpeg_min": 92448,
+      "jpeg_max": 102560,
+      "jpeg_mean": 97716,
+      "ok": 30,
+      "open_fail": 0,
+      "write_fail": 0,
+      "read_fail": 0,
+      "short_fail": 0,
+      "crc_fail": 0,
+      "us_write_min": 571358,
+      "us_write_max": 628558,
+      "us_write_mean": 597295,
+      "us_read_min": 193875,
+      "us_read_max": 217697,
+      "us_read_mean": 203287,
+      "spif_free": 3383296,
+      "n_records": 30,
+      "distinct_hashes": 30,
+      "truncated": 0,
+      "us_write_median": 596220.0,
+      "us_read_median": 202840.5
+    }
+  },
+  "image_payload_records": {
+    "320x240": [
+      {
+        "c": 0,
+        "jpeg_bytes": 4640,
+        "stored_bytes": 4640,
+        "hash": "C7AC9911",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90269,
+        "us_read": 20294
+      },
+      {
+        "c": 1,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "EA22A9AA",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89983,
+        "us_read": 20263
+      },
+      {
+        "c": 2,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "AFBCB5E4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89537,
+        "us_read": 20263
+      },
+      {
+        "c": 3,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "74D07141",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89812,
+        "us_read": 20263
+      },
+      {
+        "c": 4,
+        "jpeg_bytes": 4544,
+        "stored_bytes": 4544,
+        "hash": "4D935275",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90116,
+        "us_read": 20264
+      },
+      {
+        "c": 5,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "63A9E540",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89811,
+        "us_read": 20263
+      },
+      {
+        "c": 6,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "D0C0E865",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91612,
+        "us_read": 20293
+      },
+      {
+        "c": 7,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "1C32800",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90117,
+        "us_read": 20313
+      },
+      {
+        "c": 8,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "675C35AA",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89750,
+        "us_read": 20294
+      },
+      {
+        "c": 9,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "A8847643",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90025,
+        "us_read": 20221
+      },
+      {
+        "c": 10,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "23EC5BCB",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90452,
+        "us_read": 20264
+      },
+      {
+        "c": 11,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "18A90FA5",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90208,
+        "us_read": 20252
+      },
+      {
+        "c": 12,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "CE3D9060",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90788,
+        "us_read": 20294
+      },
+      {
+        "c": 13,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "D35150E9",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90544,
+        "us_read": 20263
+      },
+      {
+        "c": 14,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "569632FF",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91032,
+        "us_read": 20294
+      },
+      {
+        "c": 15,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "D90E6037",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91367,
+        "us_read": 20264
+      },
+      {
+        "c": 16,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "B0994AA4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91520,
+        "us_read": 20233
+      },
+      {
+        "c": 17,
+        "jpeg_bytes": 4416,
+        "stored_bytes": 4416,
+        "hash": "E0F10FF9",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90880,
+        "us_read": 20263
+      },
+      {
+        "c": 18,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "C4DE6EF8",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90758,
+        "us_read": 20232
+      },
+      {
+        "c": 19,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "3F7FCBB8",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91002,
+        "us_read": 20293
+      },
+      {
+        "c": 20,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "5B4A2F62",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 91002,
+        "us_read": 20263
+      },
+      {
+        "c": 21,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "42F0E272",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90788,
+        "us_read": 20324
+      },
+      {
+        "c": 22,
+        "jpeg_bytes": 4544,
+        "stored_bytes": 4544,
+        "hash": "76639C00",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90635,
+        "us_read": 20294
+      },
+      {
+        "c": 23,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "90BB6427",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90270,
+        "us_read": 20263
+      },
+      {
+        "c": 24,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "75CE048",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90208,
+        "us_read": 20294
+      },
+      {
+        "c": 25,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "2479660E",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89994,
+        "us_read": 20264
+      },
+      {
+        "c": 26,
+        "jpeg_bytes": 4512,
+        "stored_bytes": 4512,
+        "hash": "C26DB117",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90025,
+        "us_read": 20264
+      },
+      {
+        "c": 27,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "7E97EBE2",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90209,
+        "us_read": 20232
+      },
+      {
+        "c": 28,
+        "jpeg_bytes": 4480,
+        "stored_bytes": 4480,
+        "hash": "7724A99A",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 90239,
+        "us_read": 20233
+      },
+      {
+        "c": 29,
+        "jpeg_bytes": 4448,
+        "stored_bytes": 4448,
+        "hash": "BB7FD29F",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 89537,
+        "us_read": 20233
+      }
+    ],
+    "640x480": [
+      {
+        "c": 0,
+        "jpeg_bytes": 22944,
+        "stored_bytes": 22944,
+        "hash": "5DD09B1",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 183865,
+        "us_read": 54137
+      },
+      {
+        "c": 1,
+        "jpeg_bytes": 21952,
+        "stored_bytes": 21952,
+        "hash": "8C909F5",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181882,
+        "us_read": 53710
+      },
+      {
+        "c": 2,
+        "jpeg_bytes": 22016,
+        "stored_bytes": 22016,
+        "hash": "A6C7D45A",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182431,
+        "us_read": 53710
+      },
+      {
+        "c": 3,
+        "jpeg_bytes": 22048,
+        "stored_bytes": 22048,
+        "hash": "7AA0CF36",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181534,
+        "us_read": 53710
+      },
+      {
+        "c": 4,
+        "jpeg_bytes": 21792,
+        "stored_bytes": 21792,
+        "hash": "20BB6891",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181607,
+        "us_read": 53618
+      },
+      {
+        "c": 5,
+        "jpeg_bytes": 21952,
+        "stored_bytes": 21952,
+        "hash": "5BFBEF12",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181484,
+        "us_read": 53649
+      },
+      {
+        "c": 6,
+        "jpeg_bytes": 21952,
+        "stored_bytes": 21952,
+        "hash": "7751FE73",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182767,
+        "us_read": 53698
+      },
+      {
+        "c": 7,
+        "jpeg_bytes": 21984,
+        "stored_bytes": 21984,
+        "hash": "4508EEF4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181179,
+        "us_read": 53679
+      },
+      {
+        "c": 8,
+        "jpeg_bytes": 21952,
+        "stored_bytes": 21952,
+        "hash": "29FF2E06",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 184262,
+        "us_read": 53618
+      },
+      {
+        "c": 9,
+        "jpeg_bytes": 22016,
+        "stored_bytes": 22016,
+        "hash": "43151234",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 184677,
+        "us_read": 53679
+      },
+      {
+        "c": 10,
+        "jpeg_bytes": 22112,
+        "stored_bytes": 22112,
+        "hash": "9E777209",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 184414,
+        "us_read": 53771
+      },
+      {
+        "c": 11,
+        "jpeg_bytes": 21952,
+        "stored_bytes": 21952,
+        "hash": "A2300BC4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 183560,
+        "us_read": 53740
+      },
+      {
+        "c": 12,
+        "jpeg_bytes": 21888,
+        "stored_bytes": 21888,
+        "hash": "235040E0",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182156,
+        "us_read": 53618
+      },
+      {
+        "c": 13,
+        "jpeg_bytes": 21984,
+        "stored_bytes": 21984,
+        "hash": "F4A23871",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182327,
+        "us_read": 53680
+      },
+      {
+        "c": 14,
+        "jpeg_bytes": 22048,
+        "stored_bytes": 22048,
+        "hash": "16E00D4E",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182156,
+        "us_read": 53740
+      },
+      {
+        "c": 15,
+        "jpeg_bytes": 22048,
+        "stored_bytes": 22048,
+        "hash": "5AEF89",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182400,
+        "us_read": 53740
+      },
+      {
+        "c": 16,
+        "jpeg_bytes": 22112,
+        "stored_bytes": 22112,
+        "hash": "5CDA11DD",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182583,
+        "us_read": 53740
+      },
+      {
+        "c": 17,
+        "jpeg_bytes": 22112,
+        "stored_bytes": 22112,
+        "hash": "CF8834FA",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181808,
+        "us_read": 53802
+      },
+      {
+        "c": 18,
+        "jpeg_bytes": 22016,
+        "stored_bytes": 22016,
+        "hash": "8F13B1EB",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182888,
+        "us_read": 53771
+      },
+      {
+        "c": 19,
+        "jpeg_bytes": 22080,
+        "stored_bytes": 22080,
+        "hash": "B5B145F5",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181943,
+        "us_read": 53740
+      },
+      {
+        "c": 20,
+        "jpeg_bytes": 22176,
+        "stored_bytes": 22176,
+        "hash": "FAC112F1",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 184811,
+        "us_read": 53740
+      },
+      {
+        "c": 21,
+        "jpeg_bytes": 22112,
+        "stored_bytes": 22112,
+        "hash": "6DA64B87",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182480,
+        "us_read": 53771
+      },
+      {
+        "c": 22,
+        "jpeg_bytes": 22112,
+        "stored_bytes": 22112,
+        "hash": "21539B6A",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 184903,
+        "us_read": 53831
+      },
+      {
+        "c": 23,
+        "jpeg_bytes": 21984,
+        "stored_bytes": 21984,
+        "hash": "B1A7A82",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182553,
+        "us_read": 53679
+      },
+      {
+        "c": 24,
+        "jpeg_bytes": 22016,
+        "stored_bytes": 22016,
+        "hash": "E8CA6574",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 185940,
+        "us_read": 53740
+      },
+      {
+        "c": 25,
+        "jpeg_bytes": 22048,
+        "stored_bytes": 22048,
+        "hash": "E9F4EF02",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182114,
+        "us_read": 53649
+      },
+      {
+        "c": 26,
+        "jpeg_bytes": 22080,
+        "stored_bytes": 22080,
+        "hash": "AAB1936F",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182583,
+        "us_read": 53771
+      },
+      {
+        "c": 27,
+        "jpeg_bytes": 22144,
+        "stored_bytes": 22144,
+        "hash": "3921E205",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 181881,
+        "us_read": 53771
+      },
+      {
+        "c": 28,
+        "jpeg_bytes": 22016,
+        "stored_bytes": 22016,
+        "hash": "6644F124",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182248,
+        "us_read": 53679
+      },
+      {
+        "c": 29,
+        "jpeg_bytes": 22080,
+        "stored_bytes": 22080,
+        "hash": "BA697A77",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 182023,
+        "us_read": 53801
+      }
+    ],
+    "1280x960": [
+      {
+        "c": 0,
+        "jpeg_bytes": 102560,
+        "stored_bytes": 102560,
+        "hash": "9D94BB57",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 628558,
+        "us_read": 217697
+      },
+      {
+        "c": 1,
+        "jpeg_bytes": 97472,
+        "stored_bytes": 97472,
+        "hash": "3D337055",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 593086,
+        "us_read": 202480
+      },
+      {
+        "c": 2,
+        "jpeg_bytes": 97888,
+        "stored_bytes": 97888,
+        "hash": "4F0820A4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599476,
+        "us_read": 202804
+      },
+      {
+        "c": 3,
+        "jpeg_bytes": 97888,
+        "stored_bytes": 97888,
+        "hash": "EAF6F0F4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594520,
+        "us_read": 202877
+      },
+      {
+        "c": 4,
+        "jpeg_bytes": 97920,
+        "stored_bytes": 97920,
+        "hash": "1A4875B6",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599373,
+        "us_read": 202908
+      },
+      {
+        "c": 5,
+        "jpeg_bytes": 97952,
+        "stored_bytes": 97952,
+        "hash": "A32F76E9",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599842,
+        "us_read": 202927
+      },
+      {
+        "c": 6,
+        "jpeg_bytes": 98016,
+        "stored_bytes": 98016,
+        "hash": "ED4BB4BC",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 595436,
+        "us_read": 202785
+      },
+      {
+        "c": 7,
+        "jpeg_bytes": 97696,
+        "stored_bytes": 97696,
+        "hash": "8FA9D6A0",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594258,
+        "us_read": 202816
+      },
+      {
+        "c": 8,
+        "jpeg_bytes": 98144,
+        "stored_bytes": 98144,
+        "hash": "1BC3341F",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 610859,
+        "us_read": 207687
+      },
+      {
+        "c": 9,
+        "jpeg_bytes": 97728,
+        "stored_bytes": 97728,
+        "hash": "19EEF355",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 597420,
+        "us_read": 202663
+      },
+      {
+        "c": 10,
+        "jpeg_bytes": 97856,
+        "stored_bytes": 97856,
+        "hash": "27F706A2",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599708,
+        "us_read": 202877
+      },
+      {
+        "c": 11,
+        "jpeg_bytes": 94752,
+        "stored_bytes": 94752,
+        "hash": "D9A69698",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 587410,
+        "us_read": 201596
+      },
+      {
+        "c": 12,
+        "jpeg_bytes": 97952,
+        "stored_bytes": 97952,
+        "hash": "4529484B",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594368,
+        "us_read": 202785
+      },
+      {
+        "c": 13,
+        "jpeg_bytes": 97984,
+        "stored_bytes": 97984,
+        "hash": "43E5F7FE",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 598518,
+        "us_read": 202938
+      },
+      {
+        "c": 14,
+        "jpeg_bytes": 97600,
+        "stored_bytes": 97600,
+        "hash": "C800131F",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 593739,
+        "us_read": 202633
+      },
+      {
+        "c": 15,
+        "jpeg_bytes": 97984,
+        "stored_bytes": 97984,
+        "hash": "19CAEDE8",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599323,
+        "us_read": 202866
+      },
+      {
+        "c": 16,
+        "jpeg_bytes": 97600,
+        "stored_bytes": 97600,
+        "hash": "16674D70",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594429,
+        "us_read": 202633
+      },
+      {
+        "c": 17,
+        "jpeg_bytes": 97632,
+        "stored_bytes": 97632,
+        "hash": "E8BE4917",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594124,
+        "us_read": 202785
+      },
+      {
+        "c": 18,
+        "jpeg_bytes": 97856,
+        "stored_bytes": 97856,
+        "hash": "1C4D1AE",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594307,
+        "us_read": 202877
+      },
+      {
+        "c": 19,
+        "jpeg_bytes": 97728,
+        "stored_bytes": 97728,
+        "hash": "CC8B0E77",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 598274,
+        "us_read": 202816
+      },
+      {
+        "c": 20,
+        "jpeg_bytes": 97920,
+        "stored_bytes": 97920,
+        "hash": "E21D704B",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 597004,
+        "us_read": 202907
+      },
+      {
+        "c": 21,
+        "jpeg_bytes": 98112,
+        "stored_bytes": 98112,
+        "hash": "BF513B1E",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 607319,
+        "us_read": 207596
+      },
+      {
+        "c": 22,
+        "jpeg_bytes": 97856,
+        "stored_bytes": 97856,
+        "hash": "103DAE0D",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594379,
+        "us_read": 202927
+      },
+      {
+        "c": 23,
+        "jpeg_bytes": 97472,
+        "stored_bytes": 97472,
+        "hash": "6BE4F3F7",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 598488,
+        "us_read": 202724
+      },
+      {
+        "c": 24,
+        "jpeg_bytes": 97984,
+        "stored_bytes": 97984,
+        "hash": "460574CE",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 595039,
+        "us_read": 202846
+      },
+      {
+        "c": 25,
+        "jpeg_bytes": 97792,
+        "stored_bytes": 97792,
+        "hash": "25EAD",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599221,
+        "us_read": 202633
+      },
+      {
+        "c": 26,
+        "jpeg_bytes": 97920,
+        "stored_bytes": 97920,
+        "hash": "4903DF82",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 594734,
+        "us_read": 202938
+      },
+      {
+        "c": 27,
+        "jpeg_bytes": 92448,
+        "stored_bytes": 92448,
+        "hash": "91A8C5B4",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 571358,
+        "us_read": 193875
+      },
+      {
+        "c": 28,
+        "jpeg_bytes": 97888,
+        "stored_bytes": 97888,
+        "hash": "31919D55",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 599263,
+        "us_read": 202907
+      },
+      {
+        "c": 29,
+        "jpeg_bytes": 97888,
+        "stored_bytes": 97888,
+        "hash": "E085B41",
+        "ok": 1,
+        "fk": 0,
+        "us_write": 595021,
+        "us_read": 202835
+      }
+    ]
+  },
+  "endurance_arm": {
+    "cycles": 20000,
+    "bytes": 1024,
+    "spif_free_before": 3383296,
+    "first_fail_at": -1,
+    "ok": 20000,
+    "open_fail": 0,
+    "write_fail": 0,
+    "read_fail": 0,
+    "short_fail": 0,
+    "crc_fail": 0,
+    "us_write_min": 69456,
+    "us_write_max": 78429,
+    "us_write_mean": 72634,
+    "us_read_min": 12237,
+    "us_read_max": 12409,
+    "us_read_mean": 12311,
+    "spif_free": 3252224
+  },
+  "write_cost_model": {
+    "fixed_us": 64316.289019877324,
+    "per_byte_us": 5.439728254791309,
+    "fitted_on": "camera arms only",
+    "points": [
+      {
+        "bytes": 4487.0,
+        "us": 90254.0
+      },
+      {
+        "bytes": 22057.0,
+        "us": 182415.5
+      },
+      {
+        "bytes": 97716.0,
+        "us": 596220.0
+      }
+    ],
+    "predicted_1024B_us": 69886.57075278362
+  },
+  "one_kb_extrapolation_checks": {
+    "E13_endurance_1k": {
+      "measured_us": 72634.0,
+      "predicted_us": 69886.57075278362,
+      "rel_err": 0.037825663562744444
+    },
+    "E10_1k": {
+      "measured_us": 69341.94333333333,
+      "predicted_us": 69886.57075278362,
+      "rel_err": 0.007854227805993486
+    }
+  },
+  "power_cut_arms": {
+    "1k": {
+      "checks": [
+        {
+          "label": "1",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3252224,
+            "journal": "absent",
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "2",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 10,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "3",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal": "absent",
+            "record_magic_ok": 1,
+            "record_seq": 5,
+            "record_declared_len": 1024,
+            "record_declared_crc": "930190B0",
+            "record_bytes_total": 1040,
+            "record_payload_bytes": 1024,
+            "record_payload_crc": "930190B0",
+            "stale_vs_journal": 0,
+            "verdict": "valid"
+          }
+        },
+        {
+          "label": "4",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal": "absent",
+            "record_magic_ok": 1,
+            "record_seq": 4,
+            "record_declared_len": 1024,
+            "record_declared_crc": "1FFD9184",
+            "record_bytes_total": 1040,
+            "record_payload_bytes": 1024,
+            "record_payload_crc": "1FFD9184",
+            "stale_vs_journal": 0,
+            "verdict": "valid"
+          }
+        },
+        {
+          "label": "5",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 3,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "6",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal": "absent",
+            "record_magic_ok": 1,
+            "record_seq": 4,
+            "record_declared_len": 1024,
+            "record_declared_crc": "1FFD9184",
+            "record_bytes_total": 1040,
+            "record_payload_bytes": 1024,
+            "record_payload_crc": "1FFD9184",
+            "stale_vs_journal": 0,
+            "verdict": "valid"
+          }
+        },
+        {
+          "label": "7",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 3,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "8",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal": "absent",
+            "record_magic_ok": 1,
+            "record_seq": 3,
+            "record_declared_len": 1024,
+            "record_declared_crc": "7BB24D53",
+            "record_bytes_total": 1040,
+            "record_payload_bytes": 1024,
+            "record_payload_crc": "7BB24D53",
+            "stale_vs_journal": 0,
+            "verdict": "valid"
+          }
+        },
+        {
+          "label": "final",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 3,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        }
+      ],
+      "cut_phases": [
+        "in_write",
+        "after_close",
+        "after_close",
+        "in_write",
+        "after_close",
+        "after_close",
+        "after_close",
+        "after_close"
+      ]
+    },
+    "img": {
+      "checks": [
+        {
+          "label": "1",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 3,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "2",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 2,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "3",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "4",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "5",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "6",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "7",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "8",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "9",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "10",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        },
+        {
+          "label": "final",
+          "kv": {
+            "fs_mounted": 1,
+            "spif_free": 3248128,
+            "journal_seq": 1,
+            "record": "absent",
+            "verdict": "absent"
+          }
+        }
+      ],
+      "cut_phases": [
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write",
+        "in_write"
+      ]
+    }
+  },
+  "power_cut_verdicts": [
+    "absent",
+    "valid",
+    "valid",
+    "absent",
+    "valid",
+    "absent",
+    "valid",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent",
+    "absent"
+  ],
+  "power_cut_index_states": [
+    "dangling_index",
+    "orphan_record",
+    "orphan_record",
+    "dangling_index",
+    "orphan_record",
+    "dangling_index",
+    "orphan_record",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index",
+    "dangling_index"
+  ],
+  "power_cut_torn_commits": 18,
+  "power_cut_method": "a human pulls the USB cable while the commit loop is running. This removes rail voltage, which the E10 watchdog reset did not.",
+  "checks": [
+    {
+      "name": "D1 every camera-JPEG write verified by read-back CRC",
+      "pass": true,
+      "detail": "90 JPEGs across 3 capture resolutions, 0 failures"
+    },
+    {
+      "name": "D2 every camera frame distinct",
+      "pass": true,
+      "detail": "no repeated frame hash"
+    },
+    {
+      "name": "D3 stored bytes == JPEG bytes for every record",
+      "pass": true,
+      "detail": "whole payload stored"
+    },
+    {
+      "name": "D4 endurance run completed with no failure",
+      "pass": true,
+      "detail": "20000 of 20000 cycles verified, first failure at -1"
+    },
+    {
+      "name": "D5 the image-payload cost model extrapolates to both independent 1 KB measurements",
+      "pass": true,
+      "detail": "E13_endurance_1k: 3.8%, E10_1k: 0.8%"
+    },
+    {
+      "name": "P1 filesystem remounts after every real power cut",
+      "pass": true,
+      "detail": "18 cuts, all remounted"
+    },
+    {
+      "name": "P2 no power cut left an openable-but-wrong record",
+      "pass": true,
+      "detail": "18 cuts, 0 openable-but-wrong"
+    },
+    {
+      "name": "P3 torn multi-file commits counted",
+      "pass": true,
+      "detail": "18 of 18 cuts left record and index disagreeing {'dangling_index': 14, 'orphan_record': 4}"
+    }
+  ],
+  "not_established": "endurance beyond the exercised cycle count; temperature and ageing are not varied."
+}

@@ -1,0 +1,62 @@
+# NOTE: assembled from three host attachments to ONE continuous device run.
+# The host listener timed out twice (the per-cycle wall time is ~184 ms, not the
+# ~72 ms of the write itself, so 20,000 cycles took ~61 min and overran the
+# host deadline). Progress lines for c=15000 and c=15500 were emitted while no
+# host was attached and are lost. The device-side final counters are authoritative.
+#E13END_BEGIN
+cycles=20000
+bytes=1024
+spif_free_before=3383296
+progress c=0 ok=1 us_write=73943 spif_free=3379200
+progress c=500 ok=501 us_write=71348 spif_free=3252224
+progress c=1000 ok=1001 us_write=71776 spif_free=3252224
+progress c=1500 ok=1501 us_write=71440 spif_free=3252224
+progress c=2000 ok=2001 us_write=71837 spif_free=3252224
+progress c=2500 ok=2501 us_write=76658 spif_free=3252224
+progress c=3000 ok=3001 us_write=72203 spif_free=3252224
+progress c=3500 ok=3501 us_write=72600 spif_free=3252224
+progress c=4000 ok=4001 us_write=72112 spif_free=3252224
+progress c=4500 ok=4501 us_write=72020 spif_free=3252224
+progress c=5000 ok=5001 us_write=76842 spif_free=3252224
+progress c=5500 ok=5501 us_write=72111 spif_free=3252224
+progress c=6000 ok=6001 us_write=72630 spif_free=3252224
+progress c=6500 ok=6501 us_write=72692 spif_free=3252224
+progress c=7000 ok=7001 us_write=71989 spif_free=3252224
+progress c=7500 ok=7501 us_write=75713 spif_free=3252224
+progress c=8000 ok=8001 us_write=72508 spif_free=3252224
+progress c=8500 ok=8501 us_write=72234 spif_free=3252224
+progress c=9000 ok=9001 us_write=72405 spif_free=3252224
+progress c=9500 ok=9501 us_write=72081 spif_free=3252224
+progress c=10000 ok=10001 us_write=72081 spif_free=3252224
+progress c=10500 ok=10501 us_write=72447 spif_free=3252224
+progress c=11000 ok=11001 us_write=73241 spif_free=3252224
+progress c=11500 ok=11501 us_write=72264 spif_free=3252224
+progress c=12000 ok=12001 us_write=72692 spif_free=3252224
+progress c=12500 ok=12501 us_write=72813 spif_free=3252224
+progress c=13000 ok=13001 us_write=72569 spif_free=3252224
+progress c=13500 ok=13501 us_write=72112 spif_free=3252224
+progress c=14000 ok=14001 us_write=73637 spif_free=3252224
+progress c=14500 ok=14501 us_write=71917 spif_free=3252224
+progress c=16000 ok=16001 us_write=72447 spif_free=3252224
+progress c=16500 ok=16501 us_write=73210 spif_free=3252224
+progress c=17000 ok=17001 us_write=71899 spif_free=3252224
+progress c=17500 ok=17501 us_write=73179 spif_free=3252224
+progress c=18000 ok=18001 us_write=72752 spif_free=3252224
+progress c=18500 ok=18501 us_write=72509 spif_free=3252224
+progress c=19000 ok=19001 us_write=73119 spif_free=3252224
+progress c=19500 ok=19501 us_write=72509 spif_free=3252224
+first_fail_at=-1
+ok=20000
+open_fail=0
+write_fail=0
+read_fail=0
+short_fail=0
+crc_fail=0
+us_write_min=69456
+us_write_max=78429
+us_write_mean=72634
+us_read_min=12237
+us_read_max=12409
+us_read_mean=12311
+spif_free=3252224
+#E13END_END

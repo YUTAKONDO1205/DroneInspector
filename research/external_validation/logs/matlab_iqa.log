@@ -1,0 +1,21 @@
+run_iqa start 2026-08-08 06:21:05 *
+MATLAB 24.1.0.2603908 (R2024a) Update 3
+toolbox Image Processing Toolbox                      installed=1
+toolbox Statistics and Machine Learning Toolbox       installed=0
+processed image 25/330 (225 observations)
+processed image 50/330 (450 observations)
+processed image 75/330 (675 observations)
+processed image 100/330 (900 observations)
+processed image 125/330 (1125 observations)
+processed image 150/330 (1350 observations)
+processed image 175/330 (1575 observations)
+processed image 200/330 (1800 observations)
+processed image 225/330 (2025 observations)
+processed image 250/330 (2250 observations)
+processed image 275/330 (2475 observations)
+processed image 300/330 (2700 observations)
+processed image 325/330 (2925 observations)
+processed image 330/330 (2970 observations)
+wrote C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\_external_validation\results\matlab_iqa_observations.csv (2970 rows)
+wrote C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\_external_validation\results\matlab_iqa_summary.json
+run_iqa complete 2026-08-08 06:30:03 *

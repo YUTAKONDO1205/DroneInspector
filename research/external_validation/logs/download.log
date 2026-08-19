@@ -1,0 +1,30 @@
+2026-08-08 04:11:36,979 INFO starting commit-pinned external data acquisition
+2026-08-08 04:11:36,980 INFO TACK: pinned revision 352da6d82b7d2fb2097ffb93baab2ddbdce820b8
+2026-08-08 04:11:36,998 INFO TACK images 25/156
+2026-08-08 04:11:37,008 INFO TACK images 50/156
+2026-08-08 04:11:37,019 INFO TACK images 75/156
+2026-08-08 04:11:37,030 INFO TACK images 100/156
+2026-08-08 04:11:37,041 INFO TACK images 125/156
+2026-08-08 04:11:37,051 INFO TACK images 150/156
+2026-08-08 04:11:37,052 INFO TACK images 156/156
+2026-08-08 04:11:37,053 INFO Sewer: pinned revision 7fafcbe676aad60f38d8fe39cde93cf599f8362e
+2026-08-08 04:11:40,192 INFO fetched 100/1053 metadata objects
+2026-08-08 04:11:42,626 INFO fetched 200/1053 metadata objects
+2026-08-08 04:11:45,191 INFO fetched 300/1053 metadata objects
+2026-08-08 04:11:47,534 INFO fetched 400/1053 metadata objects
+2026-08-08 04:11:50,019 INFO fetched 500/1053 metadata objects
+2026-08-08 04:11:52,498 INFO fetched 600/1053 metadata objects
+2026-08-08 04:11:55,015 INFO fetched 700/1053 metadata objects
+2026-08-08 04:11:57,423 INFO fetched 800/1053 metadata objects
+2026-08-08 04:11:59,825 INFO fetched 900/1053 metadata objects
+2026-08-08 04:12:02,284 INFO fetched 1000/1053 metadata objects
+2026-08-08 04:12:03,553 INFO fetched 1053/1053 metadata objects
+2026-08-08 04:12:03,600 INFO Sewer selected images 25/174
+2026-08-08 04:12:03,633 INFO Sewer selected images 50/174
+2026-08-08 04:12:03,656 INFO Sewer selected images 75/174
+2026-08-08 04:12:03,680 INFO Sewer selected images 100/174
+2026-08-08 04:12:03,708 INFO Sewer selected images 125/174
+2026-08-08 04:12:03,731 INFO Sewer selected images 150/174
+2026-08-08 04:12:03,748 INFO Sewer selected images 174/174
+2026-08-08 04:12:06,636 INFO wrote C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\_external_validation\results\data_manifest.csv (510 rows)
+2026-08-08 04:12:06,636 INFO download complete: TACK=156, Sewer=174 images

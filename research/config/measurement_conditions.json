@@ -1,0 +1,81 @@
+{
+  "schema": "isr_sias_measurement_conditions/1",
+  "note": "E9/E11 and now E15 measurement conditions are declared here and nowhere else. Prose in the results documents refers to this file instead of restating conditions, so a final-experiment rewrite is a single edit.",
+  "e9_link": {
+    "medium": "USB-CDC (the board's own USB interface)",
+    "outage_method": "host closes the serial port",
+    "status": "MEASURED",
+    "produced_artifacts": [
+      "_hardware/results/link_report.json",
+      "_hardware/results/link_ack_q64_raw.txt",
+      "_hardware/results/link_ack_q128_raw.txt",
+      "_hardware/results/link_ack_q256_raw.txt",
+      "_hardware/results/link_ack_q512_raw.txt",
+      "_hardware/results/link_ack_q2048_raw.txt",
+      "_hardware/results/link_disconnect_raw.txt"
+    ]
+  },
+  "e15_radio_link": {
+    "medium": "Bluetooth Low Energy GATT. Vehicle = peripheral on a BLE1507 (nRF52832) add-on board; ground station = BLE central on the host over a USB Bluetooth 5.3 adapter. 20-byte records. The wired serial channel carries experiment control only.",
+    "outage_method": "the central's radio is physically unplugged mid-run, which is an ungraceful loss: the peripheral does not learn of it until link supervision expires",
+    "environment": "indoor bench, one radio pair, a few metres, no interference or multipath characterisation, no image payload over the radio",
+    "status": "MEASURED",
+    "produced_artifacts": [
+      "_hardware/results/blelink_report.json",
+      "_hardware/results/e15_unack_serial.txt",
+      "_hardware/results/e15_unack_ble.csv",
+      "_hardware/results/e15_unack_outage_serial.txt",
+      "_hardware/results/e15_unack_outage_ble.csv",
+      "_hardware/results/e15_ack_serial.txt",
+      "_hardware/results/e15_ack_ble.csv",
+      "_hardware/results/e15_ack_slow_serial.txt",
+      "_hardware/results/e15_ack_slow_ble.csv",
+      "_hardware/results/e15_ack_outage_serial.txt",
+      "_hardware/results/e15_ack_outage_ble.csv"
+    ]
+  },
+  "e13_power_cut": {
+    "method": "a human pulls the USB cable while the commit loop is running, which removes rail voltage; the E10 watchdog reset stopped execution but did not",
+    "arms": "8 cuts at 1,024 B and 10 cuts at 98,304 B",
+    "status": "MEASURED",
+    "produced_artifacts": [
+      "_hardware/results/durable_report.json",
+      "_hardware/results/e13pwr_1k_raw.txt",
+      "_hardware/results/e13pwr_img_raw.txt"
+    ]
+  },
+  "e14_operator": {
+    "command_channel": "wired serial control channel to the vehicle; the command is integrity-checked and carries a single-use nonce issued at escalation",
+    "subject": "one operator attending the console on a bench; not a field human-factors result",
+    "status": "MEASURED",
+    "produced_artifacts": [
+      "_hardware/results/operator_report.json",
+      "_hardware/results/e14_inject_raw.txt",
+      "_hardware/results/e14_operator_raw.txt"
+    ]
+  },
+  "e11_execution": {
+    "environment": "six-degree-of-freedom software simulation",
+    "status": "MEASURED",
+    "produced_artifacts": [
+      "_flight_sil/results/flight6dof.json",
+      "_flight_sil/results/flight6dof_runs.csv",
+      "_flight_sil/results/flight6dof_stations.csv"
+    ]
+  },
+  "e11_field_flight": {
+    "environment": null,
+    "status": "PENDING_FINAL",
+    "produced_artifacts": []
+  },
+  "power_consumption": {
+    "instrument": null,
+    "status": "PENDING_FINAL",
+    "produced_artifacts": []
+  },
+  "field_accuracy": {
+    "site": null,
+    "status": "PENDING_FINAL",
+    "produced_artifacts": []
+  }
+}

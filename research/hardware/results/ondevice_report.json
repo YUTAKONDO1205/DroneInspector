@@ -1,0 +1,178 @@
+{
+  "experiment": "E8 on-target MobileNetV2 int8 inference",
+  "target": "Sony Spresense CXD5602 (Cortex-M4F), MainCore Memory=1536 KB",
+  "execution_model": "weights resident in on-board SPI-Flash and streamed per output-channel tile; only the activation arena is in SRAM",
+  "model": {
+    "artifact": "mnv2_full_int8_160.tflite",
+    "quantization": "full-integer int8",
+    "input_resolution": 160,
+    "const_bytes": 2259279,
+    "arena_bytes": 768000,
+    "weights_bin_bytes": 2396736,
+    "total_macs": 152804480
+  },
+  "budget": {
+    "sram_contiguous_measured_B": 1337344,
+    "spif_free_measured_B": 4161536,
+    "arena_B": 768000,
+    "note": "E7 priced the weights against SRAM and concluded nothing fits; the weights are 1.44x the SRAM budget but 0.54x the measured free flash, and the arena is 0.57x the measured contiguous SRAM"
+  },
+  "runs": [
+    {
+      "label": "baseline",
+      "note": "portable C, channel-outer 1x1 loop",
+      "file": "ondevice_raw.txt",
+      "n_patterns": 4,
+      "ms_min": 99307,
+      "ms_max": 99317,
+      "ms_median": 99315,
+      "bench_macs_per_sec": 11966880,
+      "arena_bytes": 768000,
+      "weight_file_bytes": 2396736,
+      "results": [
+        {
+          "pattern": 0,
+          "out_int8": -86,
+          "ms": 99312,
+          "in_fnv1a": "1658DC5"
+        },
+        {
+          "pattern": 1,
+          "out_int8": -117,
+          "ms": 99307,
+          "in_fnv1a": "BE6F59C5"
+        },
+        {
+          "pattern": 2,
+          "out_int8": -117,
+          "ms": 99315,
+          "in_fnv1a": "BA3CF61F"
+        },
+        {
+          "pattern": 3,
+          "out_int8": -122,
+          "ms": 99317,
+          "in_fnv1a": "F38D8C09"
+        }
+      ]
+    },
+    {
+      "label": "opt",
+      "note": "explicit truncating shift in SRDHM, 4-way unrolled 1x1",
+      "file": "ondevice_opt_raw.txt",
+      "n_patterns": 4,
+      "ms_min": 93589,
+      "ms_max": 93598,
+      "ms_median": 93591,
+      "bench_macs_per_sec": 11969048,
+      "arena_bytes": 768000,
+      "weight_file_bytes": 2396736,
+      "results": [
+        {
+          "pattern": 0,
+          "out_int8": -86,
+          "ms": 93598,
+          "in_fnv1a": "1658DC5"
+        },
+        {
+          "pattern": 1,
+          "out_int8": -117,
+          "ms": 93589,
+          "in_fnv1a": "BE6F59C5"
+        },
+        {
+          "pattern": 2,
+          "out_int8": -117,
+          "ms": 93591,
+          "in_fnv1a": "BA3CF61F"
+        },
+        {
+          "pattern": 3,
+          "out_int8": -122,
+          "ms": 93591,
+          "in_fnv1a": "F38D8C09"
+        }
+      ]
+    },
+    {
+      "label": "opt2",
+      "note": "pixel-outer 1x1 loop, contiguous output stores",
+      "file": "ondevice_opt2_raw.txt",
+      "n_patterns": 4,
+      "ms_min": 94324,
+      "ms_max": 94331,
+      "ms_median": 94326,
+      "bench_macs_per_sec": 11966880,
+      "arena_bytes": 768000,
+      "weight_file_bytes": 2396736,
+      "results": [
+        {
+          "pattern": 0,
+          "out_int8": -86,
+          "ms": 94331,
+          "in_fnv1a": "1658DC5"
+        },
+        {
+          "pattern": 1,
+          "out_int8": -117,
+          "ms": 94324,
+          "in_fnv1a": "BE6F59C5"
+        },
+        {
+          "pattern": 2,
+          "out_int8": -117,
+          "ms": 94326,
+          "in_fnv1a": "BA3CF61F"
+        },
+        {
+          "pattern": 3,
+          "out_int8": -122,
+          "ms": 94325,
+          "in_fnv1a": "F38D8C09"
+        }
+      ]
+    }
+  ],
+  "final_build": "opt2",
+  "latency": {
+    "median_ms": 94326,
+    "effective_macs_per_sec": 1619961.4104276658,
+    "tight_loop_macs_per_sec": 11966880,
+    "arithmetic_floor_s": 12.768948965812308,
+    "kernel_headroom_x": 7.387138929958074,
+    "caveat": "the kernels are portable C reference arithmetic, not CMSIS-NN/SIMD; the floor above is what the same board reaches in a tight int8 dot-product loop"
+  },
+  "checks": [
+    {
+      "name": "A target output == host BUILTIN_REF output",
+      "pass": true,
+      "detail": "12 comparisons across 3 builds"
+    },
+    {
+      "name": "B target-computed input hash == host input hash",
+      "pass": true,
+      "detail": "12 comparisons"
+    },
+    {
+      "name": "C arena on target == E7 peak arena",
+      "pass": true,
+      "detail": "768,000 B vs E7 768,000 B"
+    },
+    {
+      "name": "D streamed weight file == exported weight blob",
+      "pass": true,
+      "detail": "2,396,736 B vs export 2,396,736 B"
+    },
+    {
+      "name": "E export const bytes == E7 weight bytes",
+      "pass": true,
+      "detail": "2,259,279 B"
+    },
+    {
+      "name": "F host simulation was bit-exact against TFLite",
+      "pass": true,
+      "detail": "{}"
+    }
+  ],
+  "all_checks_pass": true
+}

@@ -1,0 +1,874 @@
+{
+  "schemaVersion": "2.0",
+  "status": "complete",
+  "startedUtc": "2026-08-12T12:41:55Z",
+  "completedUtc": "2026-08-12T12:44:28Z",
+  "elapsedSeconds": 152.70367100000382,
+  "environment": {
+    "matlab": "24.1.0.2603908 (R2024a) Update 3",
+    "architecture": "win64",
+    "simulink": "24.1",
+    "imageProcessingToolbox": "24.1",
+    "octaveUsed": false,
+    "simulinkTestUsed": false
+  },
+  "implementation": {
+    "model": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\models\\inspection_mil.slx",
+    "modelSmokeSimulationPassed": true,
+    "campaignExecutionEngine": "Simulink",
+    "campaignOutputOrigin": "SimulationOutput.yout root outports; standalone oracle values are assertion-only",
+    "modelSimulationCount": 2,
+    "modelOutputRows": 67422,
+    "modelOutportCount": 32,
+    "stepwiseOracleMismatches": 0,
+    "supervisor": "deterministic Simulink MATLAB Function block",
+    "queue": "Simulink bounded FIFO with runtime QMax, ACK priority and no overwrite",
+    "communication": "Simulink synthetic Gilbert-Elliott link with runtime pGB/pBG",
+    "stateflowChart": false,
+    "statement": "Executable Simulink/MATLAB implementation; not Stateflow and not on-device"
+  },
+  "tests": {
+    "passed": 15,
+    "total": 15,
+    "allPassed": true,
+    "csv": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\test_results.csv"
+  },
+  "parity": {
+    "delta030": {
+      "delta": 0.3,
+      "margin_min": 0.298584,
+      "n_degraded_positive": 4000,
+      "n_miss": 88,
+      "gate_caught": 82,
+      "margin_caught": 81,
+      "fused_caught": 87,
+      "gate_clean_count": 62,
+      "margin_clean_count": 62,
+      "gate_clean_pct": 6.2,
+      "margin_clean_pct": 6.2,
+      "gate_degraded_pct": 84.262499999999989,
+      "margin_degraded_pct": 20.5875,
+      "legacy_applicable": false,
+      "legacy_tau": 0.998244,
+      "legacy_caught": null,
+      "legacy_clean_count": null,
+      "legacy_clean_pct": null,
+      "legacy_degraded_pct": null,
+      "legacy_union_caught": null
+    },
+    "delta050": {
+      "delta": 0.5,
+      "margin_min": 0.498244,
+      "n_degraded_positive": 4000,
+      "n_miss": 125,
+      "gate_caught": 116,
+      "margin_caught": 117,
+      "fused_caught": 124,
+      "gate_clean_count": 62,
+      "margin_clean_count": 62,
+      "gate_clean_pct": 6.2,
+      "margin_clean_pct": 6.2,
+      "gate_degraded_pct": 84.262499999999989,
+      "margin_degraded_pct": 27.55,
+      "legacy_applicable": true,
+      "legacy_tau": 0.998244,
+      "legacy_caught": 117,
+      "legacy_clean_count": 62,
+      "legacy_clean_pct": 6.2,
+      "legacy_degraded_pct": 27.55,
+      "legacy_union_caught": 124
+    },
+    "qualityMaxAbsError": 1.1102230246251565E-16,
+    "allChecksPassed": true,
+    "json": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\parity_summary.json"
+  },
+  "faultCampaign": {
+    "trials": 1200,
+    "configurations": 2,
+    "faultTypes": 5,
+    "allChecksPassed": true,
+    "executionEngine": "Simulink",
+    "modelSha256": "3ddc4cc271be6d078a9c4a5951b29f562daab80e91dbeb7d1a63bfb3c96c73eb",
+    "modelSimulationCount": 2,
+    "modelOutputRows": 67422,
+    "modelLiveOutputRows": 66222,
+    "stepwiseOracleMismatches": 0,
+    "sameUidRetryViolations": 0,
+    "duplicateTupleMismatches": 0,
+    "evidence": {
+      "stimulusCsv": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\mil_stimulus_index.csv",
+      "stimulusRows": 67422,
+      "stimulusColumns": 29,
+      "stimulusSha256": "69d16724046101f7894abf4f34f2d2bfa2eb4170cec2af167f101bf75dc406c0",
+      "youtTraceCsv": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\mil_yout_trace.csv",
+      "youtTraceRows": 67422,
+      "youtTraceColumns": 39,
+      "youtTraceSha256": "a8f4d17b1b7a68de5c6162964ce8856feaf5fb8b494e587429d313702d7d41ff"
+    },
+    "configurationRows": [
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "seed_offset": 0,
+        "trials": 600,
+        "fault_types": 5,
+        "total_consumed": 32031,
+        "total_audit_attempts": 32031,
+        "total_image_retained": 31311,
+        "total_complete_retained": 29839,
+        "weighted_image_retention_pct": 97.752177577971338,
+        "weighted_complete_retention_pct": 93.156629515157192,
+        "total_overflow": 10384,
+        "total_sent": 16532,
+        "safe_termination_count": 240,
+        "total_damage_events": 4241,
+        "total_human_reviews": 8667,
+        "total_duplicates_ignored": 1080,
+        "ack_timeout_coincidences": 843,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0,
+        "transition_count": 33111
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "seed_offset": 0,
+        "trials": 600,
+        "fault_types": 5,
+        "total_consumed": 32031,
+        "total_audit_attempts": 32031,
+        "total_image_retained": 31311,
+        "total_complete_retained": 29839,
+        "weighted_image_retention_pct": 97.752177577971338,
+        "weighted_complete_retention_pct": 93.156629515157192,
+        "total_overflow": 10384,
+        "total_sent": 16532,
+        "safe_termination_count": 240,
+        "total_damage_events": 3888,
+        "total_human_reviews": 8808,
+        "total_duplicates_ignored": 1080,
+        "ack_timeout_coincidences": 843,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0,
+        "transition_count": 33111
+      }
+    ],
+    "rows": [
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "fault": "capture",
+        "trials": 120,
+        "total_consumed": 2019,
+        "total_audit_attempts": 2019,
+        "total_image_retained": 1659,
+        "total_complete_retained": 1659,
+        "median_consumed": 17,
+        "mean_image_retention_pct": 82.047213622291025,
+        "mean_complete_retention_pct": 82.047213622291025,
+        "total_overflow": 0,
+        "total_sent": 1542,
+        "mean_queue_remaining": 0.975,
+        "safe_termination_count": 120,
+        "safe_termination_pct": 100,
+        "total_damage_events": 210,
+        "total_human_reviews": 696,
+        "total_duplicates_ignored": 0,
+        "ack_timeout_coincidences": 82,
+        "mean_link_available_pct": 98.460859563123492,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "fault": "storage",
+        "trials": 120,
+        "total_consumed": 2292,
+        "total_audit_attempts": 2292,
+        "total_image_retained": 1932,
+        "total_complete_retained": 1932,
+        "median_consumed": 19,
+        "mean_image_retention_pct": 84.21601184333386,
+        "mean_complete_retention_pct": 84.21601184333386,
+        "total_overflow": 0,
+        "total_sent": 1772,
+        "mean_queue_remaining": 1.3333333333333333,
+        "safe_termination_count": 120,
+        "safe_termination_pct": 100,
+        "total_damage_events": 257,
+        "total_human_reviews": 761,
+        "total_duplicates_ignored": 0,
+        "ack_timeout_coincidences": 78,
+        "mean_link_available_pct": 97.302406342654024,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "fault": "metadata",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 7768,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 84.069264069264079,
+        "total_overflow": 10,
+        "total_sent": 7973,
+        "mean_queue_remaining": 10.475,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1228,
+        "total_human_reviews": 3219,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 401,
+        "mean_link_available_pct": 98.604166666666671,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "fault": "link_outage",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 9240,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 100,
+        "total_overflow": 2094,
+        "total_sent": 5245,
+        "mean_queue_remaining": 15.841666666666667,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1287,
+        "total_human_reviews": 2007,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 282,
+        "mean_link_available_pct": 65.760416666666671,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_030",
+        "delta": 0.3,
+        "margin_min": 0.298584,
+        "fault": "queue_overflow",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 9240,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 100,
+        "total_overflow": 8280,
+        "total_sent": 0,
+        "mean_queue_remaining": 8,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1259,
+        "total_human_reviews": 1984,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 0,
+        "mean_link_available_pct": 0,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "fault": "capture",
+        "trials": 120,
+        "total_consumed": 2019,
+        "total_audit_attempts": 2019,
+        "total_image_retained": 1659,
+        "total_complete_retained": 1659,
+        "median_consumed": 17,
+        "mean_image_retention_pct": 82.047213622291025,
+        "mean_complete_retention_pct": 82.047213622291025,
+        "total_overflow": 0,
+        "total_sent": 1542,
+        "mean_queue_remaining": 0.975,
+        "safe_termination_count": 120,
+        "safe_termination_pct": 100,
+        "total_damage_events": 195,
+        "total_human_reviews": 701,
+        "total_duplicates_ignored": 0,
+        "ack_timeout_coincidences": 82,
+        "mean_link_available_pct": 98.460859563123492,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "fault": "storage",
+        "trials": 120,
+        "total_consumed": 2292,
+        "total_audit_attempts": 2292,
+        "total_image_retained": 1932,
+        "total_complete_retained": 1932,
+        "median_consumed": 19,
+        "mean_image_retention_pct": 84.21601184333386,
+        "mean_complete_retention_pct": 84.21601184333386,
+        "total_overflow": 0,
+        "total_sent": 1772,
+        "mean_queue_remaining": 1.3333333333333333,
+        "safe_termination_count": 120,
+        "safe_termination_pct": 100,
+        "total_damage_events": 236,
+        "total_human_reviews": 771,
+        "total_duplicates_ignored": 0,
+        "ack_timeout_coincidences": 78,
+        "mean_link_available_pct": 97.302406342654024,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "fault": "metadata",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 7768,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 84.069264069264079,
+        "total_overflow": 10,
+        "total_sent": 7973,
+        "mean_queue_remaining": 10.475,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1127,
+        "total_human_reviews": 3252,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 401,
+        "mean_link_available_pct": 98.604166666666671,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "fault": "link_outage",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 9240,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 100,
+        "total_overflow": 2094,
+        "total_sent": 5245,
+        "mean_queue_remaining": 15.841666666666667,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1181,
+        "total_human_reviews": 2057,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 282,
+        "mean_link_available_pct": 65.760416666666671,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      },
+      {
+        "configuration": "delta_050",
+        "delta": 0.5,
+        "margin_min": 0.498244,
+        "fault": "queue_overflow",
+        "trials": 120,
+        "total_consumed": 9240,
+        "total_audit_attempts": 9240,
+        "total_image_retained": 9240,
+        "total_complete_retained": 9240,
+        "median_consumed": 77,
+        "mean_image_retention_pct": 100,
+        "mean_complete_retention_pct": 100,
+        "total_overflow": 8280,
+        "total_sent": 0,
+        "mean_queue_remaining": 8,
+        "safe_termination_count": 0,
+        "safe_termination_pct": 0,
+        "total_damage_events": 1149,
+        "total_human_reviews": 2027,
+        "total_duplicates_ignored": 360,
+        "ack_timeout_coincidences": 0,
+        "mean_link_available_pct": 0,
+        "same_uid_retry_violations": 0,
+        "duplicate_tuple_mismatches": 0
+      }
+    ],
+    "json": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\results\\fault_summary.json"
+  },
+  "diagrams": [
+    {
+      "name": "inspection_mil_architecture",
+      "description": "Top-level CSV replay to records and communication MIL architecture",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\inspection_mil_architecture.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\inspection_mil_architecture.pdf",
+      "pngBytes": 3.663027E+6,
+      "pdfBytes": 87686,
+      "dpi": 600
+    },
+    {
+      "name": "q_image_circuit",
+      "description": "Equation (1) q_image arithmetic circuit",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\q_image_circuit.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\q_image_circuit.pdf",
+      "pngBytes": 421987,
+      "pdfBytes": 20276,
+      "dpi": 600
+    },
+    {
+      "name": "decision_margin_circuit",
+      "description": "Decision-margin primary comparator and fixed-boundary legacy output",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\decision_margin_circuit.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\decision_margin_circuit.pdf",
+      "pngBytes": 444183,
+      "pdfBytes": 22016,
+      "dpi": 600
+    }
+  ],
+  "diagramsPrint": {
+    "exportFontSize": 24,
+    "note": "Font size applied in memory for print legibility; block positions and the on-disk model are unchanged",
+    "items": [
+      {
+        "name": "inspection_mil_architecture",
+        "description": "Top-level CSV replay to records and communication MIL architecture",
+        "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\inspection_mil_architecture.png",
+        "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\inspection_mil_architecture.pdf",
+        "pngBytes": 6.264944E+6,
+        "pdfBytes": 86958,
+        "dpi": 600
+      },
+      {
+        "name": "q_image_circuit",
+        "description": "Equation (1) q_image arithmetic circuit",
+        "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\q_image_circuit.png",
+        "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\q_image_circuit.pdf",
+        "pngBytes": 352857,
+        "pdfBytes": 18528,
+        "dpi": 600
+      },
+      {
+        "name": "decision_margin_circuit",
+        "description": "Decision-margin primary comparator and fixed-boundary legacy output",
+        "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\decision_margin_circuit.png",
+        "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\decision_margin_circuit.pdf",
+        "pngBytes": 583723,
+        "pdfBytes": 21914,
+        "dpi": 600
+      }
+    ]
+  },
+  "limitations": [
+    "decision-margin thresholds in runParity are post-hoc clean-budget matches, not held-out estimates",
+    "both delta fault campaigns use paired synthetic faults and dataset-patch condition tuples; no physical recapture or field deployment was executed",
+    "retention outputs are modeled success flags; no image payload or filesystem retention write was exercised",
+    "the model uses MATLAB Function blocks, not a Stateflow chart",
+    "no external tunnel or pipe images are ingested by this matlab package",
+    "no Simulink Test, code generation, SIL, timing or on-device measurements are claimed"
+  ],
+  "files": [
+    {
+      "path": "README_JP.md",
+      "bytes": 12103,
+      "sha256": "48211492a5c565746149d030985e2d7dbf4237c179d363f92fe0e581350bae08"
+    },
+    {
+      "path": "buildInspectionMIL.m",
+      "bytes": 22660,
+      "sha256": "ff4340d0fe2c3eed36f61a1aa3d4c74cc903aa4e6e6337e68f0bb426e61e4971"
+    },
+    {
+      "path": "buildPerceptionSpeedMIL.m",
+      "bytes": 15987,
+      "sha256": "3bfa23e217e1a650e4b5ebf775c3395a31fbd856b49e12e0883d7494f04edd96"
+    },
+    {
+      "path": "buildStateflowSupervisor.m",
+      "bytes": 13093,
+      "sha256": "406e7f12d486d2b4cf3ef279d11ae5c10bc56c3c99e93c7521c1186cd76e0448"
+    },
+    {
+      "path": "exportDiagrams.m",
+      "bytes": 7266,
+      "sha256": "59fd747ec393cdf1d38f77890f14cf3a668195b246efff2811ec36681ef8f41a"
+    },
+    {
+      "path": "exportStateflowDiagram.m",
+      "bytes": 5121,
+      "sha256": "8b3b586fea0fff0dd3a167acaed559cfc21bcd6d72f28156df4eb83da29e87ea"
+    },
+    {
+      "path": "runDeploymentReplay.m",
+      "bytes": 11293,
+      "sha256": "047114b4986abfc18ed5d6f129f30913f37a57761550216ebddb43b9d69b7008"
+    },
+    {
+      "path": "runFaultCampaign.m",
+      "bytes": 667,
+      "sha256": "b53b9a97fd6866bc89de986ff43e5ae4bcb0cf421a0046f2ff1822e7f112ad33"
+    },
+    {
+      "path": "runFlightLoop.m",
+      "bytes": 11092,
+      "sha256": "5e66177a582752f7a1a71c79e254cd0040a528caaff4baebb5cdb8544ba1df22"
+    },
+    {
+      "path": "runInt8TargetReplay.m",
+      "bytes": 5431,
+      "sha256": "b2cf147bffded231dd29abb912148cf8605ce87fd03c7298c910e5b6f40a1d1d"
+    },
+    {
+      "path": "runParity.m",
+      "bytes": 8895,
+      "sha256": "8302212db54bbad1c895a7436cf7bdeddc6ac1d09c24f35447652aa2d3cf59f0"
+    },
+    {
+      "path": "runPerceptionSpeedMIL.m",
+      "bytes": 17064,
+      "sha256": "1526b0e30a8f1ffe265f71c01331a6b234a50f84054b2adc68487dca587a91a4"
+    },
+    {
+      "path": "runPerceptionSpeedSeedSweep.m",
+      "bytes": 9914,
+      "sha256": "aeaf97ac500dfd01e39288e1172316e0a4e885a2937345d7cf05b241f3ff4da5"
+    },
+    {
+      "path": "runSimulinkFaultCampaign.m",
+      "bytes": 43932,
+      "sha256": "e1cdbe942cea7439db6baa6b5c65e1cd4038e4f3108f3528c8e9d2e2428f0284"
+    },
+    {
+      "path": "runStateflowEquivalence.m",
+      "bytes": 10042,
+      "sha256": "6369798d4cc72501d7853a46a5d8e8ad5a08a9dff2f62e82b50ec9e8b1400b7d"
+    },
+    {
+      "path": "runStoreForwardSweep.m",
+      "bytes": 16576,
+      "sha256": "fd294a8c97ab28536928fc76c6297ad808d081d0bcf2d100236c79ff12f7a758"
+    },
+    {
+      "path": "run_all.m",
+      "bytes": 8068,
+      "sha256": "9058f0632cba447ea78724913726148f0590313bfe53de2983ee7d5ac8c77a37"
+    },
+    {
+      "path": "+isr/loadJointTable.m",
+      "bytes": 4475,
+      "sha256": "881cbe284b0b776147a0b1697c4cf8c3f43a71114020353172103d4064cebdd9"
+    },
+    {
+      "path": "+isr/monitorDecision.m",
+      "bytes": 2284,
+      "sha256": "b8794ba8de9bd708b996aa9b405aed5bdb1007d952318d0f1ecf2cdc78d77d32"
+    },
+    {
+      "path": "+isr/policyStep.m",
+      "bytes": 10038,
+      "sha256": "4cd11a83ff88880de7c3b25a91625eef96d7d1ccc379ff2c9616697e89fdb9fd"
+    },
+    {
+      "path": "+isr/qualityScore.m",
+      "bytes": 2359,
+      "sha256": "36d79875390702200c913fdc5bf615c782a47947a27843a961429dbe0d2606ff"
+    },
+    {
+      "path": "+isr/queueStep.m",
+      "bytes": 3269,
+      "sha256": "9725c6780c40328d463c1a57ee33e0da2c49333f5ddb44d6dc6f14fa6a61c72a"
+    },
+    {
+      "path": "diagrams/decision_margin_circuit.pdf",
+      "bytes": 22016,
+      "sha256": "1b7093c7cad6be7f3a29d8bf2f7eee8d1203ae18e0013ed1a3f047b5b74c3ab0"
+    },
+    {
+      "path": "diagrams/decision_margin_circuit.png",
+      "bytes": 444183,
+      "sha256": "0089322871220cbf12f46bea83aea0c2b15dbba7dc059713762acf574b3d2529"
+    },
+    {
+      "path": "diagrams/diagram_manifest.json",
+      "bytes": 1759,
+      "sha256": "c1b9ae9660ee1315064cbedbf4fd7d3cb78c5f77a98a73851d1dff365c659313"
+    },
+    {
+      "path": "diagrams/inspection_mil_architecture.pdf",
+      "bytes": 87686,
+      "sha256": "8cd1e297fa5126189345d29807b19717198c8272300e3122b1b442925a133fa4"
+    },
+    {
+      "path": "diagrams/inspection_mil_architecture.png",
+      "bytes": 3.663027E+6,
+      "sha256": "3157427eaa5944125be784745d483f947659a6871f332d329da889746503bac6"
+    },
+    {
+      "path": "diagrams/q_image_circuit.pdf",
+      "bytes": 20276,
+      "sha256": "4eebb21bb4132d14572f14c1e1e1082ac9b1c3e79610afdb1143a9c6e0627637"
+    },
+    {
+      "path": "diagrams/q_image_circuit.png",
+      "bytes": 421987,
+      "sha256": "f11e4671cae8b18c5cd35ca4c7f5b64da0f1f8a5aa9f8d92dae6119d28fb68a3"
+    },
+    {
+      "path": "diagrams/stateflow_supervisor.pdf",
+      "bytes": 59392,
+      "sha256": "260095b98632504a90db832c64d31a36e7fe2e1b344560465a370bea99e7ac94"
+    },
+    {
+      "path": "diagrams/stateflow_supervisor.png",
+      "bytes": 1.144835E+6,
+      "sha256": "1cebeba070d7ecddd333709649751b8ec67532b280ac209d86a63c420140e6aa"
+    },
+    {
+      "path": "diagrams/print/decision_margin_circuit.pdf",
+      "bytes": 21914,
+      "sha256": "bc820eaa12a006b5c65366cb11db502a3ce0f63295381dfd58eaa58c9074c402"
+    },
+    {
+      "path": "diagrams/print/decision_margin_circuit.png",
+      "bytes": 583723,
+      "sha256": "64f8724540e7cf308160f199a6ab1b70f7644149d5c3be0ee08c66603c7f0012"
+    },
+    {
+      "path": "diagrams/print/diagram_manifest.json",
+      "bytes": 1802,
+      "sha256": "b2bdf52fb2ed230a82caf450ad7ccef046bd9f96748168f0e0269bbb4da63a9f"
+    },
+    {
+      "path": "diagrams/print/inspection_mil_architecture.pdf",
+      "bytes": 86958,
+      "sha256": "730539395f6b030264769c6a61201c4c03e2bb13b24045e1ddc5e80c5aec0ff5"
+    },
+    {
+      "path": "diagrams/print/inspection_mil_architecture.png",
+      "bytes": 6.264944E+6,
+      "sha256": "24a529ba331b5a918783f7675b652b152bdb0a4aa33cc6d7a7f04b8a54b46d8c"
+    },
+    {
+      "path": "diagrams/print/q_image_circuit.pdf",
+      "bytes": 18528,
+      "sha256": "cd9ff5edb22fd17d17f195876d38c001814ccfadbbd9bfaeeb0b8bc4f5489560"
+    },
+    {
+      "path": "diagrams/print/q_image_circuit.png",
+      "bytes": 352857,
+      "sha256": "96659183e2c1c894bcc3c82cbb1e72fa6283d7ef1c668ee66ddcff31d472c263"
+    },
+    {
+      "path": "diagrams/print/stateflow_supervisor.pdf",
+      "bytes": 45509,
+      "sha256": "b35932c7aa106ef4bb6d8ae5dd6f4b62fde2ac9b764a0a55659a1c14527449c8"
+    },
+    {
+      "path": "diagrams/print/stateflow_supervisor.png",
+      "bytes": 608695,
+      "sha256": "ac04012d25fecea47e11440d79cf516852f4a90a95a282f25c5a8a3302f2d26b"
+    },
+    {
+      "path": "models/inspection_mil.slx",
+      "bytes": 226057,
+      "sha256": "3ddc4cc271be6d078a9c4a5951b29f562daab80e91dbeb7d1a63bfb3c96c73eb"
+    },
+    {
+      "path": "models/inspection_sf.slx",
+      "bytes": 254228,
+      "sha256": "dd32ed38e92474b56840d3f0cda26c1a98e8769e72cfd3cc4b394bae3087e25d"
+    },
+    {
+      "path": "models/perception_speed.slx",
+      "bytes": 183395,
+      "sha256": "40be801fa974f7e3f5df9b8c0e0cecb8a3b9d680bc051e7e9d7d7b5eef790cb0"
+    },
+    {
+      "path": "results/deployment_replay.json",
+      "bytes": 4004,
+      "sha256": "9dc29d7a6f7c0cd1ffc2829bc2a9c8fcd6626921ace8b59d70e819eb09c049c3"
+    },
+    {
+      "path": "results/deployment_replay_by_configuration.csv",
+      "bytes": 149,
+      "sha256": "221aa0046999301126f5bf35a8083cfca3a55f0782d879971625106eabc23a50"
+    },
+    {
+      "path": "results/deployment_replay_by_configuration_int8.csv",
+      "bytes": 157,
+      "sha256": "992b4ae8a712ee3bf9a9269d674bd152ca85d90b93685cad4d2f940c6ed9a32d"
+    },
+    {
+      "path": "results/deployment_replay_comparison.json",
+      "bytes": 3407,
+      "sha256": "582a7aa1d87d2950009f5e031f3f1b65cb90bb7a0fb7cdd91bc9d5a4fd10f5c0"
+    },
+    {
+      "path": "results/deployment_replay_int8.json",
+      "bytes": 3966,
+      "sha256": "de5e0d422b7bb078acaa7890dbd91aad9ab033ee41835e93bbfab7fa556fdc0d"
+    },
+    {
+      "path": "results/deployment_replay_transitions.csv",
+      "bytes": 331,
+      "sha256": "55574cf5835821214929f685143cbfe4804bee45be6cd5b3de1654801bb42404"
+    },
+    {
+      "path": "results/deployment_replay_transitions_int8.csv",
+      "bytes": 338,
+      "sha256": "6cd9d2ac4ea7c2d20fa424354dc11b6a3bff715cbae3906569edca61093c9cbe"
+    },
+    {
+      "path": "results/fault_configuration_summary.csv",
+      "bytes": 684,
+      "sha256": "1d854e27ca06cac6d90b7ca33d25dafa6f6e906ddd38496b4720d10bb2ffddd0"
+    },
+    {
+      "path": "results/fault_summary.csv",
+      "bytes": 1839,
+      "sha256": "9963ee115efa4d5921f0287454a5e695f284371e10052ff2389af479db3f93bb"
+    },
+    {
+      "path": "results/fault_summary.json",
+      "bytes": 26191,
+      "sha256": "a18b3d57cefe376f9d41674adc54fda88ecdb482e7fbc91217848018b085d08e"
+    },
+    {
+      "path": "results/fault_trials.csv",
+      "bytes": 228843,
+      "sha256": "4bb3dc90094f71f971567bf0d4c1eac1b0b2601a6ae0fb66ec0787d98be0cf4f"
+    },
+    {
+      "path": "results/flight_loop_oracle.csv",
+      "bytes": 601721,
+      "sha256": "c7ecba3948ea4af3db3dd65fc8795ce05c01e9c8f2401e901365283bcbc013a3"
+    },
+    {
+      "path": "results/flight_loop_oracle_summary.csv",
+      "bytes": 652,
+      "sha256": "1bf7a4e6dfe23d3a9f8c1328a52ccef8964315724810d4b8008d803213be1e94"
+    },
+    {
+      "path": "results/flight_loop_oracle_summary.json",
+      "bytes": 552,
+      "sha256": "868f225e5f3e8bdb2ecf8c693fa342f4635cf3e29b6500ef6267168b62ca58f9"
+    },
+    {
+      "path": "results/mil_stimulus_index.csv",
+      "bytes": 1.1535283E+7,
+      "sha256": "69d16724046101f7894abf4f34f2d2bfa2eb4170cec2af167f101bf75dc406c0"
+    },
+    {
+      "path": "results/mil_yout_trace.csv",
+      "bytes": 9.304479E+6,
+      "sha256": "a8f4d17b1b7a68de5c6162964ce8856feaf5fb8b494e587429d313702d7d41ff"
+    },
+    {
+      "path": "results/parity.csv",
+      "bytes": 496,
+      "sha256": "db99be3d3936be5b4f5f3219b3de28377358f91403e171d458e42da5e90fd59a"
+    },
+    {
+      "path": "results/parity_summary.json",
+      "bytes": 3630,
+      "sha256": "b8dd46f0dea70b2a5f0e8a7f522e7a01e91e08d74fed7e78e31ec5f2b0924798"
+    },
+    {
+      "path": "results/perception_speed_permutation.csv",
+      "bytes": 192576,
+      "sha256": "333efff484cf67c0b4f8e748a6e4d4b0a636a4417519cb031cf73c96e31683ee"
+    },
+    {
+      "path": "results/perception_speed_permutation.json",
+      "bytes": 21620,
+      "sha256": "971883cd2b1851096f2df5352361104866b03af40e98155ba608d7f799d67cab"
+    },
+    {
+      "path": "results/perception_speed_tradeoff.csv",
+      "bytes": 5978,
+      "sha256": "bffda0dc69c0a00feeb4d4bcc3231265142fe7606a539cfe1868e198b2c0af54"
+    },
+    {
+      "path": "results/perception_speed_tradeoff.json",
+      "bytes": 29426,
+      "sha256": "a59c4cabb727f69968c4b7fbb34547f4c980560b4aad241da75b81fa4f5e95d4"
+    },
+    {
+      "path": "results/run_log.txt",
+      "bytes": 3354,
+      "sha256": "ba5ac5e45fac53ebc72ae18cd3550d6740e18b3a4d0f824b5951cd368c1a4c1a"
+    },
+    {
+      "path": "results/stateflow_equivalence.json",
+      "bytes": 3602,
+      "sha256": "2adce8684820fcf8a89b55ddd170eddc093c4602e29263b3a4ec4a5ddbee5e22"
+    },
+    {
+      "path": "results/stateflow_state_occupancy.csv",
+      "bytes": 235,
+      "sha256": "9038efc2fd50c1e94751b5025406cf4c560f992faa74a8eac1e9a8bd366dc59b"
+    },
+    {
+      "path": "results/stateflow_state_occupancy_by_configuration.csv",
+      "bytes": 356,
+      "sha256": "0b0ad6688831f761707087046c1353de240ab89acc0e3edd296676e67152cf54"
+    },
+    {
+      "path": "results/store_forward_sweep.csv",
+      "bytes": 2064,
+      "sha256": "33bd785f122d3430392aca98c5e72e68692d7ce293385682e7cd42302de0e5a5"
+    },
+    {
+      "path": "results/store_forward_sweep.json",
+      "bytes": 10530,
+      "sha256": "8f3aab97ba9c3143551d2d85d0b3cea521817fa236db5c7fbf881b8bd85b976e"
+    },
+    {
+      "path": "results/test_results.csv",
+      "bytes": 1018,
+      "sha256": "3454946bb614c2dae1450ca1131aeb03e842821473c4add0cb215aa5da707279"
+    },
+    {
+      "path": "results/transition_counts.csv",
+      "bytes": 2368,
+      "sha256": "930c2632bbcacaf5c97f999b43fd602dc59efb8223906a860761ebe75b3d3f63"
+    },
+    {
+      "path": "tests/TestDualConfigurationCampaign.m",
+      "bytes": 3973,
+      "sha256": "b79bf7e9eb5d2da4f0a124b29da704a33264a0ef38f0e4212dbe3779f9c6b93e"
+    },
+    {
+      "path": "tests/TestISRCore.m",
+      "bytes": 8839,
+      "sha256": "d3ebbb2f9439a5ad880abd3c857925fd2c0cb3f323e7d50d2092935f293339bf"
+    },
+    {
+      "path": "tests/TestModelArtifact.m",
+      "bytes": 2687,
+      "sha256": "219428ad61249409b22e8c34f880f83e9a714a86e11386c4031ef74b690224af"
+    }
+  ]
+}

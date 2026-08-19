@@ -1,0 +1,900 @@
+﻿[22:45:36.088] SENT E14 20 20000 (mode=inject)
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#E14_BEGIN
+camera_begin=0
+still_format=0
+trials=20
+hold_ms=20000
+max_retry=2
+#PILOT_BEGIN
+REC tag=PILOT i=0 attempt=0 phase=nominal
+q=1.000000
+hash=C6F06025
+us_capture=521066
+us_score=297297
+REC tag=PILOT i=1 attempt=0 phase=nominal
+q=1.000000
+hash=F07C75B0
+us_capture=309004
+us_score=297418
+REC tag=PILOT i=2 attempt=0 phase=nominal
+q=1.000000
+hash=6E440A3E
+us_capture=308832
+us_score=297175
+REC tag=PILOT i=3 attempt=0 phase=nominal
+q=1.000000
+hash=3B46925A
+us_capture=309076
+us_score=297266
+REC tag=PILOT i=4 attempt=0 phase=nominal
+q=1.000000
+hash=1BABFBF8
+us_capture=309015
+us_score=297377
+REC tag=PILOT i=5 attempt=0 phase=nominal
+q=1.000000
+hash=F5958CED
+us_capture=308893
+us_score=297296
+REC tag=PILOT i=6 attempt=0 phase=nominal
+q=1.000000
+hash=5BC76438
+us_capture=309004
+us_score=297022
+REC tag=PILOT i=7 attempt=0 phase=nominal
+q=1.000000
+hash=89CB1CD4
+us_capture=309229
+us_score=297865
+REC tag=PILOT i=8 attempt=0 phase=nominal
+q=1.000000
+hash=34FEB1BC
+us_capture=308435
+us_score=297266
+REC tag=PILOT i=9 attempt=0 phase=nominal
+q=1.000000
+hash=A1DE7264
+us_capture=308973
+us_score=297327
+REC tag=PILOT i=10 attempt=0 phase=nominal
+q=1.000000
+hash=74153210
+us_capture=308954
+us_score=297480
+REC tag=PILOT i=11 attempt=0 phase=nominal
+q=1.000000
+hash=F0BCC04A
+us_capture=308698
+us_score=297205
+REC tag=PILOT i=12 attempt=0 phase=nominal
+q=1.000000
+hash=17324510
+us_capture=308954
+us_score=297926
+REC tag=PILOT i=13 attempt=0 phase=nominal
+q=1.000000
+hash=C31B49A3
+us_capture=308282
+us_score=297236
+REC tag=PILOT i=14 attempt=0 phase=nominal
+q=1.000000
+hash=416042C4
+us_capture=308943
+us_score=297449
+REC tag=PILOT i=0 attempt=0 phase=degraded
+q=0.041440
+hash=131C7C98
+us_capture=200069
+us_score=250667
+REC tag=PILOT i=1 attempt=0 phase=degraded
+q=0.042578
+hash=D4A55EDC
+us_capture=195858
+us_score=272200
+REC tag=PILOT i=2 attempt=0 phase=degraded
+q=0.043521
+hash=6823FC7E
+us_capture=174344
+us_score=271540
+REC tag=PILOT i=3 attempt=0 phase=degraded
+q=0.039878
+hash=24048DD9
+us_capture=175015
+us_score=272108
+REC tag=PILOT i=4 attempt=0 phase=degraded
+q=0.042387
+hash=AD303D29
+us_capture=174435
+us_score=272151
+REC tag=PILOT i=5 attempt=0 phase=degraded
+q=0.040579
+hash=D70BE9EF
+us_capture=174375
+us_score=271479
+REC tag=PILOT i=6 attempt=0 phase=degraded
+q=0.038098
+hash=E06B2808
+us_capture=175065
+us_score=272730
+REC tag=PILOT i=7 attempt=0 phase=degraded
+q=0.040510
+hash=1EC4135C
+us_capture=173794
+us_score=271480
+REC tag=PILOT i=8 attempt=0 phase=degraded
+q=0.034297
+hash=A8EAA760
+us_capture=175095
+us_score=272639
+REC tag=PILOT i=9 attempt=0 phase=degraded
+q=0.042880
+hash=950B86C0
+us_capture=173885
+us_score=250698
+REC tag=PILOT i=10 attempt=0 phase=degraded
+q=0.039686
+hash=8DBFB23E
+us_capture=195828
+us_score=272139
+REC tag=PILOT i=11 attempt=0 phase=degraded
+q=0.038188
+hash=45E67A72
+us_capture=174313
+us_score=272090
+REC tag=PILOT i=12 attempt=0 phase=degraded
+q=0.040135
+hash=3FF0889D
+us_capture=174374
+us_score=271468
+REC tag=PILOT i=13 attempt=0 phase=degraded
+q=0.041683
+hash=AB9BF552
+us_capture=174984
+us_score=271479
+REC tag=PILOT i=14 attempt=0 phase=degraded
+q=0.042248
+hash=4F40AD
+us_capture=174954
+us_score=272139
+#PILOT_END
+#THRESHOLD
+selected=1.000000
+youden_j=1.000000
+REC tag=TRIAL i=0 attempt=0 phase=degraded
+q=0.041181
+hash=842F555F
+us_capture=191391
+us_score=272151
+REC tag=TRIAL i=0 attempt=1 phase=recapture_degraded
+q=0.042503
+hash=5AB7CED2
+us_capture=174374
+us_score=271541
+REC tag=TRIAL i=0 attempt=2 phase=recapture_degraded
+q=0.042548
+hash=2E1FB7D8
+us_capture=174130
+us_score=272170
+OUTCOME t=0 result=escalated attempts=2
+ALERT id=0 nonce=b0a173e2 ms=42331
+[22:46:10.296] INJECTED 4-5 bad commands, then valid for id=0
+[22:46:10.302] HOST t_send_offset_ms=517
+REJECT reason=malformed
+REJECT reason=bad_crc id=0 got=DEADBEEF want=9A4F95EC
+REJECT reason=bad_id id=999 latched=0
+REJECT reason=bad_nonce id=0
+CLEARED id=0 ms=42866 alert_to_clear_ms=535
+REC tag=POSTCLEAR i=0 attempt=0 phase=nominal
+q=1.000000
+hash=45A86B98
+us_capture=316828
+us_score=297651
+REC tag=POSTCLEAR i=0 attempt=1 phase=degraded
+q=0.041019
+hash=F4CFE7AB
+us_capture=199611
+us_score=271498
+POSTCLEAR id=0 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=1 attempt=0 phase=degraded
+q=0.038452
+hash=2E59B870
+us_capture=192978
+us_score=272089
+REC tag=TRIAL i=1 attempt=1 phase=recapture_degraded
+q=0.041060
+hash=30416FCA
+us_capture=174435
+us_score=271510
+REC tag=TRIAL i=1 attempt=2 phase=recapture_degraded
+q=0.039739
+hash=507F4FAA
+us_capture=174210
+us_score=272089
+OUTCOME t=1 result=escalated attempts=2
+ALERT id=1 nonce=2ec7561e ms=47500
+[22:46:15.556] INJECTED 4-5 bad commands, then valid for id=1
+[22:46:15.556] HOST t_send_offset_ms=615
+REJECT reason=malformed
+REJECT reason=bad_crc id=1 got=DEADBEEF want=14D4C9C8
+REJECT reason=bad_id id=1000 latched=1
+REJECT reason=bad_nonce id=1
+REJECT reason=replay id=0
+CLEARED id=1 ms=48124 alert_to_clear_ms=624
+REC tag=POSTCLEAR i=1 attempt=0 phase=nominal
+q=1.000000
+hash=940DDE39
+us_capture=292250
+us_score=297296
+REC tag=POSTCLEAR i=1 attempt=1 phase=degraded
+q=0.043713
+hash=66164510
+us_capture=199917
+us_score=272181
+POSTCLEAR id=1 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=2 attempt=0 phase=degraded
+q=0.045015
+hash=664CEB8E
+us_capture=192257
+us_score=271571
+REC tag=TRIAL i=2 attempt=1 phase=recapture_degraded
+q=0.049852
+hash=F774CC7D
+us_capture=174985
+us_score=272322
+REC tag=TRIAL i=2 attempt=2 phase=recapture_degraded
+q=0.043272
+hash=DB2090AB
+us_capture=173336
+us_score=271510
+OUTCOME t=2 result=escalated attempts=2
+ALERT id=2 nonce=8d6ef93f ms=52733
+[22:46:20.798] INJECTED 4-5 bad commands, then valid for id=2
+[22:46:20.799] HOST t_send_offset_ms=623
+REJECT reason=malformed
+REJECT reason=bad_crc id=2 got=DEADBEEF want=AF1FB411
+REJECT reason=bad_id id=1001 latched=2
+REJECT reason=bad_nonce id=2
+REJECT reason=replay id=1
+CLEARED id=2 ms=53366 alert_to_clear_ms=633
+REC tag=POSTCLEAR i=2 attempt=0 phase=nominal
+q=1.000000
+hash=2A9473A9
+us_capture=226150
+us_score=297357
+REC tag=POSTCLEAR i=2 attempt=1 phase=degraded
+q=0.046317
+hash=BCA6F0E3
+us_capture=199886
+us_score=272883
+POSTCLEAR id=2 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=3 attempt=0 phase=degraded
+q=0.045099
+hash=83F7D97C
+us_capture=191556
+us_score=272211
+REC tag=TRIAL i=3 attempt=1 phase=recapture_degraded
+q=0.046346
+hash=B0378B8C
+us_capture=174302
+us_score=272242
+REC tag=TRIAL i=3 attempt=2 phase=recapture_degraded
+q=0.040648
+hash=35228E27
+us_capture=173428
+us_score=272089
+OUTCOME t=3 result=escalated attempts=2
+ALERT id=3 nonce=6bf16b0a ms=57909
+[22:46:25.979] INJECTED 4-5 bad commands, then valid for id=3
+[22:46:25.979] HOST t_send_offset_ms=630
+REJECT reason=malformed
+REJECT reason=bad_crc id=3 got=DEADBEEF want=E9379148
+REJECT reason=bad_id id=1002 latched=3
+REJECT reason=bad_nonce id=3
+REJECT reason=replay id=2
+CLEARED id=3 ms=58548 alert_to_clear_ms=639
+REC tag=POSTCLEAR i=3 attempt=0 phase=nominal
+q=1.000000
+hash=1AD851B2
+us_capture=220485
+us_score=297571
+REC tag=POSTCLEAR i=3 attempt=1 phase=degraded
+q=0.000001
+hash=7B35F21
+us_capture=199642
+us_score=212856
+POSTCLEAR id=3 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=4 attempt=0 phase=degraded
+q=0.068314
+hash=A0454617
+us_capture=185788
+us_score=273524
+REC tag=TRIAL i=4 attempt=1 phase=recapture_degraded
+q=0.069010
+hash=397FBCFC
+us_capture=173020
+us_score=272883
+REC tag=TRIAL i=4 attempt=2 phase=recapture_degraded
+q=0.065695
+hash=57803A41
+us_capture=172757
+us_score=273432
+OUTCOME t=4 result=escalated attempts=2
+ALERT id=4 nonce=c938e6fc ms=63021
+[22:46:31.093] INJECTED 4-5 bad commands, then valid for id=4
+[22:46:31.094] HOST t_send_offset_ms=631
+REJECT reason=malformed
+REJECT reason=bad_crc id=4 got=DEADBEEF want=D64E8C35
+REJECT reason=bad_id id=1003 latched=4
+REJECT reason=bad_nonce id=4
+REJECT reason=replay id=3
+CLEARED id=4 ms=63662 alert_to_clear_ms=641
+REC tag=POSTCLEAR i=4 attempt=0 phase=nominal
+q=1.000000
+hash=34F64C54
+us_capture=216030
+us_score=297480
+REC tag=POSTCLEAR i=4 attempt=1 phase=degraded
+q=0.073413
+hash=42400DA8
+us_capture=199734
+us_score=252223
+POSTCLEAR id=4 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=5 attempt=0 phase=degraded
+q=0.069366
+hash=FDE8AFDB
+us_capture=146360
+us_score=272901
+REC tag=TRIAL i=5 attempt=1 phase=recapture_degraded
+q=0.068434
+hash=EFCADFC1
+us_capture=173642
+us_score=273493
+REC tag=TRIAL i=5 attempt=2 phase=recapture_degraded
+q=0.071771
+hash=B6334B75
+us_capture=172146
+us_score=273616
+OUTCOME t=5 result=escalated attempts=2
+ALERT id=5 nonce=a13e7eb9 ms=68131
+[22:46:36.214] INJECTED 4-5 bad commands, then valid for id=5
+[22:46:36.215] HOST t_send_offset_ms=642
+REJECT reason=malformed
+REJECT reason=bad_crc id=5 got=DEADBEEF want=68E98F45
+REJECT reason=bad_id id=1004 latched=5
+REJECT reason=bad_nonce id=5
+REJECT reason=replay id=4
+CLEARED id=5 ms=68783 alert_to_clear_ms=652
+REC tag=POSTCLEAR i=5 attempt=0 phase=nominal
+q=1.000000
+hash=258A2BFD
+us_capture=205380
+us_score=297754
+REC tag=POSTCLEAR i=5 attempt=1 phase=degraded
+q=0.069725
+hash=A65687
+us_capture=199490
+us_score=273573
+POSTCLEAR id=5 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=6 attempt=0 phase=degraded
+q=0.068604
+hash=ED8DC577
+us_capture=191036
+us_score=273543
+REC tag=TRIAL i=6 attempt=1 phase=recapture_degraded
+q=0.066471
+hash=5A9AA84E
+us_capture=173031
+us_score=272792
+REC tag=TRIAL i=6 attempt=2 phase=recapture_degraded
+q=0.068179
+hash=4C1DBC56
+us_capture=172879
+us_score=273512
+OUTCOME t=6 result=escalated attempts=2
+ALERT id=6 nonce=0336cd6c ms=73307
+[22:46:41.387] INJECTED 4-5 bad commands, then valid for id=6
+[22:46:41.390] HOST t_send_offset_ms=640
+REJECT reason=malformed
+REJECT reason=bad_crc id=6 got=DEADBEEF want=E2BAB154
+REJECT reason=bad_id id=1005 latched=6
+REJECT reason=bad_nonce id=6
+REJECT reason=replay id=5
+CLEARED id=6 ms=73957 alert_to_clear_ms=650
+REC tag=POSTCLEAR i=6 attempt=0 phase=nominal
+q=1.000000
+hash=173F282C
+us_capture=206936
+us_score=297743
+REC tag=POSTCLEAR i=6 attempt=1 phase=degraded
+q=0.069865
+hash=80D7A31F
+us_capture=199520
+us_score=272902
+POSTCLEAR id=6 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=7 attempt=0 phase=degraded
+q=0.074143
+hash=65F9308B
+us_capture=191574
+us_score=273707
+REC tag=TRIAL i=7 attempt=1 phase=recapture_degraded
+q=0.073113
+hash=ED097E00
+us_capture=172787
+us_score=273005
+REC tag=TRIAL i=7 attempt=2 phase=recapture_degraded
+q=0.074574
+hash=27BDF6A4
+us_capture=172653
+us_score=273707
+OUTCOME t=7 result=escalated attempts=2
+ALERT id=7 nonce=e50d417b ms=78483
+[22:46:46.561] INJECTED 4-5 bad commands, then valid for id=7
+[22:46:46.563] HOST t_send_offset_ms=639
+REJECT reason=malformed
+REJECT reason=bad_crc id=7 got=DEADBEEF want=E5982660
+REJECT reason=bad_id id=1006 latched=7
+REJECT reason=bad_nonce id=7
+REJECT reason=replay id=6
+CLEARED id=7 ms=79131 alert_to_clear_ms=648
+REC tag=POSTCLEAR i=7 attempt=0 phase=nominal
+q=1.000000
+hash=65BB4812
+us_capture=208888
+us_score=297743
+REC tag=POSTCLEAR i=7 attempt=1 phase=degraded
+q=0.070384
+hash=965DA71B
+us_capture=199508
+us_score=272975
+POSTCLEAR id=7 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=8 attempt=0 phase=degraded
+q=0.072012
+hash=E445F658
+us_capture=191494
+us_score=273585
+REC tag=TRIAL i=8 attempt=1 phase=recapture_degraded
+q=0.072836
+hash=293CDB0A
+us_capture=172940
+us_score=272993
+REC tag=TRIAL i=8 attempt=2 phase=recapture_degraded
+q=0.073277
+hash=A794B0D3
+us_capture=172665
+us_score=273035
+OUTCOME t=8 result=escalated attempts=2
+ALERT id=8 nonce=476328a5 ms=83658
+[22:46:51.724] INJECTED 4-5 bad commands, then valid for id=8
+[22:46:51.726] HOST t_send_offset_ms=627
+REJECT reason=malformed
+REJECT reason=bad_crc id=8 got=DEADBEEF want=75BE358C
+REJECT reason=bad_id id=1007 latched=8
+REJECT reason=bad_nonce id=8
+REJECT reason=replay id=7
+CLEARED id=8 ms=84294 alert_to_clear_ms=636
+REC tag=POSTCLEAR i=8 attempt=0 phase=nominal
+q=1.000000
+hash=34FEB667
+us_capture=221175
+us_score=297785
+REC tag=POSTCLEAR i=8 attempt=1 phase=degraded
+q=0.071319
+hash=D7AC88B6
+us_capture=199459
+us_score=272974
+POSTCLEAR id=8 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=9 attempt=0 phase=degraded
+q=0.072764
+hash=22B5F59A
+us_capture=191463
+us_score=273646
+REC tag=TRIAL i=9 attempt=1 phase=recapture_degraded
+q=0.074287
+hash=3BEFF7A2
+us_capture=172909
+us_score=273695
+REC tag=TRIAL i=9 attempt=2 phase=recapture_degraded
+q=0.068523
+hash=25019F26
+us_capture=171993
+us_score=272853
+OUTCOME t=9 result=escalated attempts=2
+ALERT id=9 nonce=389ca53f ms=88833
+[22:46:56.918] INJECTED 4-5 bad commands, then valid for id=9
+[22:46:56.919] HOST t_send_offset_ms=645
+REJECT reason=malformed
+REJECT reason=bad_crc id=9 got=DEADBEEF want=43B56DB
+REJECT reason=bad_id id=1008 latched=9
+REJECT reason=bad_nonce id=9
+REJECT reason=replay id=8
+CLEARED id=9 ms=89488 alert_to_clear_ms=655
+REC tag=POSTCLEAR i=9 attempt=0 phase=nominal
+q=1.000000
+hash=DA5340F1
+us_capture=203060
+us_score=297754
+REC tag=POSTCLEAR i=9 attempt=1 phase=degraded
+q=0.072843
+hash=CD600053
+us_capture=199489
+us_score=272975
+POSTCLEAR id=9 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=10 attempt=0 phase=degraded
+q=0.072023
+hash=8F29E1F4
+us_capture=191434
+us_score=272974
+REC tag=TRIAL i=10 attempt=1 phase=recapture_degraded
+q=0.071264
+hash=A6A5B0E5
+us_capture=173478
+us_score=273585
+REC tag=TRIAL i=10 attempt=2 phase=recapture_degraded
+q=0.071400
+hash=B74C6E5E
+us_capture=171963
+us_score=273585
+OUTCOME t=10 result=escalated attempts=2
+ALERT id=10 nonce=99943c24 ms=94010
+[22:47:02.087] INJECTED 4-5 bad commands, then valid for id=10
+[22:47:02.088] HOST t_send_offset_ms=636
+REJECT reason=malformed
+REJECT reason=bad_crc id=10 got=DEADBEEF want=ECDFB7A3
+REJECT reason=bad_id id=1009 latched=10
+REJECT reason=bad_nonce id=10
+REJECT reason=replay id=9
+CLEARED id=10 ms=94657 alert_to_clear_ms=647
+REC tag=POSTCLEAR i=10 attempt=0 phase=nominal
+q=1.000000
+hash=C8EA48B5
+us_capture=210415
+us_score=297541
+REC tag=POSTCLEAR i=10 attempt=1 phase=degraded
+q=0.073924
+hash=1BD7789A
+us_capture=199581
+us_score=252254
+POSTCLEAR id=10 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=11 attempt=0 phase=degraded
+q=0.070554
+hash=8964017F
+us_capture=146177
+us_score=273573
+REC tag=TRIAL i=11 attempt=1 phase=recapture_degraded
+q=0.071918
+hash=43C3065C
+us_capture=172879
+us_score=272975
+REC tag=TRIAL i=11 attempt=2 phase=recapture_degraded
+q=0.075183
+hash=1DB8904A
+us_capture=172635
+us_score=273066
+OUTCOME t=11 result=escalated attempts=2
+ALERT id=11 nonce=7baecc8b ms=99119
+[22:47:07.190] INJECTED 4-5 bad commands, then valid for id=11
+[22:47:07.191] HOST t_send_offset_ms=630
+REJECT reason=malformed
+REJECT reason=bad_crc id=11 got=DEADBEEF want=61010CEA
+REJECT reason=bad_id id=1010 latched=11
+REJECT reason=bad_nonce id=11
+REJECT reason=replay id=10
+CLEARED id=11 ms=99760 alert_to_clear_ms=641
+REC tag=POSTCLEAR i=11 attempt=0 phase=nominal
+q=1.000000
+hash=C560B024
+us_capture=216701
+us_score=297541
+REC tag=POSTCLEAR i=11 attempt=1 phase=degraded
+q=0.076331
+hash=BE90D234
+us_capture=199612
+us_score=273085
+POSTCLEAR id=11 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=12 attempt=0 phase=degraded
+q=0.078220
+hash=EF9C51A2
+us_capture=191219
+us_score=272536
+REC tag=TRIAL i=12 attempt=1 phase=recapture_degraded
+q=0.071185
+hash=99C8496B
+us_capture=173917
+us_score=273646
+REC tag=TRIAL i=12 attempt=2 phase=recapture_degraded
+q=0.075900
+hash=95F4D687
+us_capture=171933
+us_score=272505
+OUTCOME t=12 result=escalated attempts=2
+ALERT id=12 nonce=de8a7a2f ms=104295
+[22:47:12.357] INJECTED 4-5 bad commands, then valid for id=12
+[22:47:12.358] HOST t_send_offset_ms=621
+REJECT reason=malformed
+REJECT reason=bad_crc id=12 got=DEADBEEF want=F050E2B5
+REJECT reason=bad_id id=1011 latched=12
+REJECT reason=bad_nonce id=12
+REJECT reason=replay id=11
+CLEARED id=12 ms=104927 alert_to_clear_ms=632
+REC tag=POSTCLEAR i=12 attempt=0 phase=nominal
+q=1.000000
+hash=62BEF75
+us_capture=226162
+us_score=297834
+REC tag=POSTCLEAR i=12 attempt=1 phase=degraded
+q=0.071083
+hash=4E74B2B3
+us_capture=199398
+us_score=273024
+POSTCLEAR id=12 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=13 attempt=0 phase=degraded
+q=0.076627
+hash=252906F5
+us_capture=191300
+us_score=273157
+REC tag=TRIAL i=13 attempt=1 phase=recapture_degraded
+q=0.074251
+hash=B13D8375
+us_capture=173276
+us_score=273676
+REC tag=TRIAL i=13 attempt=2 phase=recapture_degraded
+q=0.076782
+hash=5F9ADF5A
+us_capture=171890
+us_score=272517
+OUTCOME t=13 result=escalated attempts=2
+ALERT id=13 nonce=bc73e99f ms=109470
+[22:47:17.555] INJECTED 4-5 bad commands, then valid for id=13
+[22:47:17.556] HOST t_send_offset_ms=645
+REJECT reason=malformed
+REJECT reason=bad_crc id=13 got=DEADBEEF want=E9F7FAA2
+REJECT reason=bad_id id=1012 latched=13
+REJECT reason=bad_nonce id=13
+REJECT reason=replay id=12
+CLEARED id=13 ms=110126 alert_to_clear_ms=656
+REC tag=POSTCLEAR i=13 attempt=0 phase=nominal
+q=1.000000
+hash=B8821F87
+us_capture=202297
+us_score=297773
+REC tag=POSTCLEAR i=13 attempt=1 phase=degraded
+q=0.073257
+hash=2404142
+us_capture=199386
+us_score=273616
+POSTCLEAR id=13 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=14 attempt=0 phase=degraded
+q=0.072866
+hash=61061CB6
+us_capture=190732
+us_score=273646
+REC tag=TRIAL i=14 attempt=1 phase=recapture_degraded
+q=0.077137
+hash=659C88A6
+us_capture=172787
+us_score=273146
+REC tag=TRIAL i=14 attempt=2 phase=recapture_degraded
+q=0.075148
+hash=3B48D6F9
+us_capture=172452
+us_score=273096
+OUTCOME t=14 result=escalated attempts=2
+ALERT id=14 nonce=13f96651 ms=114647
+[22:47:22.736] INJECTED 4-5 bad commands, then valid for id=14
+[22:47:22.738] HOST t_send_offset_ms=648
+REJECT reason=malformed
+REJECT reason=bad_crc id=14 got=DEADBEEF want=F56B5390
+REJECT reason=bad_id id=1013 latched=14
+REJECT reason=bad_nonce id=14
+REJECT reason=replay id=13
+CLEARED id=14 ms=115307 alert_to_clear_ms=660
+REC tag=POSTCLEAR i=14 attempt=0 phase=nominal
+q=1.000000
+hash=9864CD79
+us_capture=197250
+us_score=297754
+REC tag=POSTCLEAR i=14 attempt=1 phase=degraded
+q=0.078688
+hash=600D2856
+us_capture=199398
+us_score=273157
+POSTCLEAR id=14 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=15 attempt=0 phase=degraded
+q=0.075484
+hash=37C6B6A2
+us_capture=191097
+us_score=273127
+REC tag=TRIAL i=15 attempt=1 phase=recapture_degraded
+q=0.076406
+hash=2DEAA802
+us_capture=173306
+us_score=272475
+REC tag=TRIAL i=15 attempt=2 phase=recapture_degraded
+q=0.080306
+hash=14870F49
+us_capture=173093
+us_score=251826
+OUTCOME t=15 result=escalated attempts=2
+ALERT id=15 nonce=f0474a6f ms=119801
+[22:47:27.880] INJECTED 4-5 bad commands, then valid for id=15
+[22:47:27.881] HOST t_send_offset_ms=639
+REJECT reason=malformed
+REJECT reason=bad_crc id=15 got=DEADBEEF want=970CA85B
+REJECT reason=bad_id id=1014 latched=15
+REJECT reason=bad_nonce id=15
+REJECT reason=replay id=14
+CLEARED id=15 ms=120451 alert_to_clear_ms=650
+REC tag=POSTCLEAR i=15 attempt=0 phase=nominal
+q=1.000000
+hash=36B5D3FB
+us_capture=228908
+us_score=297754
+REC tag=POSTCLEAR i=15 attempt=1 phase=degraded
+q=0.072195
+hash=E12EF934
+us_capture=199368
+us_score=272974
+POSTCLEAR id=15 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=16 attempt=0 phase=degraded
+q=0.071766
+hash=C38A8819
+us_capture=191311
+us_score=272975
+REC tag=TRIAL i=16 attempt=1 phase=recapture_degraded
+q=0.073870
+hash=60F576C1
+us_capture=173447
+us_score=273646
+REC tag=TRIAL i=16 attempt=2 phase=recapture_degraded
+q=0.079189
+hash=71A9033E
+us_capture=171933
+us_score=272578
+OUTCOME t=16 result=escalated attempts=2
+ALERT id=16 nonce=56204d52 ms=124998
+[22:47:33.104] INJECTED 4-5 bad commands, then valid for id=16
+[22:47:33.107] HOST t_send_offset_ms=666
+REJECT reason=malformed
+REJECT reason=bad_crc id=16 got=DEADBEEF want=E1DBE98F
+REJECT reason=bad_id id=1015 latched=16
+REJECT reason=bad_nonce id=16
+REJECT reason=replay id=15
+CLEARED id=16 ms=125675 alert_to_clear_ms=677
+REC tag=POSTCLEAR i=16 attempt=0 phase=nominal
+q=1.000000
+hash=FC988544
+us_capture=305140
+us_score=297846
+REC tag=POSTCLEAR i=16 attempt=1 phase=degraded
+q=0.000001
+hash=7B35F21
+us_capture=199306
+us_score=212856
+POSTCLEAR id=16 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=17 attempt=0 phase=degraded
+q=0.076559
+hash=862D09FC
+us_capture=185635
+us_score=273115
+REC tag=TRIAL i=17 attempt=1 phase=recapture_degraded
+q=0.069458
+hash=4DDC77E8
+us_capture=173336
+us_score=272944
+REC tag=TRIAL i=17 attempt=2 phase=recapture_degraded
+q=0.078400
+hash=86DEEDD4
+us_capture=172634
+us_score=273208
+OUTCOME t=17 result=escalated attempts=2
+ALERT id=17 nonce=3448a2f9 ms=130233
+[22:47:38.323] INJECTED 4-5 bad commands, then valid for id=17
+[22:47:38.323] HOST t_send_offset_ms=652
+REJECT reason=malformed
+REJECT reason=bad_crc id=17 got=DEADBEEF want=2B66484E
+REJECT reason=bad_id id=1016 latched=17
+REJECT reason=bad_nonce id=17
+REJECT reason=replay id=16
+CLEARED id=17 ms=130894 alert_to_clear_ms=661
+REC tag=POSTCLEAR i=17 attempt=0 phase=nominal
+q=1.000000
+hash=2F0DCCEE
+us_capture=196010
+us_score=297663
+REC tag=POSTCLEAR i=17 attempt=1 phase=degraded
+q=0.074156
+hash=1AF87B44
+us_capture=199459
+us_score=273696
+POSTCLEAR id=17 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=18 attempt=0 phase=degraded
+q=0.075911
+hash=24B14FBC
+us_capture=190628
+us_score=273707
+REC tag=TRIAL i=18 attempt=1 phase=recapture_degraded
+q=0.073956
+hash=A09E9AEF
+us_capture=172727
+us_score=273646
+REC tag=TRIAL i=18 attempt=2 phase=recapture_degraded
+q=0.084976
+hash=59D45F60
+us_capture=171902
+us_score=273421
+OUTCOME t=18 result=escalated attempts=2
+ALERT id=18 nonce=a5d00314 ms=135409
+[22:47:43.495] INJECTED 4-5 bad commands, then valid for id=18
+[22:47:43.496] HOST t_send_offset_ms=648
+REJECT reason=malformed
+REJECT reason=bad_crc id=18 got=DEADBEEF want=AEDF1A24
+REJECT reason=bad_id id=1017 latched=18
+REJECT reason=bad_nonce id=18
+REJECT reason=replay id=17
+CLEARED id=18 ms=136066 alert_to_clear_ms=657
+REC tag=POSTCLEAR i=18 attempt=0 phase=nominal
+q=1.000000
+hash=544260EE
+us_capture=199428
+us_score=297774
+REC tag=POSTCLEAR i=18 attempt=1 phase=degraded
+q=0.079465
+hash=9719D568
+us_capture=199417
+us_score=251826
+POSTCLEAR id=18 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=19 attempt=0 phase=degraded
+q=0.079911
+hash=6474706A
+us_capture=146573
+us_score=273280
+REC tag=TRIAL i=19 attempt=1 phase=recapture_degraded
+q=0.071867
+hash=D93AE2A4
+us_capture=173154
+us_score=273585
+REC tag=TRIAL i=19 attempt=2 phase=recapture_degraded
+q=0.075229
+hash=E6C8FDB7
+us_capture=171982
+us_score=273127
+OUTCOME t=19 result=escalated attempts=2
+ALERT id=19 nonce=045a8df5 ms=140518
+[22:47:48.593] INJECTED 4-5 bad commands, then valid for id=19
+[22:47:48.596] HOST t_send_offset_ms=634
+REJECT reason=malformed
+REJECT reason=bad_crc id=19 got=DEADBEEF want=92FD5F00
+REJECT reason=bad_id id=1018 latched=19
+REJECT reason=bad_nonce id=19
+REJECT reason=replay id=18
+CLEARED id=19 ms=141164 alert_to_clear_ms=646
+REC tag=POSTCLEAR i=19 attempt=0 phase=nominal
+q=1.000000
+hash=C1B32C9C
+us_capture=212155
+us_score=297651
+REC tag=POSTCLEAR i=19 attempt=1 phase=degraded
+q=0.077637
+hash=3F347BA6
+us_capture=199539
+us_score=272517
+POSTCLEAR id=19 nominal_accepted=1 degraded_rejected=1
+reject_bad_crc=20
+reject_bad_nonce=20
+reject_bad_id=20
+reject_no_latch=0
+reject_replay=19
+reject_malformed=20
+#E14_END

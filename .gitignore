@@ -6,6 +6,7 @@ build/
 *.elf
 *.bin
 *.hex
+tools/test/_build/
 
 # OS / エディタ
 .DS_Store
@@ -16,3 +17,18 @@ Thumbs.db
 # Python 関連
 __pycache__/
 *.pyc
+.venv/
+.venv-tf/
+
+# MATLAB / Simulink のビルドキャッシュ
+slprj/
+*.slxc
+*.asv
+
+# 再配布できない外部データセット。
+# 取得方法と固定リビジョンは research/external_validation/SOURCES.md にある。
+research/external_validation/data/
+
+# research/ 以下の .bin は実験成果物であってビルド生成物ではない。
+# 上の *.bin ルールに巻き込まれないよう明示的に戻す。
+!research/**/*.bin

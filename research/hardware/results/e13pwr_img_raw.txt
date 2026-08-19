@@ -1,0 +1,170 @@
+﻿[22:38:32.423] === E13 power-cut arm: tag=img bytes=98304 trials=10 ===
+[22:38:32.813] ---- TRIAL 1/10 (port=COM4) ----
+#TRIALCHK 1
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=3
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:38:33.053] PWR loop started (bytes=98304)
+#LASTSEEN C 1 | J 1 | W 2 | C 2 | J 2 | W 3
+#LASTPHASE in_write
+[22:38:43.409] port back on COM4
+[22:38:43.640] ---- TRIAL 2/10 (port=COM4) ----
+#TRIALCHK 2
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=2
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:38:43.800] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:38:49.928] port back on COM4
+[22:38:50.185] ---- TRIAL 3/10 (port=COM4) ----
+#TRIALCHK 3
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:38:50.333] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:38:56.725] port back on COM4
+[22:38:56.983] ---- TRIAL 4/10 (port=COM4) ----
+#TRIALCHK 4
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:38:57.131] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:03.124] port back on COM4
+[22:39:03.404] ---- TRIAL 5/10 (port=COM4) ----
+#TRIALCHK 5
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:03.557] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:10.190] port back on COM4
+[22:39:10.438] ---- TRIAL 6/10 (port=COM4) ----
+#TRIALCHK 6
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:10.596] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:17.188] port back on COM4
+[22:39:17.409] ---- TRIAL 7/10 (port=COM4) ----
+#TRIALCHK 7
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:17.558] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:23.959] port back on COM4
+[22:39:24.191] ---- TRIAL 8/10 (port=COM4) ----
+#TRIALCHK 8
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:24.345] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:30.865] port back on COM4
+[22:39:31.101] ---- TRIAL 9/10 (port=COM4) ----
+#TRIALCHK 9
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:31.249] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:38.591] port back on COM4
+[22:39:38.827] ---- TRIAL 10/10 (port=COM4) ----
+#TRIALCHK 10
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+#E13PWRINIT_BEGIN
+spif_free=3252224
+#E13PWRINIT_END
+[22:39:38.976] PWR loop started (bytes=98304)
+#LASTSEEN spif_free=3252224 | armed=1 pull_the_cable_any_time | W 1 | C 1 | J 1 | W 2
+#LASTPHASE in_write
+[22:39:46.971] port back on COM4
+#TRIALCHK final
+#E13CHK_BEGIN
+fs_mounted=1
+spif_free=3248128
+journal_seq=1
+record=absent
+verdict=absent
+#E13CHK_END
+[22:39:47.218] === done ===

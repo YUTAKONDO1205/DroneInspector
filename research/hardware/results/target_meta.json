@@ -1,0 +1,12 @@
+{
+  "source_relpath": "Positive/00006.jpg",
+  "sha256": "57c1ea680cd136395f58b8eff13d30896e5fe9466529a6823759d74a4ec274af",
+  "native_shape": [
+    227,
+    227
+  ],
+  "displayed_png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_hardware\\results\\target_displayed.png",
+  "upscale": 4,
+  "interpolation": "INTER_NEAREST",
+  "note": "screen re-photography: display gamma, backlight and moire are in the capture path; host-side q of this file is NOT expected to match the camera-side q and no such match is claimed"
+}

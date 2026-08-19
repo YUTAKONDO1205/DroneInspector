@@ -1,0 +1,7 @@
+id,signal,path
+FB-1,q_image (image-quality monitor),camera -> supervisor
+FB-2,damage_score (classifier output),model -> supervisor
+FB-3,frame identifier / station index,camera -> supervisor
+FB-4,storage write acknowledgement,flash store -> supervisor
+FB-5,link transmit acknowledgement / backpressure,link -> supervisor
+FB-6,"vehicle state (position, attitude, body rate)",vehicle -> supervisor

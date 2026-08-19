@@ -1,0 +1,36 @@
+{
+  "procedure": {
+    "quality_reference_sample": "300 Positive and 300 Negative files sampled from the full 20,000-per-class dataset with Python random.Random(42); V_ref and C_ref use the Negative subset",
+    "headline_source_sample": "500 Positive and 500 Negative files sampled with random_state=0 from the reconstructed 15% test partition; sorted first 10,000 files/class, shuffle seed 42, stratified split seed 42",
+    "identity_key": "class label plus source filename"
+  },
+  "overlap": {
+    "headline_n": 1000,
+    "quality_calibration_n": 600,
+    "total": 17,
+    "positive": 12,
+    "negative": 5,
+    "positive_filenames": [
+      "01052.jpg",
+      "01930.jpg",
+      "02583.jpg",
+      "03177.jpg",
+      "05183.jpg",
+      "05355.jpg",
+      "05608.jpg",
+      "06301.jpg",
+      "07363.jpg",
+      "07847.jpg",
+      "08124.jpg",
+      "09126.jpg"
+    ],
+    "negative_filenames": [
+      "02378.jpg",
+      "06457.jpg",
+      "07697.jpg",
+      "07995.jpg",
+      "09831.jpg"
+    ]
+  },
+  "interpretation": "The repeated threshold-selection halves are mutually patch-disjoint, but the frozen q reference/q_min calibration is not wholly independent of the 1,000-patch headline sample. See leakfree_ve.json for split-local reference-refit sensitivity."
+}

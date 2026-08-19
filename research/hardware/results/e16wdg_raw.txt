@@ -1,0 +1,65 @@
+﻿#E16WDG_BEGIN
+trials=20
+budget_us=350000
+overrun_passes=3
+WDGOVH rep=0 us_plain=292616 us_ckpt=297816 ckpt_completed=1
+WDGOVH rep=1 us_plain=292597 us_ckpt=297865 ckpt_completed=1
+WDGOVH rep=2 us_plain=292628 us_ckpt=297846 ckpt_completed=1
+WDGOVH rep=3 us_plain=292627 us_ckpt=297834 ckpt_completed=1
+WDGOVH rep=4 us_plain=292627 us_ckpt=297816 ckpt_completed=1
+WDGOVH rep=5 us_plain=292647 us_ckpt=297815 ckpt_completed=1
+WDGOVH rep=6 us_plain=292627 us_ckpt=297835 ckpt_completed=1
+WDGOVH rep=7 us_plain=292597 us_ckpt=297846 ckpt_completed=1
+WDGOVH rep=8 us_plain=292597 us_ckpt=297834 ckpt_completed=1
+WDGOVH rep=9 us_plain=292628 us_ckpt=297815 ckpt_completed=1
+WDGOVH rep=10 us_plain=292646 us_ckpt=297816 ckpt_completed=1
+WDGOVH rep=11 us_plain=292597 us_ckpt=297835 ckpt_completed=1
+WDGOVH rep=12 us_plain=292628 us_ckpt=297815 ckpt_completed=1
+WDGOVH rep=13 us_plain=292628 us_ckpt=297834 ckpt_completed=1
+WDGOVH rep=14 us_plain=292627 us_ckpt=297815 ckpt_completed=1
+WDGOVH rep=15 us_plain=292647 us_ckpt=297815 ckpt_completed=1
+WDGOVH rep=16 us_plain=292628 us_ckpt=297834 ckpt_completed=1
+WDGOVH rep=17 us_plain=292627 us_ckpt=297846 ckpt_completed=1
+WDGOVH rep=18 us_plain=292627 us_ckpt=297835 ckpt_completed=1
+WDGOVH rep=19 us_plain=292628 us_ckpt=297846 ckpt_completed=1
+WDGPOST rep=0 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=1 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=2 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=3 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=4 us_elapsed=1170499 deadline_miss=1 us_late=820499 verdict=CAPTURE_FAIL
+WDGPOST rep=5 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=6 us_elapsed=1170487 deadline_miss=1 us_late=820487 verdict=CAPTURE_FAIL
+WDGPOST rep=7 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=8 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=9 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=10 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=11 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=12 us_elapsed=1170487 deadline_miss=1 us_late=820487 verdict=CAPTURE_FAIL
+WDGPOST rep=13 us_elapsed=1170499 deadline_miss=1 us_late=820499 verdict=CAPTURE_FAIL
+WDGPOST rep=14 us_elapsed=1170498 deadline_miss=1 us_late=820498 verdict=CAPTURE_FAIL
+WDGPOST rep=15 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=16 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=17 us_elapsed=1170486 deadline_miss=1 us_late=820486 verdict=CAPTURE_FAIL
+WDGPOST rep=18 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGPOST rep=19 us_elapsed=1170468 deadline_miss=1 us_late=820468 verdict=CAPTURE_FAIL
+WDGCKPT rep=0 us_elapsed=350122 aborted_at_row=231 us_over_budget=122 verdict=CAPTURE_FAIL
+WDGCKPT rep=1 us_elapsed=350140 aborted_at_row=231 us_over_budget=140 verdict=CAPTURE_FAIL
+WDGCKPT rep=2 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=3 us_elapsed=350122 aborted_at_row=231 us_over_budget=122 verdict=CAPTURE_FAIL
+WDGCKPT rep=4 us_elapsed=350140 aborted_at_row=231 us_over_budget=140 verdict=CAPTURE_FAIL
+WDGCKPT rep=5 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=6 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=7 us_elapsed=350110 aborted_at_row=231 us_over_budget=110 verdict=CAPTURE_FAIL
+WDGCKPT rep=8 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=9 us_elapsed=350091 aborted_at_row=231 us_over_budget=91 verdict=CAPTURE_FAIL
+WDGCKPT rep=10 us_elapsed=350110 aborted_at_row=231 us_over_budget=110 verdict=CAPTURE_FAIL
+WDGCKPT rep=11 us_elapsed=350152 aborted_at_row=231 us_over_budget=152 verdict=CAPTURE_FAIL
+WDGCKPT rep=12 us_elapsed=350140 aborted_at_row=231 us_over_budget=140 verdict=CAPTURE_FAIL
+WDGCKPT rep=13 us_elapsed=350122 aborted_at_row=231 us_over_budget=122 verdict=CAPTURE_FAIL
+WDGCKPT rep=14 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=15 us_elapsed=350141 aborted_at_row=231 us_over_budget=141 verdict=CAPTURE_FAIL
+WDGCKPT rep=16 us_elapsed=350121 aborted_at_row=231 us_over_budget=121 verdict=CAPTURE_FAIL
+WDGCKPT rep=17 us_elapsed=350153 aborted_at_row=231 us_over_budget=153 verdict=CAPTURE_FAIL
+WDGCKPT rep=18 us_elapsed=350140 aborted_at_row=231 us_over_budget=140 verdict=CAPTURE_FAIL
+WDGCKPT rep=19 us_elapsed=350122 aborted_at_row=231 us_over_budget=122 verdict=CAPTURE_FAIL
+#E16WDG_END

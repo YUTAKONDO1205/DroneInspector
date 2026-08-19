@@ -1,0 +1,286 @@
+{
+  "status": "complete",
+  "scope": "frozen-pipeline probe on individually licensed conduit-interior photographs",
+  "accuracy_claimed": false,
+  "dataset_level_validation_claimed": false,
+  "thresholds_retuned": false,
+  "counts": {
+    "base_images": 17,
+    "conditions": 9,
+    "observation_rows": 153,
+    "independent_units": 17
+  },
+  "provenance": {
+    "host": "Wikimedia Commons",
+    "api": "https://commons.wikimedia.org/w/api.php",
+    "discovery": "keyword search of the Commons file namespace; the hosting record, not a search engine, carries the licence",
+    "screening": {
+      "performed_by": "main agent, visual inspection of every downloaded file via a contact sheet",
+      "date_utc": "2026-08-08",
+      "inclusion_criterion": "The frame must be a camera view from INSIDE a confined conduit in which the lining or bore surface is the dominant subject - i.e. geometrically the view an inspection robot would have. Licence metadata was used only to decide redistribution rights; it was never used to decide whether an image shows a conduit interior.",
+      "exclusion_reasons": {
+        "album_mount": "the file is a photograph OF an archival album page; cardboard mount, punch holes and handwritten caption occupy a large fraction of the frame, which would dominate the image statistics",
+        "building_interior": "shows the inside of a building (chlorinator house, outlet building), not a conduit",
+        "equipment_dominated": "surveying or forming equipment occupies most of the frame; the lining surface is incidental",
+        "not_interior": "portal or external structural view",
+        "blank_plate": "the plate is fogged/blank - no scene content"
+      },
+      "note_on_excluded_blank_plate": "File 'Wachusett Aqueduct, heading, Section 2, station 17+' is an essentially blank fogged photographic plate. It is a genuine example of an unusable captured frame, which is thematically close to this paper's subject, but it is not a conduit-interior image and is therefore excluded from the corpus rather than quietly counted in it."
+    },
+    "licences_present": [
+      "CC BY 3.0",
+      "Public domain"
+    ],
+    "reproduction_class": "all included files are public domain or CC BY; no CC BY-SA, NC or ND file is included",
+    "crop_policy": "Uniform central ROI: width 0.70*W, height 0.60*H, centred horizontally and at 0.44*H vertically. Excludes plate borders and the burnt-in caption strip of the archival scans. Applied identically to every image; no per-image tuning."
+  },
+  "strata": {
+    "lined_barrel": {
+      "n": 9,
+      "q_median": 0.9823517499241881,
+      "q_227_median": 0.9977307571924657,
+      "q_reject_count": 3,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.6659390926361084,
+      "monitor_flag_count_d30": 3,
+      "monitor_flag_count_d50": 9,
+      "union_flag_count_d30": 6,
+      "union_flag_count_d50": 9
+    },
+    "modern_utility_tunnel": {
+      "n": 1,
+      "q_median": 0.7881470853763607,
+      "q_227_median": 0.8918146346847121,
+      "q_reject_count": 1,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.7242910861968994,
+      "monitor_flag_count_d30": 0,
+      "monitor_flag_count_d50": 1,
+      "union_flag_count_d30": 1,
+      "union_flag_count_d50": 1
+    },
+    "unlined_or_timbered_bore": {
+      "n": 7,
+      "q_median": 0.9992389094673992,
+      "q_227_median": 1.0,
+      "q_reject_count": 0,
+      "q_reject_count_227": 0,
+      "damage_score_median": 0.8072385191917419,
+      "monitor_flag_count_d30": 2,
+      "monitor_flag_count_d50": 7,
+      "union_flag_count_d30": 2,
+      "union_flag_count_d50": 7
+    }
+  },
+  "clean": {
+    "n": 17,
+    "q_median": 0.994109678629369,
+    "q_227_median": 0.9988990840552695,
+    "q_reject_count": 4,
+    "q_reject_count_227": 2,
+    "damage_score_median": 0.7242910861968994,
+    "monitor_flag_count_d30": 5,
+    "monitor_flag_count_d50": 17,
+    "union_flag_count_d30": 9,
+    "union_flag_count_d50": 17
+  },
+  "all_conditions": {
+    "n": 153,
+    "q_median": 0.8031117649588334,
+    "q_227_median": 0.9990935396820657,
+    "q_reject_count": 115,
+    "q_reject_count_227": 29,
+    "damage_score_median": 0.6577349901199341,
+    "monitor_flag_count_d30": 69,
+    "monitor_flag_count_d50": 153,
+    "union_flag_count_d30": 129,
+    "union_flag_count_d50": 153
+  },
+  "by_condition": [
+    {
+      "condition": "clean",
+      "n": 17,
+      "q_median": 0.994109678629369,
+      "q_227_median": 0.9988990840552695,
+      "q_reject_count": 4,
+      "q_reject_count_227": 2,
+      "damage_score_median": 0.7242910861968994,
+      "monitor_flag_count_d30": 5,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 9,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "gauss_blur_k5",
+      "n": 17,
+      "q_median": 0.9338992626343721,
+      "q_227_median": 0.9988990840552695,
+      "q_reject_count": 11,
+      "q_reject_count_227": 2,
+      "damage_score_median": 0.7302825450897217,
+      "monitor_flag_count_d30": 5,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 12,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "gauss_blur_k9",
+      "n": 17,
+      "q_median": 0.7218683073278721,
+      "q_227_median": 0.9989639110093189,
+      "q_reject_count": 15,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.7260669469833374,
+      "monitor_flag_count_d30": 5,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 15,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "gauss_blur_k15",
+      "n": 17,
+      "q_median": 0.5994065221852701,
+      "q_227_median": 0.9988342486857965,
+      "q_reject_count": 17,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.7535862326622009,
+      "monitor_flag_count_d30": 6,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 17,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "motion_blur_15",
+      "n": 17,
+      "q_median": 0.8457292318819526,
+      "q_227_median": 0.9989639110093189,
+      "q_reject_count": 13,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.7663720846176147,
+      "monitor_flag_count_d30": 6,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 14,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "motion_blur_25",
+      "n": 17,
+      "q_median": 0.7666625696736556,
+      "q_227_median": 0.9996764528657216,
+      "q_reject_count": 15,
+      "q_reject_count_227": 1,
+      "damage_score_median": 0.647826075553894,
+      "monitor_flag_count_d30": 8,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 15,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "underexpose_0.35",
+      "n": 17,
+      "q_median": 0.9405947581357387,
+      "q_227_median": 0.9999353073223837,
+      "q_reject_count": 12,
+      "q_reject_count_227": 4,
+      "damage_score_median": 0.380593478679657,
+      "monitor_flag_count_d30": 12,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 15,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "overexpose_2.2",
+      "n": 17,
+      "q_median": 0.0010000000000000005,
+      "q_227_median": 0.0010000000000000005,
+      "q_reject_count": 17,
+      "q_reject_count_227": 17,
+      "damage_score_median": 0.4639850854873657,
+      "monitor_flag_count_d30": 9,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 17,
+      "union_flag_count_d50": 17
+    },
+    {
+      "condition": "lowcontrast_0.30",
+      "n": 17,
+      "q_median": 0.8773680437852348,
+      "q_227_median": 1.0,
+      "q_reject_count": 11,
+      "q_reject_count_227": 0,
+      "damage_score_median": 0.1479053944349289,
+      "monitor_flag_count_d30": 13,
+      "monitor_flag_count_d50": 17,
+      "union_flag_count_d30": 15,
+      "union_flag_count_d50": 17
+    }
+  ],
+  "quality_gate": {
+    "q_min": 0.98,
+    "normalization_reference": {
+      "L_ref": 10.142954279589901,
+      "C_ref": 0.019227809594786666,
+      "T_clip": 0.1,
+      "basis": "Negative(smooth-surface) clean p5"
+    }
+  },
+  "monitor": {
+    "thresholds": {
+      "0.30": {
+        "delta": 0.3,
+        "decision_margin_threshold": 0.298584,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      },
+      "0.50": {
+        "delta": 0.5,
+        "decision_margin_threshold": 0.498244,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      }
+    },
+    "definition": "abs(damage_score-delta) < frozen source threshold"
+  },
+  "model": {
+    "model_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+    "keras_metadata": {
+      "keras_version": "3.13.2",
+      "date_saved": "2026-03-25@10:21:02"
+    },
+    "input_shape": [
+      null,
+      160,
+      160,
+      3
+    ],
+    "first_layer_classes": [
+      "InputLayer",
+      "Multiply",
+      "TrueDivide",
+      "Subtract"
+    ],
+    "serialized_expression": "x * 255.0 / 127.5 - 1.0",
+    "required_host_input": "RGB float32 in [0,1]",
+    "preprocessing_selected_by_external_performance": false
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "tensorflow": "2.20.0",
+    "opencv": "5.0.0"
+  },
+  "limitations": [
+    "Fifteen of the seventeen images are archival monochrome film scans dated 1897-1936; their grain, tonal response and lens vignetting differ from any modern digital inspection camera.",
+    "The set has no crack labels, so no accuracy, recall or AUC is computed or implied.",
+    "The unit of independence is the base image (n=17); the nine conditions multiply observations, not independent units.",
+    "Laplacian variance is resolution dependent; q is therefore reported at native crop resolution and after resize to the 227x227 calibration geometry, and the two disagree.",
+    "Images were located by keyword search of one host; the sample is opportunistic and not representative of any conduit population."
+  ]
+}

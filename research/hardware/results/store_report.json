@@ -1,0 +1,74 @@
+{
+  "experiment": "E10 evidence-store durability on the target",
+  "medium": "on-board SPI-Flash, SmartFS, mount /mnt/spif",
+  "interruption_method": "watchdog reset fired while a write was in progress. This is not a power cut: it reproduces 'execution stops mid-write' but not loss of rail voltage during a flash program cycle.",
+  "cycles": {
+    "cycles": 600,
+    "bytes": 1024,
+    "ok": 600,
+    "open_fail": 0,
+    "write_fail": 0,
+    "verify_fail": 0,
+    "us_min": 66466,
+    "us_max": 74218,
+    "us_sum_lo": 41605166,
+    "us_sum_hi": 0,
+    "spif_free": 1609728
+  },
+  "mean_write_us": 69341.94333333333,
+  "interruption_trials": [
+    {
+      "wdt_file": "absent",
+      "spif_free": 1609728,
+      "fs_mounted": 1,
+      "file": "store_wdtcheck_raw.txt"
+    },
+    {
+      "wdt_file": "absent",
+      "spif_free": 1609728,
+      "fs_mounted": 1,
+      "file": "store_wdtcheck_1_raw.txt"
+    },
+    {
+      "wdt_file": "absent",
+      "spif_free": 1609728,
+      "fs_mounted": 1,
+      "file": "store_wdtcheck_2_raw.txt"
+    },
+    {
+      "wdt_file": "absent",
+      "spif_free": 1609728,
+      "fs_mounted": 1,
+      "file": "store_wdtcheck_3_raw.txt"
+    },
+    {
+      "wdt_file": "absent",
+      "spif_free": 1609728,
+      "fs_mounted": 1,
+      "file": "store_wdtcheck_4_raw.txt"
+    }
+  ],
+  "checks": [
+    {
+      "name": "S1 every completed write verified by read-back CRC",
+      "pass": true,
+      "detail": "600 cycles, 0 verify failures"
+    },
+    {
+      "name": "S2 filesystem remounts after every interrupted write",
+      "pass": true,
+      "detail": "5 interruption trials"
+    },
+    {
+      "name": "S3 no interrupted write left a partially-valid file",
+      "pass": true,
+      "detail": "every trial: file absent, not truncated-but-openable"
+    },
+    {
+      "name": "S4 free space unchanged across interruption trials",
+      "pass": true,
+      "detail": "free space values seen: [1609728]"
+    }
+  ],
+  "not_established": "endurance beyond the exercised cycle count; the measured cycles bound only what was exercised."
+}

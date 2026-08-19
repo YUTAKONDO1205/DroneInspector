@@ -1,0 +1,26 @@
+2026-08-08 04:15:40,214 INFO external experiment starting with C:\Users\PC_User\IEEE_ISR_SIAS_2026_Research_Package\.venv-tf\Scripts\python.exe
+2026-08-08 04:15:40,247 INFO serialized preprocessing verified: x * 255.0 / 127.5 - 1.0
+2026-08-08 04:15:41,064 INFO manifest verified: 510 files, 214.0 MiB
+2026-08-08 04:15:42,936 INFO tack: 156 images x 9 conditions
+2026-08-08 04:15:48,215 INFO tack clean              q_fail= 27.6% score_median=0.0326
+2026-08-08 04:15:50,431 INFO tack gauss_blur_k5      q_fail= 59.6% score_median=0.0213
+2026-08-08 04:15:52,682 INFO tack gauss_blur_k9      q_fail= 91.7% score_median=0.0165
+2026-08-08 04:15:55,206 INFO tack gauss_blur_k15     q_fail=100.0% score_median=0.0138
+2026-08-08 04:15:58,954 INFO tack motion_blur_15     q_fail= 46.2% score_median=0.0024
+2026-08-08 04:16:02,614 INFO tack motion_blur_25     q_fail= 65.4% score_median=0.0057
+2026-08-08 04:16:05,309 INFO tack underexpose_0.35   q_fail= 17.3% score_median=0.0242
+2026-08-08 04:16:08,498 INFO tack overexpose_2.2     q_fail= 87.2% score_median=0.0515
+2026-08-08 04:16:12,349 INFO tack lowcontrast_0.30   q_fail= 25.6% score_median=0.0055
+2026-08-08 04:16:12,368 INFO sewer_pipe: 174 images x 9 conditions
+2026-08-08 04:16:20,694 INFO sewer_pipe clean              q_fail= 55.7% score_median=0.7887
+2026-08-08 04:16:26,621 INFO sewer_pipe gauss_blur_k5      q_fail= 37.9% score_median=0.7653
+2026-08-08 04:16:32,676 INFO sewer_pipe gauss_blur_k9      q_fail= 64.9% score_median=0.7923
+2026-08-08 04:16:38,663 INFO sewer_pipe gauss_blur_k15     q_fail= 98.9% score_median=0.7885
+2026-08-08 04:16:49,316 INFO sewer_pipe motion_blur_15     q_fail= 31.0% score_median=0.6617
+2026-08-08 04:17:00,033 INFO sewer_pipe motion_blur_25     q_fail= 27.6% score_median=0.5486
+2026-08-08 04:17:09,622 INFO sewer_pipe underexpose_0.35   q_fail= 81.0% score_median=0.2467
+2026-08-08 04:17:17,229 INFO sewer_pipe overexpose_2.2     q_fail=100.0% score_median=0.5700
+2026-08-08 04:17:28,813 INFO sewer_pipe lowcontrast_0.30   q_fail=  7.5% score_median=0.0758
+2026-08-08 04:17:29,151 INFO wrote 2970 observation rows
+2026-08-08 04:17:29,151 INFO TACK clean delta_0.30: acc=0.532 recall=0.282 specificity=0.782 AUC=0.643
+2026-08-08 04:17:29,151 INFO TACK clean delta_0.50: acc=0.519 recall=0.205 specificity=0.833 AUC=0.643

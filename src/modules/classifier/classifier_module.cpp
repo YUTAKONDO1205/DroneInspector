@@ -5,7 +5,7 @@
 #include <string.h>
 
 #include "../../core/config.h"
-#include "../../../models/model_data.h"
+#include "../../model/model_data.h"
 
 // ------------------------------------------------------------
 // TensorFlow Lite Micro

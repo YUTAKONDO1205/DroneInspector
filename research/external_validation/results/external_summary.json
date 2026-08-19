@@ -1,0 +1,157 @@
+{
+  "status": "complete",
+  "interpretation": {
+    "tack": "zero-shot binary crack/no-crack domain-transfer probe; no retraining or external calibration",
+    "sewer_pipe": "OOD score and image-quality stress only; no compatible binary accuracy claim"
+  },
+  "runtime": {
+    "python_executable": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\.venv-tf\\Scripts\\python.exe",
+    "python_version": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "tensorflow_version": "2.20.0",
+    "keras_version": "3.15.1",
+    "opencv_version": "5.0.0",
+    "numpy_version": "2.5.1"
+  },
+  "model": {
+    "model_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+    "keras_metadata": {
+      "keras_version": "3.13.2",
+      "date_saved": "2026-03-25@10:21:02"
+    },
+    "input_shape": [
+      null,
+      160,
+      160,
+      3
+    ],
+    "first_layer_classes": [
+      "InputLayer",
+      "Multiply",
+      "TrueDivide",
+      "Subtract"
+    ],
+    "serialized_expression": "x * 255.0 / 127.5 - 1.0",
+    "required_host_input": "RGB float32 in [0,1]",
+    "preprocessing_selected_by_external_performance": false
+  },
+  "manifest_verification": {
+    "files_checked": 510,
+    "bytes_checked": 224384028,
+    "all_sha256_match": true
+  },
+  "quality_gate": {
+    "q_min": 0.98,
+    "normalization_reference": {
+      "L_ref": 10.142954279589901,
+      "C_ref": 0.019227809594786666,
+      "T_clip": 0.1,
+      "basis": "Negative(smooth-surface) clean p5"
+    },
+    "frozen_source": "_analysis_and_design/results/quality_calibration.json",
+    "retuned_on_external_data": false
+  },
+  "monitor": {
+    "definition": "abs(damage_score - delta) < frozen_threshold (strict)",
+    "threshold_provenance": "_analysis_and_design/results/scientific_audit.json",
+    "matched_source_clean_budget": "62/1000 = 6.2%",
+    "thresholds": {
+      "0.30": {
+        "delta": 0.3,
+        "decision_margin_threshold": 0.298584,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      },
+      "0.50": {
+        "delta": 0.5,
+        "decision_margin_threshold": 0.498244,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      }
+    },
+    "retuned_on_external_data": false
+  },
+  "conditions": [
+    "clean",
+    "gauss_blur_k5",
+    "gauss_blur_k9",
+    "gauss_blur_k15",
+    "motion_blur_15",
+    "motion_blur_25",
+    "underexpose_0.35",
+    "overexpose_2.2",
+    "lowcontrast_0.30"
+  ],
+  "counts": {
+    "tack_images": 156,
+    "sewer_images": 174,
+    "conditions": 9,
+    "observation_rows": 2970
+  },
+  "tack_clean_zero_shot": {
+    "delta_0.30": {
+      "accuracy": 0.532051282051282,
+      "balanced_accuracy": 0.532051282051282,
+      "recall": 0.28205128205128205,
+      "specificity": 0.782051282051282,
+      "roc_auc": 0.6433267587113741,
+      "tp": 22,
+      "fp": 17,
+      "fn": 56,
+      "tn": 61
+    },
+    "delta_0.50": {
+      "accuracy": 0.5192307692307693,
+      "balanced_accuracy": 0.5192307692307693,
+      "recall": 0.20512820512820512,
+      "specificity": 0.8333333333333334,
+      "roc_auc": 0.6433267587113741,
+      "tp": 16,
+      "fp": 13,
+      "fn": 62,
+      "tn": 65
+    }
+  },
+  "tack_all_degraded_observations": {
+    "delta_0.30": {
+      "observations": 1248,
+      "positive_observations": 624,
+      "misses": 521,
+      "miss_rate_on_positive_observations": 0.8349358974358975,
+      "quality_caught": 310,
+      "monitor_caught": 419,
+      "union_caught": 464,
+      "quality_capture_fraction": 0.5950095969289827,
+      "monitor_capture_fraction": 0.8042226487523992,
+      "union_capture_fraction": 0.8905950095969289
+    },
+    "delta_0.50": {
+      "observations": 1248,
+      "positive_observations": 624,
+      "misses": 544,
+      "miss_rate_on_positive_observations": 0.8717948717948718,
+      "quality_caught": 324,
+      "monitor_caught": 431,
+      "union_caught": 482,
+      "quality_capture_fraction": 0.5955882352941176,
+      "monitor_capture_fraction": 0.7922794117647058,
+      "union_capture_fraction": 0.8860294117647058
+    }
+  },
+  "sewer_accuracy_claimed": false,
+  "sewer_class_code_semantics_inferred": false,
+  "limitations": [
+    "The external probe is not an estimate of deployment prevalence or calibrated field risk.",
+    "TACK licensing is not declared in the pinned dataset card; no raw pixels are redistributed.",
+    "The Sewer derivative card and upstream Sewer-ML license declarations conflict; raw files are not redistributed.",
+    "Synthetic degradations are controlled stressors and do not span all real tunnel or pipe failure modes."
+  ]
+}

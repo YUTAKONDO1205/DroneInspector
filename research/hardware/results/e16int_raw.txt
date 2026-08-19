@@ -1,0 +1,45 @@
+﻿#E16INT_BEGIN
+reps=20
+input_hash=B04B19C1
+INT env=quiet rep=0 us_double=292647
+INT env=quiet rep=1 us_double=292597
+INT env=quiet rep=2 us_double=292627
+INT env=quiet rep=3 us_double=292646
+INT env=quiet rep=4 us_double=292628
+INT env=quiet rep=5 us_double=292597
+INT env=quiet rep=6 us_double=292597
+INT env=quiet rep=7 us_double=292646
+INT env=quiet rep=8 us_double=292628
+INT env=quiet rep=9 us_double=292628
+INT env=quiet rep=10 us_double=292616
+INT env=quiet rep=11 us_double=292597
+INT env=quiet rep=12 us_double=292597
+INT env=quiet rep=13 us_double=292616
+INT env=quiet rep=14 us_double=292597
+INT env=quiet rep=15 us_double=292597
+INT env=quiet rep=16 us_double=292597
+INT env=quiet rep=17 us_double=292646
+INT env=quiet rep=18 us_double=292628
+INT env=quiet rep=19 us_double=292628
+camera_begin=0
+INT env=stream rep=0 us_double=292647
+INT env=stream rep=1 us_double=292628
+INT env=stream rep=2 us_double=292628
+INT env=stream rep=3 us_double=292646
+INT env=stream rep=4 us_double=292627
+INT env=stream rep=5 us_double=292627
+INT env=stream rep=6 us_double=292627
+INT env=stream rep=7 us_double=292647
+INT env=stream rep=8 us_double=292597
+INT env=stream rep=9 us_double=292597
+INT env=stream rep=10 us_double=292616
+INT env=stream rep=11 us_double=292597
+INT env=stream rep=12 us_double=292627
+INT env=stream rep=13 us_double=292647
+INT env=stream rep=14 us_double=292627
+INT env=stream rep=15 us_double=292628
+INT env=stream rep=16 us_double=292627
+INT env=stream rep=17 us_double=292647
+INT env=stream rep=18 us_double=292597
+INT env=stream rep=19 us_double=292597
+#E16INT_END

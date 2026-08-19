@@ -1,0 +1,88 @@
+{
+  "header": {
+    "camera_begin": 0,
+    "still_format": 0,
+    "crop": 227,
+    "exp_degraded": 16,
+    "max_retry": 2,
+    "trials_per_arm": 30
+  },
+  "threshold": {
+    "frozen_q_min": 0.98,
+    "selected": 0.851196,
+    "youden_j": 1.0
+  },
+  "frames_total": 252,
+  "frames_duplicate_hash": 0,
+  "falsification": {
+    "all_frame_hashes_distinct": true,
+    "degraded_luminance_below_nominal": true,
+    "arm_b_recaptures_stayed_degraded": true,
+    "attempts_within_nmax_both_arms": true
+  },
+  "pilot": {
+    "n_nominal": 15,
+    "n_degraded": 15,
+    "nominal_q_min": 0.851196,
+    "nominal_q_median": 0.8528,
+    "nominal_mean_luma_median": 107.904889,
+    "degraded_mean_luma_median": 30.215743,
+    "arm_b_recapture_mean_luma_median": 30.1262205
+  },
+  "arm_A_transient_fault": {
+    "n": 30,
+    "recovered": 9,
+    "escalated": 21,
+    "false_accept": 0,
+    "attempts_over_nmax": 0,
+    "attempts_histogram": {
+      "0": 0,
+      "1": 9,
+      "2": 21
+    },
+    "elapsed_ms_median": 3046.0,
+    "elapsed_ms_min": 1679,
+    "elapsed_ms_max": 3049,
+    "primary_outcome_probability": 0.3,
+    "primary_outcome_ci95_clopper_pearson": [
+      0.14734518475470007,
+      0.4939590414620625
+    ]
+  },
+  "arm_B_persistent_fault": {
+    "n": 30,
+    "recovered": 0,
+    "escalated": 30,
+    "false_accept": 0,
+    "attempts_over_nmax": 0,
+    "attempts_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 30
+    },
+    "elapsed_ms_median": 1403.0,
+    "elapsed_ms_min": 1383,
+    "elapsed_ms_max": 1404,
+    "primary_outcome_probability": 1.0,
+    "primary_outcome_ci95_clopper_pearson": [
+      0.8842966917779717,
+      1.0
+    ]
+  },
+  "latch_probe": {
+    "n": 30,
+    "frames_that_would_pass_threshold": 30,
+    "supervisor_returned_to_normal": 0,
+    "note": "a frame good enough to be accepted is presented after the safe latch is reached; the supervisor must not return to normal inspection"
+  },
+  "frozen_threshold_transfer": {
+    "frozen_q_min": 0.98,
+    "nominal_pilot_passing_frozen": 0,
+    "nominal_pilot_n": 15
+  },
+  "timing_us": {
+    "capture_median": 188045.5,
+    "score_median": 275059.0
+  },
+  "claim_boundary": "Bench conditions, one displayed target, degradation commanded at the sensor. Exercises the supervisory loop mechanics on target, not the discriminator, and no field or flight trial is claimed."
+}

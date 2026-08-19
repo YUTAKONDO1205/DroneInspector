@@ -1,0 +1,16 @@
+testName,passed,failed,incomplete,duration_seconds
+TestDualConfigurationCampaign/exactDualConfigurationTotals,1,0,0,0.7165428
+TestDualConfigurationCampaign/auditAttemptsAndRetentionAreDistinct,1,0,0,0.056396
+TestDualConfigurationCampaign/pairedSeedsAndJsonAssertions,1,0,0,0.0899287
+TestISRCore/qualityEquationAndFloor,1,0,0,0.0633859
+TestISRCore/classificationThresholdAndLegacySeparation,1,0,0,0.064806
+TestISRCore/observationConsumedOnce,1,0,0,0.0321962
+TestISRCore/auditAlwaysForAcceptedAndRejected,1,0,0,0.0070832
+TestISRCore/bestQualityTupleIsNotSynthetic,1,0,0,0.0547404
+TestISRCore/uncommittedFrameNeverBecomesTheRetainedTuple,1,0,0,0.0188495
+TestISRCore/everySelectionNamesACommittedObservation,1,0,0,1.8650358
+TestISRCore/retryCounterSaturates,1,0,0,0.0265207
+TestISRCore/ackHasPriorityOverTimeout,1,0,0,0.0427838
+TestISRCore/queueIsBoundedAndPreservesOldest,1,0,0,0.0318886
+TestModelArtifact/modelRegeneratesAndCompiles,1,0,0,2.8764745
+TestModelArtifact/modelSmokeSimulation,1,0,0,0.4540477

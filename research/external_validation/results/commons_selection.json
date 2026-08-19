@@ -1,0 +1,55 @@
+{
+  "screening": {
+    "performed_by": "main agent, visual inspection of every downloaded file via a contact sheet",
+    "date_utc": "2026-08-08",
+    "inclusion_criterion": "The frame must be a camera view from INSIDE a confined conduit in which the lining or bore surface is the dominant subject - i.e. geometrically the view an inspection robot would have. Licence metadata was used only to decide redistribution rights; it was never used to decide whether an image shows a conduit interior.",
+    "exclusion_reasons": {
+      "album_mount": "the file is a photograph OF an archival album page; cardboard mount, punch holes and handwritten caption occupy a large fraction of the frame, which would dominate the image statistics",
+      "building_interior": "shows the inside of a building (chlorinator house, outlet building), not a conduit",
+      "equipment_dominated": "surveying or forming equipment occupies most of the frame; the lining surface is incidental",
+      "not_interior": "portal or external structural view",
+      "blank_plate": "the plate is fogged/blank - no scene content"
+    },
+    "note_on_excluded_blank_plate": "File 'Wachusett Aqueduct, heading, Section 2, station 17+' is an essentially blank fogged photographic plate. It is a genuine example of an unusable captured frame, which is thematically close to this paper's subject, but it is not a conduit-interior image and is therefore excluded from the corpus rather than quietly counted in it."
+  },
+  "strata": {
+    "lined_barrel": "brick or concrete lining is the dominant surface - closest analogue to in-service inspection imagery",
+    "unlined_or_timbered_bore": "rock bore, timbering or partially built section",
+    "modern_utility_tunnel": "present-day digital photograph of a utility tunnel interior"
+  },
+  "included": [
+    {"file": "_Cleaning_invert_excavation_ahead_of_tunnel_lining_operations_in_diversion_tunnel_No._2._Spoil_is_loaded_by_shovel..._-_", "stratum": "unlined_or_timbered_bore"},
+    {"file": "_Completed_concrete_tunnel_lining_near_inlet_portal_of_diversion_tunnel_No._4._Coating_of_moisture_reserving_paint_is....jpg", "stratum": "lined_barrel"},
+    {"file": "_Excavation_and_forms_for_tunnel_plug_lining_in_diversion_tunnel_No._4._The_concrete_face_of_the_upstream_6_offset..._-_", "stratum": "unlined_or_timbered_bore"},
+    {"file": "Heatpipe_tunnel_copenhagen_2009.jpg", "stratum": "modern_utility_tunnel"},
+    {"file": "Wachusett_Aqueduct_bench_in_west_2_Section_2_station_18_38_from_the_east_interior_Clinton_Mass._Apr._5_1897_-_DPLA_-_b4d", "stratum": "unlined_or_timbered_bore"},
+    {"file": "Wachusett_Aqueduct_bottom_of_Shaft_No._2_Section_2_station_31_10_from_the_east_interior_Clinton_Mass._Dec._9_1897_-_DPLA", "stratum": "unlined_or_timbered_bore"},
+    {"file": "Wachusett_Aqueduct_brickwork_Section_2_station_26_from_the_east_interior_Clinton_Mass._Dec._9_1897_-_DPLA_-_59dc6460c7ec", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_centering_with_brick_arch_in_east_4_Section_3_station_88_from_the_west_interior_West_Berlin_Berlin_Ma.jpg", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_east_end_of_brickwork_Section_2_station_27_10_from_the_east_interior_Clinton_Mass._Dec._9_1897_-_DPLA", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_east_end_of_brickwork_Section_2_station_7_65_from_the_east_interior_Clinton_Mass._Dec._9_1897_-_DPLA_", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_east_end_of_brickwork_Section_3_station_92_50_from_the_east_interior_West_Berlin_Berlin_Mass._Dec._9_", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_finished_brick_lining_in_east_4_Section_3_station_89_from_the_west_interior_West_Berlin_Berlin_Mass._", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_heading_Section_3_station_93_interior_West_Berlin_Berlin_Mass._Jan._10_1897_-_DPLA_-_75e70f1ba8d8f3d9", "stratum": "unlined_or_timbered_bore"},
+    {"file": "Wachusett_Aqueduct_rock_with_brick_invert_Section_2_station_16_from_the_east_interior_Clinton_Mass._Dec._9_1897_-_DPLA_-", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_rock_with_brick_invert_between_Shafts_No._2_and_No._3_Section_2_from_the_east_interior_Clinton_Mass._", "stratum": "lined_barrel"},
+    {"file": "Wachusett_Aqueduct_timbering_Section_3_station_74_from_the_west_interior_West_Berlin_Berlin_Mass._Apr._15_1897_-_DPLA_-_", "stratum": "unlined_or_timbered_bore"},
+    {"file": "Weston_Aqueduct_Section_13_interior_of_Tunnel_No._4_at_station_530_50_Weston_Mass._Jan._13_1902_-_DPLA_-_ee3a9ffc08cbce1", "stratum": "unlined_or_timbered_bore"}
+  ],
+  "excluded": [
+    {"file": "_Detail_of_lower_section_of_side-wall_forms_for_lining_diversion_tunnels_showing_chutes_through_which_concrete_passes....jpg", "reason": "equipment_dominated"},
+    {"file": "_Steel_frame_carriage_supporting_form_for_110_degree_top-arch_concrete_in_diversion_tunnel_lining._Note_jacks_and..._-_N", "reason": "not_interior"},
+    {"file": "_Tamping_concrete_behind_forms_in_placing_side-wall_concrete_in_diversion_tunnel_lining._Photo_taken_when_pour_was..._-_", "reason": "equipment_dominated"},
+    {"file": "Contract_No._14_East_Portion_Wachusett-Coldbrook_Tunnel_West_Boylston_Holden_Rutland_heading_in_tunnel_at_Shaft_4_Rutlan", "reason": "album_mount"},
+    {"file": "Contract_No._20_Coldbrook-Swift_Tunnel_Barre_Hardwick_Greenwich_interior_of_chlorinator_house_at_the_bottom_of_Shaft_9_Q", "reason": "building_interior"},
+    {"file": "Contract_No._20_Coldbrook-Swift_Tunnel_Barre_Hardwick_Greenwich_looking_down_Shaft_11A_Quabbin_Aqueduct_Hardwick_Mass._M", "reason": "album_mount"},
+    {"file": "Interior_view_of_Outlet_Building_Shaft_-1_showing_end_of_pipe_tunnel_from_Service_Building_looking_easterly_West_Boylsto.jpg", "reason": "building_interior"},
+    {"file": "Wachusett_Aqueduct_Sunflower_cross_section_machine_Section_3_station_88_interior_West_Berlin_Berlin_Mass._Mar._22_1897_-", "reason": "equipment_dominated"},
+    {"file": "Wachusett_Aqueduct_bottom_of_Shaft_No._1_precise_alignment_of_apparatus_Section_2_station_1_interior_Clinton_Mass._Jan._", "reason": "equipment_dominated"},
+    {"file": "Wachusett_Aqueduct_heading_Section_2_station_17_from_the_east_interior_Clinton_Mass._Apr._15_1897_-_DPLA_-_6fee4e48abe7b", "reason": "blank_plate"}
+  ],
+  "duplicate_dropped": {
+    "sha256": "shared by the two 'interior of chlorinator house' DPLA entries",
+    "action": "one copy dropped before screening; both were excluded on content grounds anyway"
+  }
+}

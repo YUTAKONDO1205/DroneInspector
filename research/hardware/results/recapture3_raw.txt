@@ -1,0 +1,2649 @@
+﻿#RECAP3_BEGIN
+camera_begin=0
+still_format=0
+crop=227
+exp_degraded=16
+max_retry=2
+trials_per_arm=30
+#PILOT_BEGIN
+REC tag=PILOT arm=P i=0 attempt=0 phase=nominal
+mean=109.216247
+V=371.402020
+C=0.215008
+clip=0.038328
+q=0.851196
+hash=66B66357
+us_capture=521097
+us_score=297113
+ms=14843
+REC tag=PILOT arm=P i=1 attempt=0 phase=nominal
+mean=107.861806
+V=361.612798
+C=0.219256
+clip=0.038309
+q=0.851285
+hash=EC90C234
+us_capture=302515
+us_score=296767
+ms=15463
+REC tag=PILOT arm=P i=2 attempt=0 phase=nominal
+mean=107.830814
+V=356.727314
+C=0.219022
+clip=0.038076
+q=0.852355
+hash=F6E75DB5
+us_capture=302882
+us_score=296808
+ms=16084
+REC tag=PILOT arm=P i=3 attempt=0 phase=nominal
+mean=107.930874
+V=356.556598
+C=0.219070
+clip=0.038173
+q=0.851910
+hash=C68F8A95
+us_capture=302839
+us_score=296778
+ms=16705
+REC tag=PILOT arm=P i=4 attempt=0 phase=nominal
+mean=107.939471
+V=358.267616
+C=0.219084
+clip=0.038134
+q=0.852088
+hash=22D026E0
+us_capture=302821
+us_score=296888
+ms=17326
+REC tag=PILOT arm=P i=5 attempt=0 phase=nominal
+mean=107.947661
+V=357.156027
+C=0.218989
+clip=0.038173
+q=0.851910
+hash=89B9A720
+us_capture=302790
+us_score=296808
+ms=17947
+REC tag=PILOT arm=P i=6 attempt=0 phase=nominal
+mean=107.956316
+V=357.977981
+C=0.218926
+clip=0.037998
+q=0.852711
+hash=6E837F48
+us_capture=302840
+us_score=296777
+ms=18567
+REC tag=PILOT arm=P i=7 attempt=0 phase=nominal
+mean=107.867395
+V=357.595681
+C=0.218826
+clip=0.037979
+q=0.852800
+hash=2C93CBBE
+us_capture=302851
+us_score=296595
+ms=19188
+REC tag=PILOT arm=P i=8 attempt=0 phase=nominal
+mean=107.826855
+V=355.841465
+C=0.218746
+clip=0.037920
+q=0.853067
+hash=340D90D
+us_capture=303023
+us_score=296777
+ms=19809
+REC tag=PILOT arm=P i=9 attempt=0 phase=nominal
+mean=107.853849
+V=357.393749
+C=0.218681
+clip=0.037765
+q=0.853777
+hash=96D1041C
+us_capture=302942
+us_score=296858
+ms=20430
+REC tag=PILOT arm=P i=10 attempt=0 phase=nominal
+mean=107.904889
+V=353.096678
+C=0.218635
+clip=0.037823
+q=0.853511
+hash=C00397A
+us_capture=302790
+us_score=296930
+ms=21050
+REC tag=PILOT arm=P i=11 attempt=0 phase=nominal
+mean=107.884124
+V=355.928709
+C=0.218444
+clip=0.037746
+q=0.853866
+hash=C0829866
+us_capture=302748
+us_score=296778
+ms=21671
+REC tag=PILOT arm=P i=12 attempt=0 phase=nominal
+mean=107.858701
+V=356.457138
+C=0.218378
+clip=0.037707
+q=0.854043
+hash=BDBB478
+us_capture=302759
+us_score=296980
+ms=22292
+REC tag=PILOT arm=P i=13 attempt=0 phase=nominal
+mean=107.915290
+V=353.890857
+C=0.218536
+clip=0.037843
+q=0.853422
+hash=294D5152
+us_capture=302698
+us_score=296839
+ms=22913
+REC tag=PILOT arm=P i=14 attempt=0 phase=nominal
+mean=107.927575
+V=355.148160
+C=0.218525
+clip=0.037862
+q=0.853333
+hash=1E34D65B
+us_capture=302698
+us_score=296857
+ms=23533
+REC tag=PILOT arm=P i=0 attempt=0 phase=degraded
+mean=30.215684
+V=1.180500
+C=0.006357
+clip=0.000000
+q=0.337607
+hash=9DE017F3
+us_capture=194046
+us_score=274439
+ms=24724
+REC tag=PILOT arm=P i=1 attempt=0 phase=degraded
+mean=30.213763
+V=1.157445
+C=0.006338
+clip=0.000000
+q=0.335056
+hash=76516038
+us_capture=165707
+us_score=274440
+ms=25185
+REC tag=PILOT arm=P i=2 attempt=0 phase=degraded
+mean=30.213685
+V=1.160609
+C=0.006320
+clip=0.000000
+q=0.335047
+hash=AE8A1224
+us_capture=165756
+us_score=275019
+ms=25647
+REC tag=PILOT arm=P i=3 attempt=0 phase=degraded
+mean=30.216422
+V=1.177880
+C=0.006364
+clip=0.000000
+q=0.337478
+hash=C1CC566B
+us_capture=165128
+us_score=275080
+ms=26108
+REC tag=PILOT arm=P i=4 attempt=0 phase=degraded
+mean=30.214889
+V=1.152322
+C=0.006318
+clip=0.000000
+q=0.334206
+hash=61162B2
+us_capture=165116
+us_score=275080
+ms=26569
+REC tag=PILOT arm=P i=5 attempt=0 phase=degraded
+mean=30.216092
+V=1.183314
+C=0.006334
+clip=0.000000
+q=0.337465
+hash=AC7C3B3E
+us_capture=165188
+us_score=275050
+ms=27030
+REC tag=PILOT arm=P i=6 attempt=0 phase=degraded
+mean=30.215549
+V=1.182150
+C=0.006357
+clip=0.000000
+q=0.337755
+hash=54199890
+us_capture=165097
+us_score=275068
+ms=27491
+REC tag=PILOT arm=P i=7 attempt=0 phase=degraded
+mean=30.217023
+V=1.160666
+C=0.006344
+clip=0.000000
+q=0.335480
+hash=82A98A7C
+us_capture=165158
+us_score=275081
+ms=27953
+REC tag=PILOT arm=P i=8 attempt=0 phase=degraded
+mean=30.216577
+V=1.170118
+C=0.006362
+clip=0.000000
+q=0.336698
+hash=314FACDB
+us_capture=165067
+us_score=274550
+ms=28413
+REC tag=PILOT arm=P i=9 attempt=0 phase=degraded
+mean=30.216325
+V=1.188185
+C=0.006359
+clip=0.000000
+q=0.338379
+hash=981EFB30
+us_capture=165646
+us_score=275050
+ms=28875
+REC tag=PILOT arm=P i=10 attempt=0 phase=degraded
+mean=30.215743
+V=1.155369
+C=0.006352
+clip=0.000000
+q=0.335109
+hash=8F027F72
+us_capture=165097
+us_score=274459
+ms=29335
+REC tag=PILOT arm=P i=11 attempt=0 phase=degraded
+mean=30.215451
+V=1.192358
+C=0.006343
+clip=0.000000
+q=0.338486
+hash=F64D7D23
+us_capture=165646
+us_score=275050
+ms=29797
+REC tag=PILOT arm=P i=12 attempt=0 phase=degraded
+mean=30.217741
+V=1.210309
+C=0.006354
+clip=0.000000
+q=0.340376
+hash=1F1EDA49
+us_capture=165006
+us_score=274561
+ms=30258
+REC tag=PILOT arm=P i=13 attempt=0 phase=degraded
+mean=30.219818
+V=1.274816
+C=0.006360
+clip=0.000000
+q=0.346416
+hash=DF5856D2
+us_capture=165524
+us_score=275111
+ms=30719
+REC tag=PILOT arm=P i=14 attempt=0 phase=degraded
+mean=30.215025
+V=1.198839
+C=0.006353
+clip=0.000000
+q=0.339274
+hash=217A5ECF
+us_capture=164944
+us_score=274409
+ms=31180
+#PILOT_END
+#THRESHOLD
+frozen_q_min=0.980000
+selected=0.851196
+youden_j=1.000000
+#ARM_A_BEGIN
+REC tag=TRIAL arm=A i=0 attempt=0 phase=degraded
+mean=30.217315
+V=1.239438
+C=0.006356
+clip=0.000000
+q=0.343114
+hash=B35550A3
+us_capture=179227
+us_score=275190
+ms=32366
+REC tag=TRIAL arm=A i=0 attempt=1 phase=recapture
+mean=111.426925
+V=324.530608
+C=0.210715
+clip=0.038211
+q=0.851731
+hash=284CD295
+us_capture=299788
+us_score=297113
+ms=33685
+OUTCOME arm=A t=0 result=recovered attempts=1 elapsed_ms=1794
+REC tag=TRIAL arm=A i=1 attempt=0 phase=degraded
+mean=30.216849
+V=1.154204
+C=0.006352
+clip=0.000000
+q=0.334984
+hash=D0184DF3
+us_capture=188138
+us_score=274988
+ms=34876
+REC tag=TRIAL arm=A i=1 attempt=1 phase=recapture
+mean=107.879233
+V=354.528163
+C=0.218084
+clip=0.037746
+q=0.853866
+hash=47EA2500
+us_capture=299890
+us_score=296931
+ms=36194
+OUTCOME arm=A t=1 result=recovered attempts=1 elapsed_ms=1802
+REC tag=TRIAL arm=A i=2 attempt=0 phase=degraded
+mean=30.219139
+V=1.209571
+C=0.006346
+clip=0.000000
+q=0.340159
+hash=F9E2A3B5
+us_capture=188382
+us_score=274580
+ms=37385
+REC tag=TRIAL arm=A i=2 attempt=1 phase=recapture
+mean=107.896660
+V=353.454346
+C=0.218047
+clip=0.037629
+q=0.854398
+hash=BADE9264
+us_capture=300336
+us_score=296839
+ms=38704
+OUTCOME arm=A t=2 result=recovered attempts=1 elapsed_ms=1803
+REC tag=TRIAL arm=A i=3 attempt=0 phase=degraded
+mean=30.221176
+V=1.190650
+C=0.006372
+clip=0.000000
+q=0.338829
+hash=FAB02F86
+us_capture=188473
+us_score=274653
+ms=39895
+REC tag=TRIAL arm=A i=3 attempt=1 phase=recapture
+mean=111.428380
+V=328.436861
+C=0.210593
+clip=0.038270
+q=0.851464
+hash=D09D2AD2
+us_capture=300256
+us_score=297114
+ms=41215
+OUTCOME arm=A t=3 result=recovered attempts=1 elapsed_ms=1803
+REC tag=TRIAL arm=A i=4 attempt=0 phase=degraded
+mean=30.220245
+V=1.226843
+C=0.006359
+clip=0.000000
+q=0.341997
+hash=DFACF45C
+us_capture=188168
+us_score=253951
+ms=42385
+REC tag=TRIAL arm=A i=4 attempt=1 phase=recapture
+mean=107.950222
+V=354.585239
+C=0.218174
+clip=0.037843
+q=0.853422
+hash=B23DB89A
+us_capture=196823
+us_score=296839
+ms=43600
+OUTCOME arm=A t=4 result=recovered attempts=1 elapsed_ms=1679
+REC tag=TRIAL arm=A i=5 attempt=0 phase=degraded
+mean=30.220788
+V=1.227522
+C=0.006384
+clip=0.000000
+q=0.342520
+hash=6F418624
+us_capture=188412
+us_score=275264
+ms=44792
+REC tag=TRIAL arm=A i=5 attempt=1 phase=recapture
+mean=111.566244
+V=327.148166
+C=0.210786
+clip=0.038425
+q=0.850749
+hash=CC89AA9A
+us_capture=299616
+us_score=297083
+ms=46110
+REC tag=TRIAL arm=A i=5 attempt=2 phase=recapture
+mean=110.807739
+V=334.473031
+C=0.212863
+clip=0.038541
+q=0.850213
+hash=93FB5DF5
+us_capture=222591
+us_score=297132
+ms=47352
+OUTCOME arm=A t=5 result=escalated attempts=2 elapsed_ms=3045
+REC tag=LATCHPROBE arm=A i=5 attempt=3 phase=nominal_after_escalation
+mean=109.106367
+V=348.923067
+C=0.216778
+clip=0.038580
+q=0.850034
+hash=F4976DF7
+us_capture=217117
+us_score=296992
+ms=48595
+LATCH arm=A t=5 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=6 attempt=0 phase=degraded
+mean=30.224340
+V=1.265171
+C=0.006479
+clip=0.000000
+q=0.347687
+hash=62296C2B
+us_capture=186092
+us_score=275325
+ms=49785
+REC tag=TRIAL arm=A i=6 attempt=1 phase=recapture
+mean=108.539230
+V=357.774072
+C=0.218792
+clip=0.038774
+q=0.849137
+hash=2C77914F
+us_capture=299586
+us_score=296930
+ms=51103
+REC tag=TRIAL arm=A i=6 attempt=2 phase=recapture
+mean=108.709018
+V=359.683770
+C=0.218984
+clip=0.039085
+q=0.847699
+hash=FFA1BCB0
+us_capture=222744
+us_score=296888
+ms=52344
+OUTCOME arm=A t=6 result=escalated attempts=2 elapsed_ms=3042
+REC tag=LATCHPROBE arm=A i=6 attempt=3 phase=nominal_after_escalation
+mean=108.857808
+V=357.310729
+C=0.219083
+clip=0.039415
+q=0.846166
+hash=CDC71445
+us_capture=217391
+us_score=296839
+ms=53588
+LATCH arm=A t=6 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=7 attempt=0 phase=degraded
+mean=30.229987
+V=1.321664
+C=0.006612
+clip=0.000000
+q=0.355189
+hash=D78763CA
+us_capture=186245
+us_score=275386
+ms=54778
+REC tag=TRIAL arm=A i=7 attempt=1 phase=recapture
+mean=109.560888
+V=357.913304
+C=0.219613
+clip=0.040036
+q=0.843265
+hash=113D572E
+us_capture=299524
+us_score=296839
+ms=56096
+REC tag=TRIAL arm=A i=7 attempt=2 phase=recapture
+mean=109.979992
+V=354.626223
+C=0.219070
+clip=0.040249
+q=0.842263
+hash=7BDC0DC
+us_capture=222865
+us_score=296828
+ms=57337
+OUTCOME arm=A t=7 result=escalated attempts=2 elapsed_ms=3042
+REC tag=LATCHPROBE arm=A i=7 attempt=3 phase=nominal_after_escalation
+mean=110.198587
+V=356.032007
+C=0.219294
+clip=0.040579
+q=0.840710
+hash=A991EB3E
+us_capture=217513
+us_score=296809
+ms=58581
+LATCH arm=A t=7 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=8 attempt=0 phase=degraded
+mean=30.140930
+V=1.023812
+C=0.006084
+clip=0.000000
+q=0.317272
+hash=4E98B28B
+us_capture=186275
+us_score=273707
+ms=59769
+REC tag=TRIAL arm=A i=8 attempt=1 phase=recapture
+mean=109.968348
+V=354.524280
+C=0.218756
+clip=0.040036
+q=0.843265
+hash=FA269570
+us_capture=305811
+us_score=296869
+ms=61093
+REC tag=TRIAL arm=A i=8 attempt=2 phase=recapture
+mean=109.780279
+V=354.830760
+C=0.218510
+clip=0.039628
+q=0.845171
+hash=46E479A7
+us_capture=222805
+us_score=296858
+ms=62335
+OUTCOME arm=A t=8 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=8 attempt=3 phase=nominal_after_escalation
+mean=109.608764
+V=354.584844
+C=0.218381
+clip=0.039454
+q=0.845986
+hash=C98EE775
+us_capture=217392
+us_score=296838
+ms=63578
+LATCH arm=A t=8 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=9 attempt=0 phase=degraded
+mean=30.138175
+V=1.028178
+C=0.005992
+clip=0.000000
+q=0.316122
+hash=BE734741
+us_capture=186275
+us_score=273707
+ms=64766
+REC tag=TRIAL arm=A i=9 attempt=1 phase=recapture
+mean=109.586155
+V=354.339736
+C=0.218563
+clip=0.039609
+q=0.845262
+hash=CC621E72
+us_capture=305811
+us_score=296839
+ms=66091
+REC tag=TRIAL arm=A i=9 attempt=2 phase=recapture
+mean=109.774011
+V=352.759910
+C=0.218798
+clip=0.039900
+q=0.843902
+hash=E02F94
+us_capture=222835
+us_score=296888
+ms=67332
+OUTCOME arm=A t=9 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=9 attempt=3 phase=nominal_after_escalation
+mean=109.994411
+V=353.082347
+C=0.219084
+clip=0.040191
+q=0.842537
+hash=80EE0337
+us_capture=217513
+us_score=296808
+ms=68576
+LATCH arm=A t=9 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=10 attempt=0 phase=degraded
+mean=30.141474
+V=1.015273
+C=0.006123
+clip=0.000000
+q=0.317067
+hash=525456CD
+us_capture=186307
+us_score=273066
+ms=69763
+REC tag=TRIAL arm=A i=10 attempt=1 phase=recapture
+mean=110.407906
+V=355.202016
+C=0.219467
+clip=0.040831
+q=0.839519
+hash=7D7FB5CA
+us_capture=306360
+us_score=296839
+ms=71088
+REC tag=TRIAL arm=A i=10 attempt=2 phase=recapture
+mean=110.527586
+V=355.076213
+C=0.219349
+clip=0.040754
+q=0.839886
+hash=8B2F5C8B
+us_capture=222743
+us_score=296919
+ms=72330
+OUTCOME arm=A t=10 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=10 attempt=3 phase=nominal_after_escalation
+mean=110.591686
+V=355.445603
+C=0.219259
+clip=0.040696
+q=0.840161
+hash=344176AE
+us_capture=217147
+us_score=296900
+ms=73573
+LATCH arm=A t=10 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=11 attempt=0 phase=degraded
+mean=30.142153
+V=1.053387
+C=0.006152
+clip=0.000000
+q=0.321492
+hash=5F9D5986
+us_capture=186062
+us_score=273707
+ms=74762
+REC tag=TRIAL arm=A i=11 attempt=1 phase=recapture
+mean=110.440141
+V=355.251467
+C=0.218871
+clip=0.040327
+q=0.841899
+hash=2E2B1B75
+us_capture=305719
+us_score=296809
+ms=76086
+REC tag=TRIAL arm=A i=11 attempt=2 phase=recapture
+mean=110.382193
+V=356.323262
+C=0.218912
+clip=0.040307
+q=0.841990
+hash=6BA68829
+us_capture=222774
+us_score=296889
+ms=77328
+OUTCOME arm=A t=11 result=escalated attempts=2 elapsed_ms=3046
+REC tag=LATCHPROBE arm=A i=11 attempt=3 phase=nominal_after_escalation
+mean=110.258359
+V=355.469680
+C=0.218798
+clip=0.040307
+q=0.841990
+hash=36156F0C
+us_capture=217147
+us_score=296870
+ms=78571
+LATCH arm=A t=11 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=12 attempt=0 phase=degraded
+mean=30.141726
+V=1.060277
+C=0.006134
+clip=0.000000
+q=0.321882
+hash=175D45FE
+us_capture=186062
+us_score=273707
+ms=79759
+REC tag=TRIAL arm=A i=12 attempt=1 phase=recapture
+mean=110.389916
+V=354.184312
+C=0.219118
+clip=0.040676
+q=0.840253
+hash=BA3B3D21
+us_capture=305720
+us_score=296869
+ms=81084
+REC tag=TRIAL arm=A i=12 attempt=2 phase=recapture
+mean=110.637893
+V=355.260252
+C=0.219532
+clip=0.041045
+q=0.838508
+hash=2074CDBF
+us_capture=222714
+us_score=296796
+ms=82325
+OUTCOME arm=A t=12 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=12 attempt=3 phase=nominal_after_escalation
+mean=110.998292
+V=359.022756
+C=0.220013
+clip=0.041821
+q=0.834812
+hash=2A2F3B4
+us_capture=217239
+us_score=296899
+ms=83568
+LATCH arm=A t=12 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=13 attempt=0 phase=degraded
+mean=30.151701
+V=1.126977
+C=0.006467
+clip=0.000000
+q=0.334327
+hash=50F1002E
+us_capture=186154
+us_score=273707
+ms=84757
+REC tag=TRIAL arm=A i=13 attempt=1 phase=recapture
+mean=112.110249
+V=358.315491
+C=0.221147
+clip=0.043277
+q=0.827791
+hash=126F0688
+us_capture=305720
+us_score=296747
+ms=86081
+REC tag=TRIAL arm=A i=13 attempt=2 phase=recapture
+mean=112.599119
+V=359.518637
+C=0.221582
+clip=0.044033
+q=0.824093
+hash=14F37E33
+us_capture=222835
+us_score=296766
+ms=87322
+OUTCOME arm=A t=13 result=escalated attempts=2 elapsed_ms=3046
+REC tag=LATCHPROBE arm=A i=13 attempt=3 phase=nominal_after_escalation
+mean=113.073454
+V=359.718639
+C=0.221898
+clip=0.044519
+q=0.821705
+hash=1DE05B0B
+us_capture=217300
+us_score=296777
+ms=88566
+LATCH arm=A t=13 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=14 attempt=0 phase=degraded
+mean=30.160123
+V=1.272623
+C=0.006801
+clip=0.000000
+q=0.354039
+hash=31AFDA22
+us_capture=186154
+us_score=273127
+ms=89754
+REC tag=TRIAL arm=A i=14 attempt=1 phase=recapture
+mean=113.702847
+V=361.770479
+C=0.222085
+clip=0.045217
+q=0.818241
+hash=70682CC9
+us_capture=306299
+us_score=296778
+ms=91079
+REC tag=TRIAL arm=A i=14 attempt=2 phase=recapture
+mean=113.955113
+V=361.360345
+C=0.222346
+clip=0.045683
+q=0.815916
+hash=5482A1E6
+us_capture=222805
+us_score=296674
+ms=92320
+OUTCOME arm=A t=14 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=14 attempt=3 phase=nominal_after_escalation
+mean=114.107027
+V=362.899344
+C=0.222563
+clip=0.045819
+q=0.815235
+hash=9B920E10
+us_capture=217361
+us_score=296656
+ms=93563
+LATCH arm=A t=14 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=15 attempt=0 phase=degraded
+mean=30.165383
+V=1.315977
+C=0.006958
+clip=0.000000
+q=0.360757
+hash=46FFEEFB
+us_capture=186306
+us_score=273768
+ms=94752
+REC tag=TRIAL arm=A i=15 attempt=1 phase=recapture
+mean=114.275476
+V=359.256988
+C=0.222630
+clip=0.046110
+q=0.813772
+hash=D69F1E68
+us_capture=305628
+us_score=296717
+ms=96076
+REC tag=TRIAL arm=A i=15 attempt=2 phase=recapture
+mean=114.330494
+V=360.410371
+C=0.222850
+clip=0.046265
+q=0.812990
+hash=B377563B
+us_capture=222866
+us_score=296736
+ms=97318
+OUTCOME arm=A t=15 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=15 attempt=3 phase=nominal_after_escalation
+mean=114.000000
+V=363.059222
+C=0.222533
+clip=0.045605
+q=0.816304
+hash=52306B1
+us_capture=217300
+us_score=294886
+ms=98559
+LATCH arm=A t=15 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=16 attempt=0 phase=degraded
+mean=30.159696
+V=1.346582
+C=0.006782
+clip=0.000000
+q=0.360431
+hash=322191A2
+us_capture=188137
+us_score=273799
+ms=99749
+REC tag=TRIAL arm=A i=16 attempt=1 phase=recapture
+mean=112.166178
+V=356.337945
+C=0.220204
+clip=0.042753
+q=0.830332
+hash=A85C04DA
+us_capture=305628
+us_score=296778
+ms=101074
+REC tag=TRIAL arm=A i=16 attempt=2 phase=recapture
+mean=111.129578
+V=355.935929
+C=0.219025
+clip=0.041239
+q=0.837587
+hash=A01C0905
+us_capture=222713
+us_score=296919
+ms=102315
+OUTCOME arm=A t=16 result=escalated attempts=2 elapsed_ms=3049
+REC tag=LATCHPROBE arm=A i=16 attempt=3 phase=nominal_after_escalation
+mean=110.431252
+V=357.240463
+C=0.218448
+clip=0.040133
+q=0.842810
+hash=FC0449B3
+us_capture=217056
+us_score=296900
+ms=103558
+LATCH arm=A t=16 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=17 attempt=0 phase=degraded
+mean=30.139902
+V=1.106697
+C=0.006071
+clip=0.000000
+q=0.325388
+hash=16F6D6A6
+us_capture=185940
+us_score=273036
+ms=104746
+REC tag=TRIAL arm=A i=17 attempt=1 phase=recapture
+mean=110.156029
+V=354.150052
+C=0.218313
+clip=0.039861
+q=0.844083
+hash=135D0647
+us_capture=306299
+us_score=296931
+ms=106071
+REC tag=TRIAL arm=A i=17 attempt=2 phase=recapture
+mean=110.304392
+V=354.231345
+C=0.218444
+clip=0.040191
+q=0.842537
+hash=5E2E8B74
+us_capture=222560
+us_score=296950
+ms=107313
+OUTCOME arm=A t=17 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=17 attempt=3 phase=nominal_after_escalation
+mean=110.630266
+V=353.504457
+C=0.218726
+clip=0.040598
+q=0.840619
+hash=CFFAC7E8
+us_capture=217006
+us_score=296980
+ms=108556
+LATCH arm=A t=17 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=18 attempt=0 phase=degraded
+mean=30.145258
+V=1.173009
+C=0.006282
+clip=0.000000
+q=0.335567
+hash=4BB28032
+us_capture=185879
+us_score=273707
+ms=109744
+REC tag=TRIAL arm=A i=18 attempt=1 phase=recapture
+mean=111.444274
+V=355.592108
+C=0.219111
+clip=0.041414
+q=0.836756
+hash=9EE63D0F
+us_capture=305627
+us_score=296931
+ms=111069
+REC tag=TRIAL arm=A i=18 attempt=2 phase=recapture
+mean=111.398416
+V=359.731078
+C=0.218706
+clip=0.041161
+q=0.837956
+hash=FF94E018
+us_capture=222560
+us_score=296858
+ms=112310
+OUTCOME arm=A t=18 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=18 attempt=3 phase=nominal_after_escalation
+mean=110.911914
+V=356.736872
+C=0.218012
+clip=0.040075
+q=0.843083
+hash=F802CD53
+us_capture=217098
+us_score=296919
+ms=113553
+LATCH arm=A t=18 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=19 attempt=0 phase=degraded
+mean=30.136409
+V=1.083254
+C=0.005962
+clip=0.000000
+q=0.321120
+hash=EB5737D6
+us_capture=185971
+us_score=273035
+ms=114741
+REC tag=TRIAL arm=A i=19 attempt=1 phase=recapture
+mean=109.533059
+V=355.762949
+C=0.216688
+clip=0.038153
+q=0.851999
+hash=F6A68C22
+us_capture=306299
+us_score=296961
+ms=116066
+OUTCOME arm=A t=19 result=recovered attempts=1 elapsed_ms=1805
+REC tag=TRIAL arm=A i=20 attempt=0 phase=degraded
+mean=30.134643
+V=1.079897
+C=0.005880
+clip=0.000000
+q=0.319322
+hash=8686BEC1
+us_capture=188046
+us_score=273035
+ms=117256
+REC tag=TRIAL arm=A i=20 attempt=1 phase=recapture
+mean=108.900774
+V=353.705938
+C=0.216676
+clip=0.037823
+q=0.853511
+hash=29FC813
+us_capture=306318
+us_score=296870
+ms=118581
+OUTCOME arm=A t=20 result=recovered attempts=1 elapsed_ms=1808
+REC tag=TRIAL arm=A i=21 attempt=0 phase=degraded
+mean=30.134895
+V=1.105397
+C=0.005900
+clip=0.000000
+q=0.322173
+hash=5366C902
+us_capture=188228
+us_score=253841
+ms=119751
+REC tag=TRIAL arm=A i=21 attempt=1 phase=recapture
+mean=109.060684
+V=352.508125
+C=0.217070
+clip=0.038328
+q=0.851196
+hash=FBBAE0E1
+us_capture=201351
+us_score=296991
+ms=120971
+OUTCOME arm=A t=21 result=recovered attempts=1 elapsed_ms=1683
+REC tag=TRIAL arm=A i=22 attempt=0 phase=degraded
+mean=30.138213
+V=1.135613
+C=0.006021
+clip=0.000000
+q=0.327300
+hash=554FF897
+us_capture=188045
+us_score=273067
+ms=122161
+REC tag=TRIAL arm=A i=22 attempt=1 phase=recapture
+mean=109.647247
+V=354.912917
+C=0.217852
+clip=0.039124
+q=0.847519
+hash=E1E1D3A
+us_capture=306269
+us_score=296949
+ms=123486
+REC tag=TRIAL arm=A i=22 attempt=2 phase=recapture
+mean=110.238274
+V=354.368837
+C=0.218557
+clip=0.040210
+q=0.842446
+hash=A93F5D01
+us_capture=222671
+us_score=296900
+ms=124727
+OUTCOME arm=A t=22 result=escalated attempts=2 elapsed_ms=3049
+REC tag=LATCHPROBE arm=A i=22 attempt=3 phase=nominal_after_escalation
+mean=110.678841
+V=355.811359
+C=0.219008
+clip=0.040773
+q=0.839794
+hash=28AC37F3
+us_capture=217037
+us_score=296869
+ms=125970
+LATCH arm=A t=22 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=23 attempt=0 phase=degraded
+mean=30.147975
+V=1.251082
+C=0.006363
+clip=0.000000
+q=0.344316
+hash=A9D8DE12
+us_capture=186002
+us_score=273096
+ms=127158
+REC tag=TRIAL arm=A i=23 attempt=1 phase=recapture
+mean=110.828834
+V=356.634957
+C=0.218819
+clip=0.041045
+q=0.838508
+hash=F094AEE4
+us_capture=306238
+us_score=296980
+ms=128483
+REC tag=TRIAL arm=A i=23 attempt=2 phase=recapture
+mean=110.490578
+V=354.663522
+C=0.218151
+clip=0.040172
+q=0.842628
+hash=6EBC3AD4
+us_capture=222579
+us_score=296870
+ms=129725
+OUTCOME arm=A t=23 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=23 attempt=3 phase=nominal_after_escalation
+mean=110.028081
+V=355.589183
+C=0.217428
+clip=0.039143
+q=0.847429
+hash=503AF34
+us_capture=217067
+us_score=296931
+ms=130968
+LATCH arm=A t=23 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=24 attempt=0 phase=degraded
+mean=30.137224
+V=1.200314
+C=0.005994
+clip=0.000000
+q=0.332886
+hash=33DB3AA8
+us_capture=186032
+us_score=273035
+ms=132156
+REC tag=TRIAL arm=A i=24 attempt=1 phase=recapture
+mean=109.400318
+V=350.374815
+C=0.216877
+clip=0.038347
+q=0.851107
+hash=3C7C5A6E
+us_capture=306299
+us_score=297011
+ms=133481
+REC tag=TRIAL arm=A i=24 attempt=2 phase=recapture
+mean=109.478468
+V=351.181615
+C=0.217113
+clip=0.038541
+q=0.850213
+hash=75D31AED
+us_capture=222549
+us_score=296961
+ms=134722
+OUTCOME arm=A t=24 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=24 attempt=3 phase=nominal_after_escalation
+mean=110.061577
+V=341.493953
+C=0.217705
+clip=0.039512
+q=0.845714
+hash=124C5450
+us_capture=216976
+us_score=296961
+ms=135966
+LATCH arm=A t=24 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=25 attempt=0 phase=degraded
+mean=30.146655
+V=1.234509
+C=0.006322
+clip=0.000000
+q=0.342038
+hash=1757A92
+us_capture=185910
+us_score=273737
+ms=137154
+REC tag=TRIAL arm=A i=25 attempt=1 phase=recapture
+mean=111.480060
+V=352.955049
+C=0.219093
+clip=0.041724
+q=0.835275
+hash=FEA22F55
+us_capture=305688
+us_score=296950
+ms=138478
+REC tag=TRIAL arm=A i=25 attempt=2 phase=recapture
+mean=111.551379
+V=356.482064
+C=0.218635
+clip=0.041511
+q=0.836294
+hash=31A2020E
+us_capture=222579
+us_score=296931
+ms=139720
+OUTCOME arm=A t=25 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=25 attempt=3 phase=nominal_after_escalation
+mean=111.301461
+V=355.741419
+C=0.218115
+clip=0.040754
+q=0.839886
+hash=FBA9638
+us_capture=217006
+us_score=296961
+ms=140963
+LATCH arm=A t=25 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=26 attempt=0 phase=degraded
+mean=30.143531
+V=1.207126
+C=0.006211
+clip=0.000000
+q=0.337498
+hash=6BF6044D
+us_capture=186001
+us_score=273707
+ms=142151
+REC tag=TRIAL arm=A i=26 attempt=1 phase=recapture
+mean=110.640164
+V=353.535445
+C=0.217479
+clip=0.039822
+q=0.844265
+hash=BB3B6DF6
+us_capture=305628
+us_score=297010
+ms=143476
+REC tag=TRIAL arm=A i=26 attempt=2 phase=recapture
+mean=110.496905
+V=352.602461
+C=0.217382
+clip=0.039589
+q=0.845352
+hash=A250F3B4
+us_capture=222549
+us_score=296960
+ms=144717
+OUTCOME arm=A t=26 result=escalated attempts=2 elapsed_ms=3046
+REC tag=LATCHPROBE arm=A i=26 attempt=3 phase=nominal_after_escalation
+mean=110.440063
+V=350.144257
+C=0.217293
+clip=0.039570
+q=0.845443
+hash=8D79B883
+us_capture=216976
+us_score=296960
+ms=145961
+LATCH arm=A t=26 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=27 attempt=0 phase=degraded
+mean=30.140697
+V=1.222981
+C=0.006119
+clip=0.000000
+q=0.337281
+hash=334B9BB5
+us_capture=185910
+us_score=273707
+ms=147149
+REC tag=TRIAL arm=A i=27 attempt=1 phase=recapture
+mean=110.224456
+V=351.366665
+C=0.217125
+clip=0.038988
+q=0.848149
+hash=9ACA4F61
+us_capture=305628
+us_score=296919
+ms=148473
+REC tag=TRIAL arm=A i=27 attempt=2 phase=recapture
+mean=110.166877
+V=354.225706
+C=0.217276
+clip=0.039027
+q=0.847969
+hash=747E828
+us_capture=222610
+us_score=297022
+ms=149715
+OUTCOME arm=A t=27 result=escalated attempts=2 elapsed_ms=3047
+REC tag=LATCHPROBE arm=A i=27 attempt=3 phase=nominal_after_escalation
+mean=110.153409
+V=351.734376
+C=0.217482
+clip=0.039356
+q=0.846437
+hash=DD9DB1F2
+us_capture=217007
+us_score=297022
+ms=150958
+LATCH arm=A t=27 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=28 attempt=0 phase=degraded
+mean=30.144016
+V=1.228318
+C=0.006238
+clip=0.000000
+q=0.339946
+hash=E2B9511C
+us_capture=185848
+us_score=273677
+ms=152146
+REC tag=TRIAL arm=A i=28 attempt=1 phase=recapture
+mean=110.464146
+V=353.152675
+C=0.217695
+clip=0.039822
+q=0.844265
+hash=92BAEAF0
+us_capture=305658
+us_score=296949
+ms=153471
+REC tag=TRIAL arm=A i=28 attempt=2 phase=recapture
+mean=110.442217
+V=352.879284
+C=0.217522
+clip=0.039609
+q=0.845262
+hash=104C1606
+us_capture=222580
+us_score=296961
+ms=154713
+OUTCOME arm=A t=28 result=escalated attempts=2 elapsed_ms=3046
+REC tag=LATCHPROBE arm=A i=28 attempt=3 phase=nominal_after_escalation
+mean=110.311184
+V=351.928815
+C=0.217223
+clip=0.039318
+q=0.846618
+hash=554F8DB8
+us_capture=216976
+us_score=297052
+ms=155956
+LATCH arm=A t=28 passes_threshold=0 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=A i=29 attempt=0 phase=degraded
+mean=30.139766
+V=1.239865
+C=0.006078
+clip=0.000000
+q=0.338067
+hash=F576100F
+us_capture=185818
+us_score=273707
+ms=157144
+REC tag=TRIAL arm=A i=29 attempt=1 phase=recapture
+mean=109.665198
+V=354.049603
+C=0.216466
+clip=0.038270
+q=0.851464
+hash=346E9809
+us_capture=305628
+us_score=297010
+ms=158469
+OUTCOME arm=A t=29 result=recovered attempts=1 elapsed_ms=1806
+#ARM_A_END
+#ARM_B_BEGIN
+REC tag=TRIAL arm=B i=0 attempt=0 phase=degraded
+mean=30.136292
+V=1.138854
+C=0.005962
+clip=0.000000
+q=0.326521
+hash=258ABC8C
+us_capture=185776
+us_score=273677
+ms=159658
+REC tag=TRIAL arm=B i=0 attempt=1 phase=recapture_degraded
+mean=30.135923
+V=1.211046
+C=0.005946
+clip=0.000000
+q=0.332987
+hash=4DF97D6D
+us_capture=166379
+us_score=273646
+ms=160120
+REC tag=TRIAL arm=B i=0 attempt=2 phase=recapture_degraded
+mean=30.135147
+V=1.147703
+C=0.005943
+clip=0.000000
+q=0.327030
+hash=79193F7
+us_capture=165574
+us_score=273676
+ms=160581
+OUTCOME arm=B t=0 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=0 attempt=3 phase=nominal_after_escalation
+mean=109.009626
+V=352.429814
+C=0.215876
+clip=0.037416
+q=0.855372
+hash=954C464A
+us_capture=299494
+us_score=296900
+ms=161907
+LATCH arm=B t=0 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=1 attempt=0 phase=degraded
+mean=30.135128
+V=1.183567
+C=0.005922
+clip=0.000000
+q=0.329998
+hash=677C0A2E
+us_capture=186123
+us_score=273036
+ms=163094
+REC tag=TRIAL arm=B i=1 attempt=1 phase=recapture_degraded
+mean=30.135671
+V=1.187079
+C=0.005938
+clip=0.000000
+q=0.330630
+hash=918177B8
+us_capture=167038
+us_score=273707
+ms=163557
+REC tag=TRIAL arm=B i=1 attempt=2 phase=recapture_degraded
+mean=30.135399
+V=1.173359
+C=0.005958
+clip=0.000000
+q=0.329717
+hash=E623EF0
+us_capture=165494
+us_score=273676
+ms=164018
+OUTCOME arm=B t=1 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=1 attempt=3 phase=nominal_after_escalation
+mean=108.930175
+V=351.223466
+C=0.215923
+clip=0.037416
+q=0.855372
+hash=F96299DE
+us_capture=299463
+us_score=297041
+ms=165344
+LATCH arm=B t=1 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=2 attempt=0 phase=degraded
+mean=30.135186
+V=1.167343
+C=0.005905
+clip=0.000000
+q=0.328173
+hash=5753A5A7
+us_capture=186001
+us_score=253859
+ms=166512
+REC tag=TRIAL arm=B i=2 attempt=1 phase=recapture_degraded
+mean=30.133439
+V=1.177919
+C=0.005889
+clip=0.000000
+q=0.328865
+hash=1D76A6DB
+us_capture=186215
+us_score=273036
+ms=166993
+REC tag=TRIAL arm=B i=2 attempt=2 phase=recapture_degraded
+mean=30.133420
+V=1.199655
+C=0.005887
+clip=0.000000
+q=0.330835
+hash=EDFA026E
+us_capture=166165
+us_score=273085
+ms=167454
+OUTCOME arm=B t=2 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=2 attempt=3 phase=nominal_after_escalation
+mean=108.554038
+V=349.897918
+C=0.215294
+clip=0.036795
+q=0.858192
+hash=BFF85D12
+us_capture=300031
+us_score=297083
+ms=168781
+LATCH arm=B t=2 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=3 attempt=0 phase=degraded
+mean=30.131673
+V=1.134313
+C=0.005804
+clip=0.000000
+q=0.323179
+hash=F6409514
+us_capture=185940
+us_score=273676
+ms=169969
+REC tag=TRIAL arm=B i=3 attempt=1 phase=recapture_degraded
+mean=30.132100
+V=1.130587
+C=0.005811
+clip=0.000000
+q=0.322964
+hash=42FD27AC
+us_capture=166379
+us_score=273085
+ms=170430
+REC tag=TRIAL arm=B i=3 attempt=2 phase=recapture_degraded
+mean=30.131091
+V=1.166625
+C=0.005795
+clip=0.000000
+q=0.326058
+hash=813E0A06
+us_capture=166134
+us_score=273036
+ms=170891
+OUTCOME arm=B t=3 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=3 attempt=3 phase=nominal_after_escalation
+mean=108.186575
+V=351.367151
+C=0.215102
+clip=0.036445
+q=0.859770
+hash=2DAB9D75
+us_capture=300013
+us_score=296900
+ms=172217
+LATCH arm=B t=3 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=4 attempt=0 phase=degraded
+mean=30.130839
+V=1.110792
+C=0.005767
+clip=0.000000
+q=0.320251
+hash=4880BEDB
+us_capture=186153
+us_score=253890
+ms=173386
+REC tag=TRIAL arm=B i=4 attempt=1 phase=recapture_degraded
+mean=30.131130
+V=1.123076
+C=0.005778
+clip=0.000000
+q=0.321641
+hash=E9420092
+us_capture=186215
+us_score=273707
+ms=173867
+REC tag=TRIAL arm=B i=4 attempt=2 phase=recapture_degraded
+mean=30.130451
+V=1.125153
+C=0.005768
+clip=0.000000
+q=0.321643
+hash=B60CA565
+us_capture=165525
+us_score=273695
+ms=174328
+OUTCOME arm=B t=4 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=4 attempt=3 phase=nominal_after_escalation
+mean=108.062819
+V=348.365246
+C=0.215001
+clip=0.036271
+q=0.860557
+hash=516E6FFC
+us_capture=299421
+us_score=297083
+ms=175654
+LATCH arm=B t=4 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=5 attempt=0 phase=degraded
+mean=30.130684
+V=1.147257
+C=0.005768
+clip=0.000000
+q=0.323746
+hash=467B011
+us_capture=185940
+us_score=273677
+ms=176842
+REC tag=TRIAL arm=B i=5 attempt=1 phase=recapture_degraded
+mean=30.130955
+V=1.134313
+C=0.005776
+clip=0.000000
+q=0.322666
+hash=FFBA7A8F
+us_capture=166501
+us_score=273695
+ms=177304
+REC tag=TRIAL arm=B i=5 attempt=2 phase=recapture_degraded
+mean=30.131033
+V=1.147179
+C=0.005789
+clip=0.000000
+q=0.324120
+hash=CB4C84ED
+us_capture=165524
+us_score=273677
+ms=177765
+OUTCOME arm=B t=5 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=5 attempt=3 phase=nominal_after_escalation
+mean=108.132372
+V=351.134602
+C=0.215027
+clip=0.036310
+q=0.860382
+hash=3CAD252C
+us_capture=299402
+us_score=297144
+ms=179091
+LATCH arm=B t=5 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=6 attempt=0 phase=degraded
+mean=30.132430
+V=1.147043
+C=0.005833
+clip=0.000000
+q=0.324934
+hash=19E27521
+us_capture=185909
+us_score=273696
+ms=180279
+REC tag=TRIAL arm=B i=6 attempt=1 phase=recapture_degraded
+mean=30.132644
+V=1.119991
+C=0.005836
+clip=0.000000
+q=0.322408
+hash=D11FDFBC
+us_capture=166379
+us_score=273035
+ms=180740
+REC tag=TRIAL arm=B i=6 attempt=2 phase=recapture_degraded
+mean=30.132294
+V=1.177783
+C=0.005845
+clip=0.000000
+q=0.328032
+hash=BBBAF3C0
+us_capture=166165
+us_score=273677
+ms=181202
+OUTCOME arm=B t=6 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=6 attempt=3 phase=nominal_after_escalation
+mean=108.336684
+V=350.951309
+C=0.215463
+clip=0.036678
+q=0.858718
+hash=620F5CFE
+us_capture=299372
+us_score=296888
+ms=182527
+LATCH arm=B t=6 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=7 attempt=0 phase=degraded
+mean=30.133847
+V=1.161385
+C=0.005901
+clip=0.000000
+q=0.327535
+hash=3F99F258
+us_capture=186172
+us_score=273677
+ms=183716
+REC tag=TRIAL arm=B i=7 attempt=1 phase=recapture_degraded
+mean=30.133420
+V=1.152458
+C=0.005863
+clip=0.000000
+q=0.325995
+hash=4B55FB24
+us_capture=166410
+us_score=273035
+ms=184177
+REC tag=TRIAL arm=B i=7 attempt=2 phase=recapture_degraded
+mean=30.133051
+V=1.167052
+C=0.005869
+clip=0.000000
+q=0.327490
+hash=CD47EE79
+us_capture=166184
+us_score=273676
+ms=184639
+OUTCOME arm=B t=7 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=7 attempt=3 phase=nominal_after_escalation
+mean=108.218983
+V=353.538628
+C=0.215001
+clip=0.036426
+q=0.859857
+hash=FB44A151
+us_capture=299403
+us_score=296899
+ms=185964
+LATCH arm=B t=7 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=8 attempt=0 phase=degraded
+mean=30.130140
+V=1.145879
+C=0.005760
+clip=0.000000
+q=0.323454
+hash=57112CCB
+us_capture=186123
+us_score=253932
+ms=187133
+REC tag=TRIAL arm=B i=8 attempt=1 phase=recapture_degraded
+mean=30.130470
+V=1.086786
+C=0.005737
+clip=0.000000
+q=0.317380
+hash=EA211EF4
+us_capture=186142
+us_score=273036
+ms=187614
+REC tag=TRIAL arm=B i=8 attempt=2 phase=recapture_degraded
+mean=30.129112
+V=1.116536
+C=0.005737
+clip=0.000000
+q=0.320255
+hash=2F938A7E
+us_capture=166165
+us_score=273676
+ms=188075
+OUTCOME arm=B t=8 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=8 attempt=3 phase=nominal_after_escalation
+mean=107.628695
+V=350.000207
+C=0.214435
+clip=0.035727
+q=0.862995
+hash=D83B554C
+us_capture=194057
+us_score=297163
+ms=189296
+LATCH arm=B t=8 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=9 attempt=0 phase=degraded
+mean=30.128452
+V=1.077277
+C=0.005687
+clip=0.000000
+q=0.315533
+hash=68ED7650
+us_capture=185879
+us_score=273024
+ms=190483
+REC tag=TRIAL arm=B i=9 attempt=1 phase=recapture_degraded
+mean=30.128336
+V=1.101554
+C=0.005685
+clip=0.000000
+q=0.317852
+hash=696D2AC2
+us_capture=167081
+us_score=273646
+ms=190946
+REC tag=TRIAL arm=B i=9 attempt=2 phase=recapture_degraded
+mean=30.128141
+V=1.146364
+C=0.005692
+clip=0.000000
+q=0.322237
+hash=3EDFB32C
+us_capture=165554
+us_score=273055
+ms=191406
+OUTCOME arm=B t=9 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=9 attempt=3 phase=nominal_after_escalation
+mean=107.430224
+V=351.413957
+C=0.214048
+clip=0.035398
+q=0.864470
+hash=C06DE59D
+us_capture=194748
+us_score=297113
+ms=192627
+LATCH arm=B t=9 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=10 attempt=0 phase=degraded
+mean=30.126977
+V=1.097479
+C=0.005652
+clip=0.000000
+q=0.316831
+hash=1137E5FA
+us_capture=185910
+us_score=273676
+ms=193815
+REC tag=TRIAL arm=B i=10 attempt=1 phase=recapture_degraded
+mean=30.127501
+V=1.088358
+C=0.005673
+clip=0.000000
+q=0.316348
+hash=6D1B5E89
+us_capture=166349
+us_score=273664
+ms=194277
+REC tag=TRIAL arm=B i=10 attempt=2 phase=recapture_degraded
+mean=30.127132
+V=1.107512
+C=0.005654
+clip=0.000000
+q=0.317844
+hash=617EDED0
+us_capture=165463
+us_score=273005
+ms=194738
+OUTCOME arm=B t=10 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=10 attempt=3 phase=nominal_after_escalation
+mean=107.321993
+V=349.553299
+C=0.213908
+clip=0.035223
+q=0.865248
+hash=96962BD6
+us_capture=194546
+us_score=297174
+ms=195959
+LATCH arm=B t=10 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=11 attempt=0 phase=degraded
+mean=30.127268
+V=1.080789
+C=0.005638
+clip=0.000000
+q=0.314953
+hash=1B8978EF
+us_capture=185665
+us_score=273677
+ms=197147
+REC tag=TRIAL arm=B i=11 attempt=1 phase=recapture_degraded
+mean=30.126861
+V=1.065497
+C=0.005653
+clip=0.000000
+q=0.313742
+hash=34142FAE
+us_capture=166306
+us_score=273035
+ms=197608
+REC tag=TRIAL arm=B i=11 attempt=2 phase=recapture_degraded
+mean=30.126880
+V=1.079625
+C=0.005651
+clip=0.000000
+q=0.315082
+hash=8E578B9F
+us_capture=166104
+us_score=273006
+ms=198069
+OUTCOME arm=B t=11 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=11 attempt=3 phase=nominal_after_escalation
+mean=107.302509
+V=350.875000
+C=0.213899
+clip=0.035165
+q=0.865507
+hash=C4CB786E
+us_capture=194545
+us_score=297163
+ms=199290
+LATCH arm=B t=11 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=12 attempt=0 phase=degraded
+mean=30.127268
+V=1.090337
+C=0.005635
+clip=0.000000
+q=0.315828
+hash=7658B331
+us_capture=185727
+us_score=273695
+ms=200478
+REC tag=TRIAL arm=B i=12 attempt=1 phase=recapture_degraded
+mean=30.127016
+V=1.155563
+C=0.005663
+clip=0.000000
+q=0.322539
+hash=7F2D72F0
+us_capture=166317
+us_score=273066
+ms=200939
+REC tag=TRIAL arm=B i=12 attempt=2 phase=recapture_degraded
+mean=30.127249
+V=1.093113
+C=0.005639
+clip=0.000000
+q=0.316165
+hash=C09415B0
+us_capture=166043
+us_score=273085
+ms=201401
+OUTCOME arm=B t=12 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=12 attempt=3 phase=nominal_after_escalation
+mean=107.341109
+V=352.640878
+C=0.213908
+clip=0.035281
+q=0.864989
+hash=4C8E6B9D
+us_capture=194534
+us_score=297205
+ms=202622
+LATCH arm=B t=12 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=13 attempt=0 phase=degraded
+mean=30.127656
+V=1.108483
+C=0.005670
+clip=0.000000
+q=0.318233
+hash=98BC3C4F
+us_capture=185634
+us_score=273006
+ms=203809
+REC tag=TRIAL arm=B i=13 attempt=1 phase=recapture_degraded
+mean=30.126996
+V=1.091133
+C=0.005658
+clip=0.000000
+q=0.316345
+hash=DBBBDEA5
+us_capture=166959
+us_score=273695
+ms=204271
+REC tag=TRIAL arm=B i=13 attempt=2 phase=recapture_degraded
+mean=30.126240
+V=1.074288
+C=0.005628
+clip=0.000000
+q=0.314138
+hash=87ABD3EA
+us_capture=165433
+us_score=273036
+ms=204732
+OUTCOME arm=B t=13 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=13 attempt=3 phase=nominal_after_escalation
+mean=107.239108
+V=353.632628
+C=0.213620
+clip=0.034815
+q=0.867059
+hash=8F8E5E4B
+us_capture=194546
+us_score=297205
+ms=205953
+LATCH arm=B t=13 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=14 attempt=0 phase=degraded
+mean=30.127307
+V=1.066972
+C=0.005645
+clip=0.000000
+q=0.313737
+hash=70B4FCE3
+us_capture=185635
+us_score=273646
+ms=207141
+REC tag=TRIAL arm=B i=14 attempt=1 phase=recapture_degraded
+mean=30.126065
+V=1.055852
+C=0.005602
+clip=0.000000
+q=0.311855
+hash=35282AED
+us_capture=166367
+us_score=273005
+ms=207602
+REC tag=TRIAL arm=B i=14 attempt=2 phase=recapture_degraded
+mean=30.126201
+V=1.079218
+C=0.005619
+clip=0.000000
+q=0.314453
+hash=BE743006
+us_capture=166104
+us_score=273707
+ms=208064
+OUTCOME arm=B t=14 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=14 attempt=3 phase=nominal_after_escalation
+mean=107.050923
+V=355.848025
+C=0.213363
+clip=0.034660
+q=0.867746
+hash=643A9ACA
+us_capture=193874
+us_score=297133
+ms=209284
+LATCH arm=B t=14 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=15 attempt=0 phase=degraded
+mean=30.125405
+V=1.065691
+C=0.005613
+clip=0.000000
+q=0.313025
+hash=B4300507
+us_capture=185726
+us_score=273665
+ms=210472
+REC tag=TRIAL arm=B i=15 attempt=1 phase=recapture_degraded
+mean=30.125716
+V=1.063867
+C=0.005598
+clip=0.000000
+q=0.312557
+hash=EEE7E78B
+us_capture=166317
+us_score=273036
+ms=210934
+REC tag=TRIAL arm=B i=15 attempt=2 phase=recapture_degraded
+mean=30.126084
+V=1.075065
+C=0.005611
+clip=0.000000
+q=0.313902
+hash=E67C53EA
+us_capture=166104
+us_score=273696
+ms=211395
+OUTCOME arm=B t=15 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=15 attempt=3 phase=nominal_after_escalation
+mean=106.950785
+V=355.336003
+C=0.213284
+clip=0.034660
+q=0.867746
+hash=CF67A3CA
+us_capture=193893
+us_score=297114
+ms=212616
+LATCH arm=B t=15 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=16 attempt=0 phase=degraded
+mean=30.126434
+V=1.088610
+C=0.005619
+clip=0.000000
+q=0.315367
+hash=44DE693C
+us_capture=185757
+us_score=273676
+ms=213804
+REC tag=TRIAL arm=B i=16 attempt=1 phase=recapture_degraded
+mean=30.125522
+V=1.062179
+C=0.005613
+clip=0.000000
+q=0.312671
+hash=2D472923
+us_capture=166287
+us_score=273024
+ms=214265
+REC tag=TRIAL arm=B i=16 attempt=2 phase=recapture_degraded
+mean=30.126337
+V=1.083254
+C=0.005623
+clip=0.000000
+q=0.314929
+hash=4AC6B49
+us_capture=166104
+us_score=273005
+ms=214726
+OUTCOME arm=B t=16 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=16 attempt=3 phase=nominal_after_escalation
+mean=107.000873
+V=357.317929
+C=0.213296
+clip=0.034680
+q=0.867661
+hash=5AC28C4F
+us_capture=194668
+us_score=297144
+ms=215947
+LATCH arm=B t=16 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=17 attempt=0 phase=degraded
+mean=30.126007
+V=1.055095
+C=0.005629
+clip=0.000000
+q=0.312271
+hash=8680D006
+us_capture=185726
+us_score=273005
+ms=217134
+REC tag=TRIAL arm=B i=17 attempt=1 phase=recapture_degraded
+mean=30.125813
+V=1.076656
+C=0.005614
+clip=0.000000
+q=0.314111
+hash=533F03AC
+us_capture=166978
+us_score=273646
+ms=217597
+REC tag=TRIAL arm=B i=17 attempt=2 phase=recapture_degraded
+mean=30.126259
+V=1.069728
+C=0.005618
+clip=0.000000
+q=0.313505
+hash=4B039BC5
+us_capture=165463
+us_score=253901
+ms=218038
+OUTCOME arm=B t=17 result=escalated attempts=2 elapsed_ms=1383
+REC tag=LATCHPROBE arm=B i=17 attempt=3 phase=nominal_after_escalation
+mean=107.026102
+V=357.426944
+C=0.213320
+clip=0.034757
+q=0.867317
+hash=E2163917
+us_capture=213681
+us_score=297193
+ms=219279
+LATCH arm=B t=17 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=18 attempt=0 phase=degraded
+mean=30.126725
+V=1.068350
+C=0.005624
+clip=0.000000
+q=0.313492
+hash=7ECF4B07
+us_capture=185665
+us_score=273055
+ms=220466
+REC tag=TRIAL arm=B i=18 attempt=1 phase=recapture_degraded
+mean=30.125366
+V=1.115178
+C=0.005603
+clip=0.000000
+q=0.317616
+hash=1321712B
+us_capture=166958
+us_score=273036
+ms=220928
+REC tag=TRIAL arm=B i=18 attempt=2 phase=recapture_degraded
+mean=30.125599
+V=1.062897
+C=0.005596
+clip=0.000000
+q=0.312438
+hash=2E07F4C5
+us_capture=166074
+us_score=273665
+ms=221390
+OUTCOME arm=B t=18 result=escalated attempts=2 elapsed_ms=1404
+REC tag=LATCHPROBE arm=B i=18 attempt=3 phase=nominal_after_escalation
+mean=106.775660
+V=355.552018
+C=0.213006
+clip=0.034369
+q=0.869033
+hash=CE6EA5C2
+us_capture=193954
+us_score=296992
+ms=222610
+LATCH arm=B t=18 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=19 attempt=0 phase=degraded
+mean=30.124202
+V=1.020940
+C=0.005535
+clip=0.000000
+q=0.307140
+hash=95C16437
+us_capture=185818
+us_score=273005
+ms=223797
+REC tag=TRIAL arm=B i=19 attempt=1 phase=recapture_degraded
+mean=30.124085
+V=1.068175
+C=0.005531
+clip=0.000000
+q=0.311737
+hash=F5F8D6CB
+us_capture=166989
+us_score=253199
+ms=224240
+REC tag=TRIAL arm=B i=19 attempt=2 phase=recapture_degraded
+mean=30.124357
+V=1.033923
+C=0.005538
+clip=0.000000
+q=0.308491
+hash=D8601717
+us_capture=185909
+us_score=273005
+ms=224720
+OUTCOME arm=B t=19 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=19 attempt=3 phase=nominal_after_escalation
+mean=106.633663
+V=352.132001
+C=0.212472
+clip=0.033981
+q=0.870743
+hash=D27C6B25
+us_capture=194546
+us_score=297205
+ms=225941
+LATCH arm=B t=19 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=20 attempt=0 phase=degraded
+mean=30.123154
+V=1.026141
+C=0.005508
+clip=0.000000
+q=0.307170
+hash=A14C59FB
+us_capture=185635
+us_score=253169
+ms=227109
+REC tag=TRIAL arm=B i=20 attempt=1 phase=recapture_degraded
+mean=30.123096
+V=1.045935
+C=0.005499
+clip=0.000000
+q=0.308959
+hash=EE6FE4C6
+us_capture=186844
+us_score=272395
+ms=227590
+REC tag=TRIAL arm=B i=20 attempt=2 phase=recapture_degraded
+mean=30.123988
+V=1.033535
+C=0.005524
+clip=0.000000
+q=0.308192
+hash=72ABAC54
+us_capture=166745
+us_score=272364
+ms=228051
+OUTCOME arm=B t=20 result=escalated attempts=2 elapsed_ms=1402
+REC tag=LATCHPROBE arm=B i=20 attempt=3 phase=nominal_after_escalation
+mean=106.106212
+V=351.427758
+C=0.212211
+clip=0.033573
+q=0.872531
+hash=148108D8
+us_capture=195187
+us_score=297193
+ms=229273
+LATCH arm=B t=20 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=21 attempt=0 phase=degraded
+mean=30.123212
+V=1.038735
+C=0.005495
+clip=0.000000
+q=0.308175
+hash=87C4AB70
+us_capture=185696
+us_score=272383
+ms=230460
+REC tag=TRIAL arm=B i=21 attempt=1 phase=recapture_degraded
+mean=30.123367
+V=1.014341
+C=0.005512
+clip=0.000000
+q=0.306055
+hash=6CF396DC
+us_capture=167600
+us_score=273035
+ms=230922
+REC tag=TRIAL arm=B i=21 attempt=2 phase=recapture_degraded
+mean=30.122048
+V=0.996526
+C=0.005463
+clip=0.000000
+q=0.303355
+hash=5F19BA7E
+us_capture=166074
+us_score=273024
+ms=231383
+OUTCOME arm=B t=21 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=21 attempt=3 phase=nominal_after_escalation
+mean=106.127055
+V=355.804648
+C=0.212197
+clip=0.033670
+q=0.872106
+hash=A9D0F86
+us_capture=194595
+us_score=297175
+ms=232604
+LATCH arm=B t=21 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=22 attempt=0 phase=degraded
+mean=30.121737
+V=1.007452
+C=0.005450
+clip=0.000000
+q=0.304217
+hash=8752CCB4
+us_capture=185788
+us_score=272364
+ms=233791
+REC tag=TRIAL arm=B i=22 attempt=1 phase=recapture_degraded
+mean=30.122455
+V=0.965767
+C=0.005484
+clip=0.000000
+q=0.300587
+hash=4461405D
+us_capture=167599
+us_score=272364
+ms=234253
+REC tag=TRIAL arm=B i=22 attempt=2 phase=recapture_degraded
+mean=30.122203
+V=1.010402
+C=0.005475
+clip=0.000000
+q=0.304966
+hash=56C13DFA
+us_capture=166744
+us_score=272365
+ms=234714
+OUTCOME arm=B t=22 result=escalated attempts=2 elapsed_ms=1402
+REC tag=LATCHPROBE arm=B i=22 attempt=3 phase=nominal_after_escalation
+mean=106.038755
+V=351.860873
+C=0.212182
+clip=0.033515
+q=0.872786
+hash=9DD790
+us_capture=195217
+us_score=297144
+ms=235935
+LATCH arm=B t=22 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=23 attempt=0 phase=degraded
+mean=30.122339
+V=1.022085
+C=0.005470
+clip=0.000000
+q=0.306051
+hash=774F684D
+us_capture=185879
+us_score=272364
+ms=237122
+REC tag=TRIAL arm=B i=23 attempt=1 phase=recapture_degraded
+mean=30.122514
+V=1.024782
+C=0.005485
+clip=0.000000
+q=0.306593
+hash=4A13FEE4
+us_capture=167649
+us_score=272364
+ms=237584
+REC tag=TRIAL arm=B i=23 attempt=2 phase=recapture_degraded
+mean=30.121446
+V=1.041569
+C=0.005458
+clip=0.000000
+q=0.307766
+hash=F686F917
+us_capture=166745
+us_score=272364
+ms=238045
+OUTCOME arm=B t=23 result=escalated attempts=2 elapsed_ms=1402
+REC tag=LATCHPROBE arm=B i=23 attempt=3 phase=nominal_after_escalation
+mean=106.062062
+V=358.594127
+C=0.212151
+clip=0.033573
+q=0.872531
+hash=1C0667BD
+us_capture=195218
+us_score=297254
+ms=239267
+LATCH arm=B t=23 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=24 attempt=0 phase=degraded
+mean=30.122281
+V=1.028761
+C=0.005484
+clip=0.000000
+q=0.306986
+hash=B418B412
+us_capture=185605
+us_score=272383
+ms=240454
+REC tag=TRIAL arm=B i=24 attempt=1 phase=recapture_degraded
+mean=30.121931
+V=1.024375
+C=0.005455
+clip=0.000000
+q=0.306005
+hash=86925F58
+us_capture=167630
+us_score=272364
+ms=240916
+REC tag=TRIAL arm=B i=24 attempt=2 phase=recapture_degraded
+mean=30.122475
+V=1.009102
+C=0.005469
+clip=0.000000
+q=0.304725
+hash=BDBB3990
+us_capture=166776
+us_score=272993
+ms=241377
+OUTCOME arm=B t=24 result=escalated attempts=2 elapsed_ms=1402
+REC tag=LATCHPROBE arm=B i=24 attempt=3 phase=nominal_after_escalation
+mean=105.927652
+V=349.614523
+C=0.212042
+clip=0.033554
+q=0.872616
+hash=A0047FC7
+us_capture=194596
+us_score=297235
+ms=242599
+LATCH arm=B t=24 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=25 attempt=0 phase=degraded
+mean=30.121990
+V=0.999010
+C=0.005457
+clip=0.000000
+q=0.303487
+hash=EF2347E7
+us_capture=185604
+us_score=272334
+ms=243785
+REC tag=TRIAL arm=B i=25 attempt=1 phase=recapture_degraded
+mean=30.120748
+V=0.988686
+C=0.005423
+clip=0.000000
+q=0.301808
+hash=4F977E51
+us_capture=167629
+us_score=273036
+ms=244248
+REC tag=TRIAL arm=B i=25 attempt=2 phase=recapture_degraded
+mean=30.121601
+V=0.999398
+C=0.005449
+clip=0.000000
+q=0.303374
+hash=B5439949
+us_capture=166074
+us_score=273035
+ms=244709
+OUTCOME arm=B t=25 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=25 attempt=3 phase=nominal_after_escalation
+mean=105.979953
+V=351.736885
+C=0.212079
+clip=0.033399
+q=0.873295
+hash=36E2E3B4
+us_capture=194546
+us_score=297205
+ms=245930
+LATCH arm=B t=25 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=26 attempt=0 phase=degraded
+mean=30.121621
+V=0.981603
+C=0.005448
+clip=0.000000
+q=0.301549
+hash=FEA755D6
+us_capture=185666
+us_score=272333
+ms=247117
+REC tag=TRIAL arm=B i=26 attempt=1 phase=recapture_degraded
+mean=30.121737
+V=1.023889
+C=0.005460
+clip=0.000000
+q=0.306043
+hash=D3778EDC
+us_capture=167649
+us_score=273005
+ms=247579
+REC tag=TRIAL arm=B i=26 attempt=2 phase=recapture_degraded
+mean=30.122843
+V=0.970172
+C=0.005476
+clip=0.000000
+q=0.300895
+hash=241E5773
+us_capture=166104
+us_score=272365
+ms=248040
+OUTCOME arm=B t=26 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=26 attempt=3 phase=nominal_after_escalation
+mean=105.986784
+V=357.229145
+C=0.212130
+clip=0.033535
+q=0.872701
+hash=B3ABF3D4
+us_capture=195217
+us_score=297132
+ms=249261
+LATCH arm=B t=26 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=27 attempt=0 phase=degraded
+mean=30.122378
+V=1.026335
+C=0.005481
+clip=0.000000
+q=0.306672
+hash=FE0DC2D1
+us_capture=185727
+us_score=273024
+ms=250449
+REC tag=TRIAL arm=B i=27 attempt=1 phase=recapture_degraded
+mean=30.122552
+V=1.031148
+C=0.005484
+clip=0.000000
+q=0.307218
+hash=2606D4E8
+us_capture=166989
+us_score=253199
+ms=250891
+REC tag=TRIAL arm=B i=27 attempt=2 phase=recapture_degraded
+mean=30.121272
+V=1.031924
+C=0.005463
+clip=0.000000
+q=0.306895
+hash=98F8B882
+us_capture=185910
+us_score=273024
+ms=251372
+OUTCOME arm=B t=27 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=27 attempt=3 phase=nominal_after_escalation
+mean=106.035242
+V=359.203613
+C=0.212162
+clip=0.033593
+q=0.872446
+hash=1E66BCDF
+us_capture=194595
+us_score=296992
+ms=252593
+LATCH arm=B t=27 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=28 attempt=0 phase=degraded
+mean=30.122533
+V=1.008616
+C=0.005479
+clip=0.000000
+q=0.304875
+hash=F8722CDB
+us_capture=185818
+us_score=273005
+ms=253780
+REC tag=TRIAL arm=B i=28 attempt=1 phase=recapture_degraded
+mean=30.122999
+V=1.011838
+C=0.005493
+clip=0.000000
+q=0.305458
+hash=6EE51493
+us_capture=166959
+us_score=272395
+ms=254241
+REC tag=TRIAL arm=B i=28 attempt=2 phase=recapture_degraded
+mean=30.122125
+V=1.014264
+C=0.005485
+clip=0.000000
+q=0.305552
+hash=6C3A37AE
+us_capture=166745
+us_score=273005
+ms=254703
+OUTCOME arm=B t=28 result=escalated attempts=2 elapsed_ms=1403
+REC tag=LATCHPROBE arm=B i=28 attempt=3 phase=nominal_after_escalation
+mean=106.083720
+V=356.576483
+C=0.212214
+clip=0.033651
+q=0.872191
+hash=2D25ECEF
+us_capture=194546
+us_score=297144
+ms=255924
+LATCH arm=B t=28 passes_threshold=1 supervisor_returned_to_normal=0
+REC tag=TRIAL arm=B i=29 attempt=0 phase=degraded
+mean=30.123193
+V=1.011489
+C=0.005511
+clip=0.000000
+q=0.305743
+hash=B3386181
+us_capture=185696
+us_score=272364
+ms=257111
+REC tag=TRIAL arm=B i=29 attempt=1 phase=recapture_degraded
+mean=30.122921
+V=1.029032
+C=0.005494
+clip=0.000000
+q=0.307185
+hash=1EFF9331
+us_capture=167618
+us_score=272365
+ms=257573
+REC tag=TRIAL arm=B i=29 attempt=2 phase=recapture_degraded
+mean=30.122222
+V=1.032292
+C=0.005492
+clip=0.000000
+q=0.307482
+hash=6579387D
+us_capture=166745
+us_score=273005
+ms=258035
+OUTCOME arm=B t=29 result=escalated attempts=2 elapsed_ms=1402
+REC tag=LATCHPROBE arm=B i=29 attempt=3 phase=nominal_after_escalation
+mean=106.170584
+V=358.342367
+C=0.212208
+clip=0.033709
+q=0.871936
+hash=89F105B1
+us_capture=194576
+us_score=297205
+ms=259256
+LATCH arm=B t=29 passes_threshold=1 supervisor_returned_to_normal=0
+#ARM_B_END
+#RECAP3_END

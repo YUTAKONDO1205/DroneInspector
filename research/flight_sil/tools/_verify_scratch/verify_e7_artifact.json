@@ -1,0 +1,667 @@
+{
+  "checks": [
+    {
+      "check": "exists_sram_frontier.csv",
+      "pass": true,
+      "actual": {
+        "exists": true,
+        "bytes": 6946
+      },
+      "expected": "> 0 bytes",
+      "note": ""
+    },
+    {
+      "check": "exists_sram_frontier.json",
+      "pass": true,
+      "actual": {
+        "exists": true,
+        "bytes": 67632
+      },
+      "expected": "> 0 bytes",
+      "note": ""
+    },
+    {
+      "check": "csv_rows_16",
+      "pass": true,
+      "actual": 16,
+      "expected": 16,
+      "note": ""
+    },
+    {
+      "check": "csv_no_nan",
+      "pass": false,
+      "actual": {
+        "nan_cells": 12,
+        "cols_with_nan": [
+          "const_folding_op_index_max"
+        ]
+      },
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "manifest_csv_rows_agrees",
+      "pass": true,
+      "actual": [
+        16,
+        16
+      ],
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "manifest_csv_sha256_matches_file_on_disk",
+      "pass": true,
+      "actual": {
+        "manifest": "c5f7464e03da3059...",
+        "on_disk": "c5f7464e03da3059..."
+      },
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "manifest_status_OK",
+      "pass": true,
+      "actual": "OK",
+      "expected": "OK",
+      "note": ""
+    },
+    {
+      "check": "manifest_all_self_checks_pass",
+      "pass": true,
+      "actual": true,
+      "expected": true,
+      "note": ""
+    },
+    {
+      "check": "manifest_rows_mirror_csv_rowcount",
+      "pass": true,
+      "actual": [
+        16,
+        16
+      ],
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "full_run_flag_true_and_9000_observations",
+      "pass": true,
+      "actual": {
+        "n": 9000,
+        "uids": 1000,
+        "conditions": 9,
+        "condition_names": [
+          "clean",
+          "gauss_blur_k5",
+          "gauss_blur_k9",
+          "gauss_blur_k15",
+          "motion_blur_15",
+          "motion_blur_25",
+          "underexpose_0.35",
+          "overexpose_2.2",
+          "lowcontrast_0.30"
+        ],
+        "full_run": true
+      },
+      "expected": {
+        "full_run": true,
+        "n": 9000
+      },
+      "note": ""
+    },
+    {
+      "check": "config_set_is_the_16_expected",
+      "pass": true,
+      "actual": 16,
+      "expected": 16,
+      "note": ""
+    },
+    {
+      "check": "all_byte_columns_match_independent_derivation",
+      "pass": true,
+      "actual": {
+        "n_mismatches": 0,
+        "mismatches": []
+      },
+      "expected": 0,
+      "note": "16 configs x 9 fields = 144 comparisons"
+    },
+    {
+      "check": "total_bytes_is_weight_plus_arena",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "total_over_budget_recomputed",
+      "pass": true,
+      "actual": 4.140625620152605e-10,
+      "expected": "< 1e-9",
+      "note": ""
+    },
+    {
+      "check": "fits_is_total_le_budget",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "total_bytes_persist_dequant_recomputed",
+      "pass": true,
+      "actual": 0,
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "weight_over_budget_recomputed",
+      "pass": true,
+      "actual": 4.140625620152605e-10,
+      "expected": "< 1e-9",
+      "note": ""
+    },
+    {
+      "check": "arena_over_budget_recomputed",
+      "pass": true,
+      "actual": 2.226565598562047e-10,
+      "expected": "< 1e-9",
+      "note": ""
+    },
+    {
+      "check": "weight_bytes_fixed_within_float32",
+      "pass": true,
+      "actual": [
+        8832408
+      ],
+      "expected": "1 value",
+      "note": ""
+    },
+    {
+      "check": "arena_varies_within_float32",
+      "pass": true,
+      "actual": [
+        491520,
+        1105920,
+        1966080,
+        3072000
+      ],
+      "expected": "4 values",
+      "note": ""
+    },
+    {
+      "check": "weight_bytes_fixed_within_float16",
+      "pass": true,
+      "actual": [
+        4416208
+      ],
+      "expected": "1 value",
+      "note": ""
+    },
+    {
+      "check": "arena_varies_within_float16",
+      "pass": true,
+      "actual": [
+        9310404,
+        9924804,
+        10784964,
+        11890884
+      ],
+      "expected": "4 values",
+      "note": ""
+    },
+    {
+      "check": "weight_bytes_fixed_within_dynamic_range_int8",
+      "pass": true,
+      "actual": [
+        2266872
+      ],
+      "expected": "1 value",
+      "note": ""
+    },
+    {
+      "check": "arena_varies_within_dynamic_range_int8",
+      "pass": true,
+      "actual": [
+        491520,
+        1105920,
+        1966080,
+        3072000
+      ],
+      "expected": "4 values",
+      "note": ""
+    },
+    {
+      "check": "weight_bytes_fixed_within_full_int8",
+      "pass": true,
+      "actual": [
+        2259279
+      ],
+      "expected": "1 value",
+      "note": ""
+    },
+    {
+      "check": "arena_varies_within_full_int8",
+      "pass": true,
+      "actual": [
+        122880,
+        276480,
+        491520,
+        768000
+      ],
+      "expected": "4 values",
+      "note": ""
+    },
+    {
+      "check": "shift_res_identical_within_R160",
+      "pass": true,
+      "actual": {
+        "median_vals": [
+          2e-09
+        ],
+        "max_vals": [
+          3.1859e-05
+        ]
+      },
+      "expected": "1 value each (resolution shift is a per-resolution quantity)",
+      "note": ""
+    },
+    {
+      "check": "shift_res_identical_within_R128",
+      "pass": true,
+      "actual": {
+        "median_vals": [
+          0.003673656
+        ],
+        "max_vals": [
+          0.952499386
+        ]
+      },
+      "expected": "1 value each (resolution shift is a per-resolution quantity)",
+      "note": ""
+    },
+    {
+      "check": "shift_res_identical_within_R96",
+      "pass": true,
+      "actual": {
+        "median_vals": [
+          0.363028088
+        ],
+        "max_vals": [
+          0.999583421
+        ]
+      },
+      "expected": "1 value each (resolution shift is a per-resolution quantity)",
+      "note": ""
+    },
+    {
+      "check": "shift_res_identical_within_R64",
+      "pass": true,
+      "actual": {
+        "median_vals": [
+          0.166759862
+        ],
+        "max_vals": [
+          0.993465248
+        ]
+      },
+      "expected": "1 value each (resolution shift is a per-resolution quantity)",
+      "note": ""
+    },
+    {
+      "check": "n_obs_is_9000_on_every_row",
+      "pass": true,
+      "actual": [
+        9000
+      ],
+      "expected": "{9000}",
+      "note": ""
+    },
+    {
+      "check": "float32_rows_have_zero_quantization_shift",
+      "pass": true,
+      "actual": [
+        0.0
+      ],
+      "expected": [
+        0.0
+      ],
+      "note": "float32@R is the reference for the quantization shift -- must be exactly 0"
+    },
+    {
+      "check": "non_float32_rows_have_nonzero_quantization_shift",
+      "pass": true,
+      "actual": {
+        "min": 0.025973737,
+        "max": 0.97057271
+      },
+      "expected": "> 0",
+      "note": ""
+    },
+    {
+      "check": "float32_at_160_total_shift_is_tiny_but_not_identically_zero",
+      "pass": true,
+      "actual": {
+        "shift_total_max": 3.1859e-05,
+        "shift_total_median": 2e-09
+      },
+      "expected": "0 < x < 1e-4 (TFLite float32 vs Keras float32 must differ slightly)",
+      "note": ""
+    },
+    {
+      "check": "binding_term_matches_its_own_definition",
+      "pass": true,
+      "actual": {
+        "mismatches": []
+      },
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "binding_term_is_not_constant",
+      "pass": true,
+      "actual": {
+        "weights+activations": 8,
+        "weights": 8
+      },
+      "expected": "> 1 distinct value",
+      "note": ""
+    },
+    {
+      "check": "verdict_says_BOTH",
+      "pass": true,
+      "actual": "BOTH. Weight term alone over budget for float32, float16, dynamic_range_int8, full_int8; p...",
+      "expected": "starts with BOTH",
+      "note": ""
+    },
+    {
+      "check": "n_arena_over_is_8",
+      "pass": true,
+      "actual": 8,
+      "expected": 8,
+      "note": ""
+    },
+    {
+      "check": "n_weight_over_is_16",
+      "pass": true,
+      "actual": 16,
+      "expected": 16,
+      "note": ""
+    },
+    {
+      "check": "zero_configs_fit",
+      "pass": true,
+      "actual": {
+        "n": 0,
+        "list": []
+      },
+      "expected": 0,
+      "note": ""
+    },
+    {
+      "check": "smallest_total_matches_my_derivation",
+      "pass": true,
+      "actual": {
+        "config": "full_int8@64",
+        "bytes": 2382159,
+        "mine": 2382159,
+        "over": 1.514536
+      },
+      "expected": {
+        "config": "full_int8@64",
+        "bytes": 2382159
+      },
+      "note": ""
+    },
+    {
+      "check": "arena_alone_over_budget_set_matches_mine",
+      "pass": true,
+      "actual": {
+        "artifact": [
+          "dynamic_range_int8@128",
+          "dynamic_range_int8@160",
+          "float16@128",
+          "float16@160",
+          "float16@64",
+          "float16@96",
+          "float32@128",
+          "float32@160"
+        ],
+        "mine": [
+          "dynamic_range_int8@128",
+          "dynamic_range_int8@160",
+          "float16@128",
+          "float16@160",
+          "float16@64",
+          "float16@96",
+          "float32@128",
+          "float32@160"
+        ]
+      },
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "artifact_records_shipped_bytes_2508992",
+      "pass": true,
+      "actual": 2508992,
+      "expected": 2508992,
+      "note": ""
+    },
+    {
+      "check": "artifact_shipped_sha_matches_E3",
+      "pass": true,
+      "actual": {
+        "artifact": "7b1755d363eeb12d...",
+        "E3": "7b1755d363eeb12d..."
+      },
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "shipped_cross_check_selection_is_non_empty",
+      "pass": true,
+      "actual": {
+        "median": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "p99": 0.0,
+        "n": 450
+      },
+      "expected": "n > 0",
+      "note": ""
+    },
+    {
+      "check": "shipped_cross_check_max_is_zero",
+      "pass": true,
+      "actual": 0.0,
+      "expected": 0.0,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_score_gap_median",
+      "pass": true,
+      "actual": {
+        "E7": 9.1229e-05,
+        "E3": 9.122927258431446e-05,
+        "delta": -2.725843144545147e-10
+      },
+      "expected": "|delta| < 1e-6",
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_score_gap_max",
+      "pass": true,
+      "actual": {
+        "E7": 0.646298587,
+        "E3": 0.6462985873222351,
+        "delta": -3.222351274700941e-10
+      },
+      "expected": "|delta| < 1e-6",
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_class_flips_d0.30",
+      "pass": true,
+      "actual": {
+        "E7": 25,
+        "E3": 25
+      },
+      "expected": 25,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_margin_flips_d0.30",
+      "pass": true,
+      "actual": {
+        "E7": 394,
+        "E3": 394
+      },
+      "expected": 394,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_fused_flips_d0.30",
+      "pass": true,
+      "actual": {
+        "E7": 42,
+        "E3": 42
+      },
+      "expected": 42,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_class_flips_d0.50",
+      "pass": true,
+      "actual": {
+        "E7": 40,
+        "E3": 40
+      },
+      "expected": 40,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_margin_flips_d0.50",
+      "pass": true,
+      "actual": {
+        "E7": 485,
+        "E3": 485
+      },
+      "expected": 485,
+      "note": ""
+    },
+    {
+      "check": "dr_int8_160_reproduces_E3_fused_flips_d0.50",
+      "pass": true,
+      "actual": {
+        "E7": 85,
+        "E3": 85
+      },
+      "expected": 85,
+      "note": ""
+    },
+    {
+      "check": "no_duplicate_selfcheck_names_hiding_a_result",
+      "pass": false,
+      "actual": {
+        "base_layer_name_alignment_R160": 2,
+        "weight_tensor_count_R160": 2,
+        "weight_shape_list_identical_R160": 2
+      },
+      "expected": {},
+      "note": "duplicated names would let one instance mask another"
+    },
+    {
+      "check": "rebuild_equivalence_selfcheck_present_and_zero",
+      "pass": true,
+      "actual": [
+        {
+          "check": "rebuild_equivalence_at_160",
+          "pass": true,
+          "actual": 0.0,
+          "expected": "< 1e-06",
+          "note": "64 real clean patches, original checkpoint vs rebuilt graph"
+        }
+      ],
+      "expected": "present, 0.0",
+      "note": ""
+    },
+    {
+      "check": "uid_set_equality_selfcheck_ran_on_the_full_run",
+      "pass": true,
+      "actual": [
+        "1000 uids, set equal=True"
+      ],
+      "expected": "present",
+      "note": ""
+    },
+    {
+      "check": "budget_line_present_on_the_full_run",
+      "pass": true,
+      "actual": "present",
+      "expected": "present",
+      "note": ""
+    },
+    {
+      "check": "budget_line_fitted_on_more_than_two_points",
+      "pass": true,
+      "actual": 4,
+      "expected": ">= 3",
+      "note": ""
+    },
+    {
+      "check": "budget_line_coefficients_recomputed",
+      "pass": true,
+      "actual": {
+        "b_mine": 1.0012470222263048,
+        "b_artifact": 1.0012470222263048,
+        "a_mine": -8696.456505215,
+        "a_artifact": -8696.456505215
+      },
+      "expected": "equal",
+      "note": ""
+    },
+    {
+      "check": "max_params_weight_term_alone_recomputed",
+      "pass": true,
+      "actual": {
+        "mine": 1579590.6718289806,
+        "artifact": 1579590.6718289806
+      },
+      "expected": "|delta| < 1",
+      "note": ""
+    },
+    {
+      "check": "implied_alpha_is_below_1_ie_the_model_must_shrink",
+      "pass": true,
+      "actual": 0.8060113000699209,
+      "expected": "< 1.0",
+      "note": ""
+    },
+    {
+      "check": "width_probe_has_16_rows",
+      "pass": true,
+      "actual": 16,
+      "expected": 16,
+      "note": ""
+    },
+    {
+      "check": "width_probe_reports_at_least_one_fitting_alpha",
+      "pass": true,
+      "actual": [
+        "alpha=0.35@128",
+        "alpha=0.35@96",
+        "alpha=0.35@64",
+        "alpha=0.5@96",
+        "alpha=0.5@64"
+      ],
+      "expected": "non-empty",
+      "note": ""
+    }
+  ],
+  "n_fail": 2,
+  "fails": [
+    "csv_no_nan",
+    "no_duplicate_selfcheck_names_hiding_a_result"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "path": "results/data_manifest.csv",
+      "bytes": 221125,
+      "sha256": "2cb7c26e820ef130bd6e617e7b7dfd5f1f2b13094cd00d0149dc925a33dd553c"
+    },
+    {
+      "path": "results/download_summary.json",
+      "bytes": 8369,
+      "sha256": "214286d948cd1bef1d887111cdd9ebe6a76e60f6c1c74104b185898690eb46ee"
+    },
+    {
+      "path": "results/external_observations.csv",
+      "bytes": 520359,
+      "sha256": "4dba0af96ece742b77631ae2d9e63c681116d1db2e13df3d99f17f2225b4a9a3"
+    },
+    {
+      "path": "results/external_summary.json",
+      "bytes": 5368,
+      "sha256": "52910947e40532e6fc0fb08b2c87a6953a806ef7556dde1ef5a8fad97b66098d"
+    },
+    {
+      "path": "results/matlab_iqa_observations.csv",
+      "bytes": 458922,
+      "sha256": "4e32d36781f89e1088d3b4b5d8fa2f83d3a335ae2aaa684a69153b1025446f07"
+    },
+    {
+      "path": "results/matlab_iqa_summary.json",
+      "bytes": 8473,
+      "sha256": "417c8ec14b10a22ea0acec07e6686046889899c5b251f7c15a705ef687204e0f"
+    },
+    {
+      "path": "results/sewer_content_duplicate_audit.json",
+      "bytes": 88732,
+      "sha256": "cebcbb276ef3f6ae03d97902e1ad6941f415ecebdd9502b87edf15edef316a27"
+    },
+    {
+      "path": "results/sewer_group_audit.json",
+      "bytes": 5287,
+      "sha256": "9b41e07b38e564c9a8fe6c9a43ccfe0e08cd50f774cbf28c16f67a5e764e123b"
+    },
+    {
+      "path": "results/sewer_ood_quality_summary.csv",
+      "bytes": 1375,
+      "sha256": "19d94a641ccdddbaffb405cc0a37e51a17d152ccb62d718754745081ec8d9a0c"
+    },
+    {
+      "path": "results/sewer_repository_image_hashes.csv",
+      "bytes": 55617,
+      "sha256": "4d98fcdb8b368b33966db4b1e162b52087868dae1dc1b999b3253ed47cae08d1"
+    },
+    {
+      "path": "results/tack_split_group_audit.json",
+      "bytes": 11920,
+      "sha256": "252cf7df9493aa1975d21c873e8c4d65a9ae4f572cf55897ea1780eb7725d4fe"
+    },
+    {
+      "path": "results/tack_zero_shot_metrics.csv",
+      "bytes": 3311,
+      "sha256": "5487c90c33530857286973d0a92e72f47325882967313baa4bbaa30bf59efb54"
+    },
+    {
+      "path": "results/water_supply_figure_manifest.csv",
+      "bytes": 1803,
+      "sha256": "26da32f07eee8c6254a6ac79b0e6fe2e5c12ae07732e9079fafad3c72ab837ca"
+    },
+    {
+      "path": "results/water_supply_figure_observations.csv",
+      "bytes": 4637,
+      "sha256": "c204dff5a998031d555b5cd09548df636a35189898947be37f59c375dd01b996"
+    },
+    {
+      "path": "results/water_supply_figure_summary.json",
+      "bytes": 9368,
+      "sha256": "0c4a62bfbf2545ffad0181fd9831dd33f41eddd297de9650a1b062cb966642a3"
+    },
+    {
+      "path": "results/water_supply_matlab_iqa_observations.csv",
+      "bytes": 3790,
+      "sha256": "3d9d19458db1e174ea7268150d9ad72e99ec29f8c5c546a7ce510be68e2d6226"
+    },
+    {
+      "path": "results/water_supply_matlab_iqa_summary.json",
+      "bytes": 4087,
+      "sha256": "4b12eb2e170b8b4e044d514a657eb207c2a8262c3a99a2411b488456ef940b63"
+    },
+    {
+      "path": "figures/external_clean_score_distributions.pdf",
+      "bytes": 18033,
+      "sha256": "095c153bcf70bef289fea681d680ccd80563353691c49a500bfb7060d8bc7536"
+    },
+    {
+      "path": "figures/external_clean_score_distributions.png",
+      "bytes": 147093,
+      "sha256": "66fb5a0f4f71ad15b81d183ca8706ce1d56d470ac3fa1b86699c7070a015660f"
+    },
+    {
+      "path": "figures/external_quality_response.pdf",
+      "bytes": 22430,
+      "sha256": "eeb66a7d8a941ce9aeede7fa6bf21ca12fde110b1ff07789887b52759b16cf22"
+    },
+    {
+      "path": "figures/external_quality_response.png",
+      "bytes": 393092,
+      "sha256": "af362e226db027bbe2c918294b467af2e761917f581078bfc62eebb8cbc80a1e"
+    },
+    {
+      "path": "figures/tack_zero_shot_thresholds.pdf",
+      "bytes": 23885,
+      "sha256": "e2b42a3ff5ba2d076d58098365956000431158ed589d8deec444abe7db8cf35e"
+    },
+    {
+      "path": "figures/tack_zero_shot_thresholds.png",
+      "bytes": 430016,
+      "sha256": "fdb440b886bfe63838d5d788f23371501299195fbd42376edb785f155b2e9ff4"
+    },
+    {
+      "path": "logs/download.log",
+      "bytes": 1959,
+      "sha256": "bb0b1401c9bdfc6255b2e3f20d073e72079ad7527c54360dcfbec60a1ca5cc53"
+    },
+    {
+      "path": "logs/experiment.log",
+      "bytes": 2338,
+      "sha256": "89e4aa6d516b1dae563a5c8f1a29bfabbc1177ca6ecca0d607603b2024fff25f"
+    },
+    {
+      "path": "logs/matlab_iqa.log",
+      "bytes": 1096,
+      "sha256": "e26a42bbfe0b8bfb3d750515d42e74cfa4c806cfc472d50705aefb2619e2f9e8"
+    },
+    {
+      "path": "logs/sewer_content_audit.log",
+      "bytes": 1109,
+      "sha256": "ee5fa676a525fa48a8ad5cca23a0d23e799b4e5417a3fdf0c7bce1e9e4b229b7"
+    },
+    {
+      "path": "logs/water_supply_matlab_iqa.log",
+      "bytes": 411,
+      "sha256": "6dd90bf786912365ef2a2bbd72e4b58f232c11fa6d38293d70cd9edd8a7b3638"
+    }
+  ]
+}

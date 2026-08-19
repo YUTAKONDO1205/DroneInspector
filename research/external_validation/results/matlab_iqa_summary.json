@@ -1,0 +1,255 @@
+{
+  "datasets": {
+    "tack": {
+      "images": 156,
+      "observations": 1404,
+      "q_below_0_98_pct": 58.4045584045584,
+      "by_condition": [
+        {
+          "condition": "clean",
+          "n": 156,
+          "q_median": 0.99997456803811668,
+          "q_reject_0_98_pct": 27.564102564102566,
+          "piqe_median": 14.566668457796125,
+          "brisque_median": 31.1105301271664,
+          "niqe_median": 5.083862981183465
+        },
+        {
+          "condition": "gauss_blur_k5",
+          "n": 156,
+          "q_median": 0.90875051593671907,
+          "q_reject_0_98_pct": 63.46153846153846,
+          "piqe_median": 55.505583754586766,
+          "brisque_median": 48.527784569743062,
+          "niqe_median": 6.3883328164064643
+        },
+        {
+          "condition": "gauss_blur_k9",
+          "n": 156,
+          "q_median": 0.665218992095111,
+          "q_reject_0_98_pct": 91.666666666666657,
+          "piqe_median": 88.113621890332652,
+          "brisque_median": 53.283041175198626,
+          "niqe_median": 7.0705378230766334
+        },
+        {
+          "condition": "gauss_blur_k15",
+          "n": 156,
+          "q_median": 0.57494340329548521,
+          "q_reject_0_98_pct": 100,
+          "piqe_median": 100,
+          "brisque_median": 53.07809687644955,
+          "niqe_median": 7.77372177061277
+        },
+        {
+          "condition": "motion_blur_15",
+          "n": 156,
+          "q_median": 0.99221489975944022,
+          "q_reject_0_98_pct": 46.153846153846153,
+          "piqe_median": 71.53918768117849,
+          "brisque_median": 43.453232242668506,
+          "niqe_median": 7.1600707391252758
+        },
+        {
+          "condition": "motion_blur_25",
+          "n": 156,
+          "q_median": 0.89384952219154945,
+          "q_reject_0_98_pct": 65.384615384615387,
+          "piqe_median": 78.050157508269336,
+          "brisque_median": 43.458111971678328,
+          "niqe_median": 7.422507158510129
+        },
+        {
+          "condition": "underexpose_0.35",
+          "n": 156,
+          "q_median": 1,
+          "q_reject_0_98_pct": 17.307692307692307,
+          "piqe_median": 8.8893824821974583,
+          "brisque_median": 34.304493213756061,
+          "niqe_median": 4.87924372038237
+        },
+        {
+          "condition": "overexpose_2.2",
+          "n": 156,
+          "q_median": 0.0010000000000000005,
+          "q_reject_0_98_pct": 87.179487179487182,
+          "piqe_median": 58.75026448871008,
+          "brisque_median": 43.89167853901769,
+          "niqe_median": 8.4831986510863544
+        },
+        {
+          "condition": "lowcontrast_0.30",
+          "n": 156,
+          "q_median": 1,
+          "q_reject_0_98_pct": 26.923076923076923,
+          "piqe_median": 9.2041983811058223,
+          "brisque_median": 35.381264621364551,
+          "niqe_median": 5.2404872731491565
+        }
+      ]
+    },
+    "sewer_pipe": {
+      "images": 174,
+      "observations": 1566,
+      "q_below_0_98_pct": 56.194125159642404,
+      "by_condition": [
+        {
+          "condition": "clean",
+          "n": 174,
+          "q_median": 0.97386170664693172,
+          "q_reject_0_98_pct": 55.747126436781613,
+          "piqe_median": 36.059965087873458,
+          "brisque_median": 27.542147184989265,
+          "niqe_median": 4.5876184195695764
+        },
+        {
+          "condition": "gauss_blur_k5",
+          "n": 174,
+          "q_median": 0.99191942697316571,
+          "q_reject_0_98_pct": 37.356321839080458,
+          "piqe_median": 64.192669439262176,
+          "brisque_median": 45.979520022874937,
+          "niqe_median": 5.1576383798003054
+        },
+        {
+          "condition": "gauss_blur_k9",
+          "n": 174,
+          "q_median": 0.94365707529414,
+          "q_reject_0_98_pct": 66.0919540229885,
+          "piqe_median": 79.811215392435358,
+          "brisque_median": 52.746597650447654,
+          "niqe_median": 5.6558851631965119
+        },
+        {
+          "condition": "gauss_blur_k15",
+          "n": 174,
+          "q_median": 0.70085755187192811,
+          "q_reject_0_98_pct": 99.425287356321832,
+          "piqe_median": 93.1807065185514,
+          "brisque_median": 58.311299532437708,
+          "niqe_median": 6.504603257895667
+        },
+        {
+          "condition": "motion_blur_15",
+          "n": 174,
+          "q_median": 0.99763740968806447,
+          "q_reject_0_98_pct": 31.03448275862069,
+          "piqe_median": 76.028912207207924,
+          "brisque_median": 41.91954166326817,
+          "niqe_median": 5.38598064422403
+        },
+        {
+          "condition": "motion_blur_25",
+          "n": 174,
+          "q_median": 0.998279013246768,
+          "q_reject_0_98_pct": 27.586206896551722,
+          "piqe_median": 78.534917290511373,
+          "brisque_median": 43.0216162835397,
+          "niqe_median": 5.376739771957344
+        },
+        {
+          "condition": "underexpose_0.35",
+          "n": 174,
+          "q_median": 0.93154273103745977,
+          "q_reject_0_98_pct": 81.034482758620683,
+          "piqe_median": 35.237522644493595,
+          "brisque_median": 29.868089224701897,
+          "niqe_median": 4.4895664403569819
+        },
+        {
+          "condition": "overexpose_2.2",
+          "n": 174,
+          "q_median": 0.0010000000000000005,
+          "q_reject_0_98_pct": 100,
+          "piqe_median": 50.185894361631341,
+          "brisque_median": 37.583805411947878,
+          "niqe_median": 5.1762514710823151
+        },
+        {
+          "condition": "lowcontrast_0.30",
+          "n": 174,
+          "q_median": 1,
+          "q_reject_0_98_pct": 7.4712643678160928,
+          "piqe_median": 36.628467920488319,
+          "brisque_median": 31.693654311052313,
+          "niqe_median": 4.5168744950101409
+        }
+      ]
+    }
+  },
+  "tack_site_disjoint": {
+    "calibration_tunnels": "TA+TB",
+    "test_tunnel": "TC",
+    "clean_budget": 0.062,
+    "metrics": {
+      "qImage": {
+        "threshold": 0.001,
+        "test_clean_reject_pct": 0,
+        "test_degraded_reject_pct": 3.9473684210526314,
+        "test_n_clean": 38,
+        "test_n_degraded": 304,
+        "raw_selected_threshold": 0.0010000000000000005,
+        "comparison": "strict value < threshold"
+      },
+      "piqeScore": {
+        "threshold": 59.126554822566277,
+        "test_clean_reject_pct": 0,
+        "test_degraded_reject_pct": 61.184210526315788,
+        "test_n_clean": 38,
+        "test_n_degraded": 304,
+        "raw_selected_threshold": 59.126554822566277,
+        "comparison": "strict value > threshold"
+      },
+      "brisqueScore": {
+        "threshold": 45.985039177688591,
+        "test_clean_reject_pct": 5.2631578947368416,
+        "test_degraded_reject_pct": 44.40789473684211,
+        "test_n_clean": 38,
+        "test_n_degraded": 304,
+        "raw_selected_threshold": 45.985039177688591,
+        "comparison": "strict value > threshold"
+      },
+      "niqeScore": {
+        "threshold": 13.568619697305461,
+        "test_clean_reject_pct": 0,
+        "test_degraded_reject_pct": 0.98684210526315785,
+        "test_n_clean": 38,
+        "test_n_degraded": 304,
+        "raw_selected_threshold": 13.568619697305461,
+        "comparison": "strict value > threshold"
+      }
+    }
+  },
+  "matlab_version": "24.1.0.2603908 (R2024a) Update 3",
+  "release": "2024a",
+  "toolboxes": [
+    {
+      "name": "Image Processing Toolbox",
+      "version": "24.1"
+    },
+    {
+      "name": "MATLAB",
+      "version": "24.1"
+    },
+    {
+      "name": "Simulink",
+      "version": "24.1"
+    }
+  ],
+  "source_manifest": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_external_validation\\results\\data_manifest.csv",
+  "observation_rows": 2970,
+  "metric_implementations": {
+    "piqe": "MathWorks Image Processing Toolbox piqe",
+    "brisque": "MathWorks Image Processing Toolbox brisque",
+    "niqe": "MathWorks Image Processing Toolbox niqe"
+  },
+  "calibration_warning": [
+    "TACK thresholds use TA+TB synthetic-degradation labels and a 6.2% clean budget; ",
+    "TC is held out by tunnel. This is site-disjoint threshold transfer, not natural-degradation validation."
+  ],
+  "threshold_serialization_policy": [
+    "All threshold comparisons are strict. A selected q_image threshold within 16 ulp ",
+    "of the analytic three-factor floor candidate 1e-3 is serialized as literal 0.001; ",
+    "an assertion verifies that canonicalization does not change any in-memory decision."
+  ]
+}

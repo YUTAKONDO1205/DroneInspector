@@ -1,0 +1,44 @@
+﻿#SCENE_BEGIN
+camera_begin=0
+still_format=0
+--- frame 0
+mean=36.484174
+min=30
+max=61
+sd=3.761556
+rms_contrast=0.014751
+clip_frac=0.000000
+occupied_bins=5
+--- frame 1
+mean=36.443265
+min=30
+max=61
+sd=3.710790
+rms_contrast=0.014552
+clip_frac=0.000000
+occupied_bins=5
+--- frame 2
+mean=36.568301
+min=30
+max=62
+sd=3.751411
+rms_contrast=0.014711
+clip_frac=0.000000
+occupied_bins=5
+--- frame 3
+mean=36.653651
+min=30
+max=61
+sd=3.747404
+rms_contrast=0.014696
+clip_frac=0.000000
+occupied_bins=5
+--- frame 4
+mean=36.710474
+min=30
+max=62
+sd=3.763738
+rms_contrast=0.014760
+clip_frac=0.000000
+occupied_bins=5
+#SCENE_END

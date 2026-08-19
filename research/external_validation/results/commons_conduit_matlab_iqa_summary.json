@@ -1,0 +1,171 @@
+{
+  "status": "complete",
+  "scope": "standard-IQA pass over licensed conduit-interior crops",
+  "accuracy_claimed": false,
+  "dataset_level_validation_claimed": false,
+  "thresholds_retuned": false,
+  "reads_same_pixels_as_python_probe": true,
+  "counts": {
+    "images": 17,
+    "conditions": 9,
+    "observation_rows": 153
+  },
+  "q_min": 0.98,
+  "clean": {
+    "n": 17,
+    "q_median": 0.994109678629369,
+    "q_227_median": 0.99896391100931892,
+    "q_reject_count": 4,
+    "piqe_median": 23.847795845374804,
+    "brisque_median": 32.607613284034535,
+    "niqe_median": 3.1920584044188987
+  },
+  "degraded": {
+    "n": 136,
+    "q_median": 0.77210191331362976,
+    "q_reject_count": 112,
+    "piqe_median": 74.1105646841663,
+    "brisque_median": 45.476952523488784,
+    "niqe_median": 5.1896694836202553
+  },
+  "by_condition": [
+    {
+      "condition": "clean",
+      "n": 17,
+      "q_median": 0.994109678629369,
+      "q_227_median": 0.99896391100931892,
+      "q_reject_count": 4,
+      "q_227_reject_count": 2,
+      "piqe_median": 23.847795845374804,
+      "brisque_median": 32.607613284034535,
+      "niqe_median": 3.1920584044188987
+    },
+    {
+      "condition": "gauss_blur_k5",
+      "n": 17,
+      "q_median": 0.91831354724005942,
+      "q_227_median": 0.9988990840552695,
+      "q_reject_count": 12,
+      "q_227_reject_count": 2,
+      "piqe_median": 66.413489007661681,
+      "brisque_median": 46.267078741803417,
+      "niqe_median": 5.1209707709783414
+    },
+    {
+      "condition": "gauss_blur_k9",
+      "n": 17,
+      "q_median": 0.7242023115470545,
+      "q_227_median": 0.99896391100931892,
+      "q_reject_count": 15,
+      "q_227_reject_count": 1,
+      "piqe_median": 84.631447996726337,
+      "brisque_median": 53.436956137618154,
+      "niqe_median": 6.13235305577439
+    },
+    {
+      "condition": "gauss_blur_k15",
+      "n": 17,
+      "q_median": 0.59915183727225241,
+      "q_227_median": 0.99896391100931892,
+      "q_reject_count": 17,
+      "q_227_reject_count": 1,
+      "piqe_median": 93.062159417433023,
+      "brisque_median": 56.114935453827187,
+      "niqe_median": 6.9299987811354589
+    },
+    {
+      "condition": "motion_blur_15",
+      "n": 17,
+      "q_median": 0.84483555620898332,
+      "q_227_median": 0.99902872955067468,
+      "q_reject_count": 13,
+      "q_227_reject_count": 1,
+      "piqe_median": 77.987260189971082,
+      "brisque_median": 44.3648496247906,
+      "niqe_median": 5.5650103817537682
+    },
+    {
+      "condition": "motion_blur_25",
+      "n": 17,
+      "q_median": 0.76584189085972121,
+      "q_227_median": 0.9996764528657216,
+      "q_reject_count": 15,
+      "q_227_reject_count": 1,
+      "piqe_median": 82.110704975214944,
+      "brisque_median": 45.7088059940078,
+      "niqe_median": 5.5705961799654951
+    },
+    {
+      "condition": "underexpose_0.35",
+      "n": 17,
+      "q_median": 0.94006349557481483,
+      "q_227_median": 0.9998706062728574,
+      "q_reject_count": 12,
+      "q_227_reject_count": 4,
+      "piqe_median": 35.111661669175511,
+      "brisque_median": 37.632140218445,
+      "niqe_median": 3.2546461761379963
+    },
+    {
+      "condition": "overexpose_2.2",
+      "n": 17,
+      "q_median": 0.0010000000000000005,
+      "q_227_median": 0.0010000000000000005,
+      "q_reject_count": 17,
+      "q_227_reject_count": 17,
+      "piqe_median": 34.903299792413335,
+      "brisque_median": 41.620938013735461,
+      "niqe_median": 3.6188776773951807
+    },
+    {
+      "condition": "lowcontrast_0.30",
+      "n": 17,
+      "q_median": 0.87689187472644048,
+      "q_227_median": 1,
+      "q_reject_count": 11,
+      "q_227_reject_count": 0,
+      "piqe_median": 36.546985884595749,
+      "brisque_median": 39.26678609974946,
+      "niqe_median": 3.4530663301604858
+    }
+  ],
+  "by_stratum_clean": [
+    {
+      "stratum": "lined_barrel",
+      "n_clean": 9,
+      "q_median": 0.98235174992418806,
+      "piqe_median": 28.775116439839284,
+      "brisque_median": 36.875902424625536,
+      "niqe_median": 3.1799015466997878
+    },
+    {
+      "stratum": "modern_utility_tunnel",
+      "n_clean": 1,
+      "q_median": 0.7881470853763608,
+      "piqe_median": 23.847795845374804,
+      "brisque_median": 28.320189637833113,
+      "niqe_median": 4.5555532264617176
+    },
+    {
+      "stratum": "unlined_or_timbered_bore",
+      "n_clean": 7,
+      "q_median": 0.99923890946739924,
+      "piqe_median": 18.692350666987057,
+      "brisque_median": 31.446499078246521,
+      "niqe_median": 3.1920584044188987
+    }
+  ],
+  "matlab_version": "24.1.0.2603908 (R2024a) Update 3",
+  "release": "2024a",
+  "metric_implementations": {
+    "piqe": "MathWorks Image Processing Toolbox piqe",
+    "brisque": "MathWorks Image Processing Toolbox brisque",
+    "niqe": "MathWorks Image Processing Toolbox niqe"
+  },
+  "limitations": [
+    "Sixteen of seventeen images are archival monochrome film scans; their grain and tonal response are not those of a modern inspection camera.",
+    "The set carries no crack labels, so no accuracy or transfer performance is computed.",
+    "The independent unit is the base image (n=17); nine conditions multiply observations, not units.",
+    "BRISQUE and NIQE ship with models fitted to natural photographic imagery and are used here without retraining."
+  ]
+}

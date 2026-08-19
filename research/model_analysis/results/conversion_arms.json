@@ -1,0 +1,67 @@
+{
+  "n_inputs": 24,
+  "seed": 20260809,
+  "input": "uniform random float32 in [0,1), 160x160x3 (no dataset image is used)",
+  "tf_version": "2.20.0",
+  "keras_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+  "arms": {
+    "A_keras": {
+      "bytes": null
+    },
+    "B_float32_tflite": {
+      "bytes": 8870744,
+      "dtype_census": {
+        "float32": 178,
+        "int32": 1
+      },
+      "sha256": "614177e4f9a0ef7e8d24eae3f40ca5365259e1389ca93475a6f2bf84e4ab4e10"
+    },
+    "C_dynamic_range_int8_tflite": {
+      "bytes": 2508992,
+      "dtype_census": {
+        "float32": 144,
+        "int32": 16,
+        "int8": 64
+      },
+      "sha256": "2213b1f302ca8afcfc855d3292fa1e46a017d7cd7ff0af78a079c3487665ce2a"
+    },
+    "D_shipped_artifact": {
+      "bytes": 2508992,
+      "dtype_census": {
+        "float32": 144,
+        "int32": 16,
+        "int8": 64
+      },
+      "sha256": "7b1755d363eeb12d2cfcc5bf03a4ff5e7345ed454bb6d37000fe50affa6f4be3",
+      "path": "C:\\Users\\PC_User\\DroneInspector\\crack_classifier_mobilenetv2.tflite"
+    }
+  },
+  "score_differences": {
+    "A_vs_B_conversion_only": {
+      "median": 2.4121254682540894e-07,
+      "max": 5.774199962615967e-07,
+      "mean": 2.4633482098579407e-07
+    },
+    "A_vs_D_conversion_plus_quantization": {
+      "median": 0.002838706597685814,
+      "max": 0.010448800399899483,
+      "mean": 0.00422386828965197
+    },
+    "B_vs_D": {
+      "median": 0.002838883548974991,
+      "max": 0.010449035093188286,
+      "mean": 0.00422405331240346
+    },
+    "C_vs_D_our_quantization_vs_shipped": {
+      "median": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+    },
+    "A_vs_C": {
+      "median": 0.002838706597685814,
+      "max": 0.010448800399899483,
+      "mean": 0.00422386828965197
+    }
+  },
+  "size_ratio_f32_over_shipped": 3.535580822896207
+}

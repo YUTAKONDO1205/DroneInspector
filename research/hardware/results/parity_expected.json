@@ -1,0 +1,129 @@
+{
+  "generator": "make_parity_fixtures.py",
+  "reference": {
+    "L_ref": 10.142954279589901,
+    "C_ref": 0.019227809594786666,
+    "T_clip": 0.1,
+    "basis": "Negative(smooth-surface) clean p5"
+  },
+  "q_min": 0.98,
+  "opencv": "4.13.0",
+  "numpy": "2.4.4",
+  "note": "lap = cv2.Laplacian(gray, CV_64F) ksize=1, border=BORDER_REFLECT_101; lap_var/std are population (ddof=0) over all pixels including the border.",
+  "fixtures": [
+    {
+      "name": "golden_flat128",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "lap_var": 0.0,
+      "rms_contrast": 0.0,
+      "clip_frac": 0.0,
+      "q_image": 1.0000000000000008e-06
+    },
+    {
+      "name": "golden_stripes",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "lap_var": 260100.0,
+      "rms_contrast": 0.5,
+      "clip_frac": 1.0,
+      "q_image": 0.0010000000000000005
+    },
+    {
+      "name": "golden_halves",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "lap_var": 2450.0,
+      "rms_contrast": 0.27450980392156865,
+      "clip_frac": 0.0,
+      "q_image": 1.0
+    },
+    {
+      "name": "fx_n_00017_clean",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "clean",
+      "source_relpath": "Negative/00017.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 51.227040288327984,
+      "rms_contrast": 0.06687813093680861,
+      "clip_frac": 0.0012032059616914747,
+      "q_image": 0.9959731194604674
+    },
+    {
+      "name": "fx_n_00017_gauss_blur_k15",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "gauss_blur_k15",
+      "source_relpath": "Negative/00017.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 2.415707614194099,
+      "rms_contrast": 0.05624375509567318,
+      "clip_frac": 0.0,
+      "q_image": 0.619859554942957
+    },
+    {
+      "name": "fx_n_00017_lowcontrast_030",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "lowcontrast_0.30",
+      "source_relpath": "Negative/00017.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 6.168892952290522,
+      "rms_contrast": 0.020091710723332913,
+      "clip_frac": 0.0,
+      "q_image": 0.8472552242269767
+    },
+    {
+      "name": "fx_p_00006_clean",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "clean",
+      "source_relpath": "Positive/00006.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 47.053211849732755,
+      "rms_contrast": 0.05167988494378678,
+      "clip_frac": 0.0,
+      "q_image": 1.0
+    },
+    {
+      "name": "fx_p_00006_motion_blur_25",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "motion_blur_25",
+      "source_relpath": "Positive/00006.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 2.293950743676525,
+      "rms_contrast": 0.03272482004201275,
+      "clip_frac": 0.0,
+      "q_image": 0.6092654347928064
+    },
+    {
+      "name": "fx_p_00006_underexpose_035",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "underexpose_0.35",
+      "source_relpath": "Positive/00006.jpg",
+      "w": 227,
+      "h": 227,
+      "lap_var": 7.01820329623722,
+      "rms_contrast": 0.01805694150820855,
+      "clip_frac": 0.0,
+      "q_image": 0.8661476902695834
+    }
+  ]
+}

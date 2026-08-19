@@ -1,0 +1,4467 @@
+{
+  "definition": {
+    "population": "clean を除く 8 劣化条件のプール",
+    "reject": "q < q_min",
+    "class_gap": "(negative の棄却率) - (positive の棄却率), pt",
+    "q_min": 0.98,
+    "components_source": "components_1000.csv 経路A (RGB劣化 -> RGB2GRAY)",
+    "floor_eps": 1e-09
+  },
+  "reconstruction_error": {
+    "main_1000_vs_q_image_recomputed": 2.831068712794149e-15,
+    "main_1000_vs_q_image_original": 4.999260184712639e-07,
+    "sample_596_vs_q_image": 1.5709371812944184e-05
+  },
+  "pooled_degraded": {
+    "main_1000": {
+      "n": 8000,
+      "n_neg": 4000,
+      "n_pos": 4000,
+      "base_coverage_pct": 84.26249999999999,
+      "fixed_threshold": {
+        "all3": {
+          "threshold": 0.98,
+          "n_rej_neg": 3877,
+          "n_neg": 4000,
+          "n_rej_pos": 2864,
+          "n_pos": 4000,
+          "rej_neg_pct": 96.925,
+          "rej_pos_pct": 71.6,
+          "gap_pt": 25.324999999999996,
+          "coverage_pct": 84.26249999999999
+        },
+        "drop_sharp": {
+          "threshold": 0.98,
+          "n_rej_neg": 1881,
+          "n_neg": 4000,
+          "n_rej_pos": 587,
+          "n_pos": 4000,
+          "rej_neg_pct": 47.025,
+          "rej_pos_pct": 14.674999999999999,
+          "gap_pt": 32.35,
+          "coverage_pct": 30.85
+        },
+        "drop_contr": {
+          "threshold": 0.98,
+          "n_rej_neg": 3856,
+          "n_neg": 4000,
+          "n_rej_pos": 2907,
+          "n_pos": 4000,
+          "rej_neg_pct": 96.39999999999999,
+          "rej_pos_pct": 72.675,
+          "gap_pt": 23.724999999999998,
+          "coverage_pct": 84.5375
+        },
+        "drop_clip": {
+          "threshold": 0.98,
+          "n_rej_neg": 3874,
+          "n_neg": 4000,
+          "n_rej_pos": 2397,
+          "n_pos": 4000,
+          "rej_neg_pct": 96.85000000000001,
+          "rej_pos_pct": 59.925,
+          "gap_pt": 36.925000000000004,
+          "coverage_pct": 78.3875
+        }
+      },
+      "equal_coverage": {
+        "all3": {
+          "threshold": 0.9800565652107535,
+          "n_rej_neg": 3877,
+          "n_neg": 4000,
+          "n_rej_pos": 2864,
+          "n_pos": 4000,
+          "rej_neg_pct": 96.925,
+          "rej_pos_pct": 71.6,
+          "gap_pt": 25.324999999999996,
+          "coverage_pct": 84.26249999999999,
+          "target_coverage_pct": 84.26249999999999,
+          "max_attainable_coverage_pct": 89.0,
+          "coverage_attained": true
+        },
+        "drop_sharp": {
+          "threshold": 1.0,
+          "n_rej_neg": 2045,
+          "n_neg": 4000,
+          "n_rej_pos": 945,
+          "n_pos": 4000,
+          "rej_neg_pct": 51.125,
+          "rej_pos_pct": 23.625,
+          "gap_pt": 27.500000000000004,
+          "coverage_pct": 37.375,
+          "target_coverage_pct": 84.26249999999999,
+          "max_attainable_coverage_pct": 37.375,
+          "coverage_attained": false
+        },
+        "drop_contr": {
+          "threshold": 0.975849186091687,
+          "n_rej_neg": 3850,
+          "n_neg": 4000,
+          "n_rej_pos": 2891,
+          "n_pos": 4000,
+          "rej_neg_pct": 96.25,
+          "rej_pos_pct": 72.275,
+          "gap_pt": 23.974999999999998,
+          "coverage_pct": 84.26249999999999,
+          "target_coverage_pct": 84.26249999999999,
+          "max_attainable_coverage_pct": 88.5125,
+          "coverage_attained": true
+        },
+        "drop_clip": {
+          "threshold": 1.0,
+          "n_rej_neg": 3891,
+          "n_neg": 4000,
+          "n_rej_pos": 2475,
+          "n_pos": 4000,
+          "rej_neg_pct": 97.275,
+          "rej_pos_pct": 61.875,
+          "gap_pt": 35.4,
+          "coverage_pct": 79.57499999999999,
+          "target_coverage_pct": 84.26249999999999,
+          "max_attainable_coverage_pct": 79.57499999999999,
+          "coverage_attained": false
+        }
+      },
+      "matched_coverage": {
+        "drop_sharp": {
+          "target_coverage_pct": 37.375,
+          "all3": {
+            "threshold": 0.6378373688464014,
+            "n_rej_neg": 2279,
+            "n_neg": 4000,
+            "n_rej_pos": 711,
+            "n_pos": 4000,
+            "rej_neg_pct": 56.974999999999994,
+            "rej_pos_pct": 17.775,
+            "gap_pt": 39.2,
+            "coverage_pct": 37.375,
+            "target_coverage_pct": 37.375,
+            "max_attainable_coverage_pct": 89.0,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 1.0,
+            "n_rej_neg": 2045,
+            "n_neg": 4000,
+            "n_rej_pos": 945,
+            "n_pos": 4000,
+            "rej_neg_pct": 51.125,
+            "rej_pos_pct": 23.625,
+            "gap_pt": 27.500000000000004,
+            "coverage_pct": 37.375,
+            "target_coverage_pct": 37.375,
+            "max_attainable_coverage_pct": 37.375,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": -11.7
+        },
+        "drop_contr": {
+          "target_coverage_pct": 84.26249999999999,
+          "all3": {
+            "threshold": 0.9800565652107535,
+            "n_rej_neg": 3877,
+            "n_neg": 4000,
+            "n_rej_pos": 2864,
+            "n_pos": 4000,
+            "rej_neg_pct": 96.925,
+            "rej_pos_pct": 71.6,
+            "gap_pt": 25.324999999999996,
+            "coverage_pct": 84.26249999999999,
+            "target_coverage_pct": 84.26249999999999,
+            "max_attainable_coverage_pct": 89.0,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 0.975849186091687,
+            "n_rej_neg": 3850,
+            "n_neg": 4000,
+            "n_rej_pos": 2891,
+            "n_pos": 4000,
+            "rej_neg_pct": 96.25,
+            "rej_pos_pct": 72.275,
+            "gap_pt": 23.974999999999998,
+            "coverage_pct": 84.26249999999999,
+            "target_coverage_pct": 84.26249999999999,
+            "max_attainable_coverage_pct": 88.5125,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": -1.3499999999999979
+        },
+        "drop_clip": {
+          "target_coverage_pct": 79.57499999999999,
+          "all3": {
+            "threshold": 0.9345056587059912,
+            "n_rej_neg": 3811,
+            "n_neg": 4000,
+            "n_rej_pos": 2555,
+            "n_pos": 4000,
+            "rej_neg_pct": 95.275,
+            "rej_pos_pct": 63.87500000000001,
+            "gap_pt": 31.4,
+            "coverage_pct": 79.57499999999999,
+            "target_coverage_pct": 79.57499999999999,
+            "max_attainable_coverage_pct": 89.0,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 1.0,
+            "n_rej_neg": 3891,
+            "n_neg": 4000,
+            "n_rej_pos": 2475,
+            "n_pos": 4000,
+            "rej_neg_pct": 97.275,
+            "rej_pos_pct": 61.875,
+            "gap_pt": 35.4,
+            "coverage_pct": 79.57499999999999,
+            "target_coverage_pct": 79.57499999999999,
+            "max_attainable_coverage_pct": 79.57499999999999,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": 4.0
+        }
+      },
+      "auc": {
+        "all3": 0.78191384375,
+        "drop_sharp": 0.646327875,
+        "drop_contr": 0.75123775,
+        "drop_clip": 0.88526728125
+      }
+    },
+    "sample_596": {
+      "n": 4800,
+      "n_neg": 2400,
+      "n_pos": 2400,
+      "base_coverage_pct": 81.27083333333334,
+      "fixed_threshold": {
+        "all3": {
+          "threshold": 0.98,
+          "n_rej_neg": 2326,
+          "n_neg": 2400,
+          "n_rej_pos": 1575,
+          "n_pos": 2400,
+          "rej_neg_pct": 96.91666666666666,
+          "rej_pos_pct": 65.625,
+          "gap_pt": 31.291666666666668,
+          "coverage_pct": 81.27083333333334
+        },
+        "drop_sharp": {
+          "threshold": 0.98,
+          "n_rej_neg": 1170,
+          "n_neg": 2400,
+          "n_rej_pos": 338,
+          "n_pos": 2400,
+          "rej_neg_pct": 48.75,
+          "rej_pos_pct": 14.083333333333334,
+          "gap_pt": 34.66666666666667,
+          "coverage_pct": 31.416666666666664
+        },
+        "drop_contr": {
+          "threshold": 0.98,
+          "n_rej_neg": 2305,
+          "n_neg": 2400,
+          "n_rej_pos": 1590,
+          "n_pos": 2400,
+          "rej_neg_pct": 96.04166666666667,
+          "rej_pos_pct": 66.25,
+          "gap_pt": 29.791666666666668,
+          "coverage_pct": 81.14583333333333
+        },
+        "drop_clip": {
+          "threshold": 0.98,
+          "n_rej_neg": 2320,
+          "n_neg": 2400,
+          "n_rej_pos": 1283,
+          "n_pos": 2400,
+          "rej_neg_pct": 96.66666666666667,
+          "rej_pos_pct": 53.45833333333333,
+          "gap_pt": 43.20833333333333,
+          "coverage_pct": 75.0625
+        }
+      },
+      "equal_coverage": {
+        "all3": {
+          "threshold": 0.9807414907521961,
+          "n_rej_neg": 2326,
+          "n_neg": 2400,
+          "n_rej_pos": 1575,
+          "n_pos": 2400,
+          "rej_neg_pct": 96.91666666666666,
+          "rej_pos_pct": 65.625,
+          "gap_pt": 31.291666666666668,
+          "coverage_pct": 81.27083333333334,
+          "target_coverage_pct": 81.27083333333334,
+          "max_attainable_coverage_pct": 86.0625,
+          "coverage_attained": true
+        },
+        "drop_sharp": {
+          "threshold": 1.0,
+          "n_rej_neg": 1287,
+          "n_neg": 2400,
+          "n_rej_pos": 571,
+          "n_pos": 2400,
+          "rej_neg_pct": 53.625,
+          "rej_pos_pct": 23.791666666666668,
+          "gap_pt": 29.833333333333336,
+          "coverage_pct": 38.708333333333336,
+          "target_coverage_pct": 81.27083333333334,
+          "max_attainable_coverage_pct": 38.708333333333336,
+          "coverage_attained": false
+        },
+        "drop_contr": {
+          "threshold": 0.9825422872068865,
+          "n_rej_neg": 2306,
+          "n_neg": 2400,
+          "n_rej_pos": 1595,
+          "n_pos": 2400,
+          "rej_neg_pct": 96.08333333333333,
+          "rej_pos_pct": 66.45833333333333,
+          "gap_pt": 29.625,
+          "coverage_pct": 81.27083333333334,
+          "target_coverage_pct": 81.27083333333334,
+          "max_attainable_coverage_pct": 85.58333333333333,
+          "coverage_attained": true
+        },
+        "drop_clip": {
+          "threshold": 1.0,
+          "n_rej_neg": 2329,
+          "n_neg": 2400,
+          "n_rej_pos": 1328,
+          "n_pos": 2400,
+          "rej_neg_pct": 97.04166666666667,
+          "rej_pos_pct": 55.333333333333336,
+          "gap_pt": 41.70833333333333,
+          "coverage_pct": 76.1875,
+          "target_coverage_pct": 81.27083333333334,
+          "max_attainable_coverage_pct": 76.1875,
+          "coverage_attained": false
+        }
+      },
+      "matched_coverage": {
+        "drop_sharp": {
+          "target_coverage_pct": 38.708333333333336,
+          "all3": {
+            "threshold": 0.6453220525000405,
+            "n_rej_neg": 1429,
+            "n_neg": 2400,
+            "n_rej_pos": 429,
+            "n_pos": 2400,
+            "rej_neg_pct": 59.54166666666667,
+            "rej_pos_pct": 17.875,
+            "gap_pt": 41.66666666666667,
+            "coverage_pct": 38.708333333333336,
+            "target_coverage_pct": 38.708333333333336,
+            "max_attainable_coverage_pct": 86.0625,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 1.0,
+            "n_rej_neg": 1287,
+            "n_neg": 2400,
+            "n_rej_pos": 571,
+            "n_pos": 2400,
+            "rej_neg_pct": 53.625,
+            "rej_pos_pct": 23.791666666666668,
+            "gap_pt": 29.833333333333336,
+            "coverage_pct": 38.708333333333336,
+            "target_coverage_pct": 38.708333333333336,
+            "max_attainable_coverage_pct": 38.708333333333336,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": -11.833333333333336
+        },
+        "drop_contr": {
+          "target_coverage_pct": 81.27083333333334,
+          "all3": {
+            "threshold": 0.9807414907521961,
+            "n_rej_neg": 2326,
+            "n_neg": 2400,
+            "n_rej_pos": 1575,
+            "n_pos": 2400,
+            "rej_neg_pct": 96.91666666666666,
+            "rej_pos_pct": 65.625,
+            "gap_pt": 31.291666666666668,
+            "coverage_pct": 81.27083333333334,
+            "target_coverage_pct": 81.27083333333334,
+            "max_attainable_coverage_pct": 86.0625,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 0.9825422872068865,
+            "n_rej_neg": 2306,
+            "n_neg": 2400,
+            "n_rej_pos": 1595,
+            "n_pos": 2400,
+            "rej_neg_pct": 96.08333333333333,
+            "rej_pos_pct": 66.45833333333333,
+            "gap_pt": 29.625,
+            "coverage_pct": 81.27083333333334,
+            "target_coverage_pct": 81.27083333333334,
+            "max_attainable_coverage_pct": 85.58333333333333,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": -1.6666666666666679
+        },
+        "drop_clip": {
+          "target_coverage_pct": 76.1875,
+          "all3": {
+            "threshold": 0.9248896436603473,
+            "n_rej_neg": 2277,
+            "n_neg": 2400,
+            "n_rej_pos": 1380,
+            "n_pos": 2400,
+            "rej_neg_pct": 94.875,
+            "rej_pos_pct": 57.49999999999999,
+            "gap_pt": 37.375,
+            "coverage_pct": 76.1875,
+            "target_coverage_pct": 76.1875,
+            "max_attainable_coverage_pct": 86.0625,
+            "coverage_attained": true
+          },
+          "ablated": {
+            "threshold": 1.0,
+            "n_rej_neg": 2329,
+            "n_neg": 2400,
+            "n_rej_pos": 1328,
+            "n_pos": 2400,
+            "rej_neg_pct": 97.04166666666667,
+            "rej_pos_pct": 55.333333333333336,
+            "gap_pt": 41.70833333333333,
+            "coverage_pct": 76.1875,
+            "target_coverage_pct": 76.1875,
+            "max_attainable_coverage_pct": 76.1875,
+            "coverage_attained": true
+          },
+          "delta_gap_pt": 4.333333333333329
+        }
+      },
+      "auc": {
+        "all3": 0.7933130208333333,
+        "drop_sharp": 0.6588036458333333,
+        "drop_contr": 0.763934375,
+        "drop_clip": 0.89615078125
+      }
+    }
+  },
+  "per_condition": {
+    "main_1000": {
+      "gauss_blur_k5": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 59.199999999999996,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 442,
+            "n_neg": 500,
+            "n_rej_pos": 150,
+            "n_pos": 500,
+            "rej_neg_pct": 88.4,
+            "rej_pos_pct": 30.0,
+            "gap_pt": 58.4,
+            "coverage_pct": 59.199999999999996
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 46,
+            "n_neg": 500,
+            "n_rej_pos": 15,
+            "n_pos": 500,
+            "rej_neg_pct": 9.2,
+            "rej_pos_pct": 3.0,
+            "gap_pt": 6.2,
+            "coverage_pct": 6.1
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 446,
+            "n_neg": 500,
+            "n_rej_pos": 167,
+            "n_pos": 500,
+            "rej_neg_pct": 89.2,
+            "rej_pos_pct": 33.4,
+            "gap_pt": 55.800000000000004,
+            "coverage_pct": 61.3
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 446,
+            "n_neg": 500,
+            "n_rej_pos": 153,
+            "n_pos": 500,
+            "rej_neg_pct": 89.2,
+            "rej_pos_pct": 30.599999999999998,
+            "gap_pt": 58.599999999999994,
+            "coverage_pct": 59.9
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9802788797139763,
+            "n_rej_neg": 442,
+            "n_neg": 500,
+            "n_rej_pos": 150,
+            "n_pos": 500,
+            "rej_neg_pct": 88.4,
+            "rej_pos_pct": 30.0,
+            "gap_pt": 58.4,
+            "coverage_pct": 59.199999999999996,
+            "target_coverage_pct": 59.199999999999996,
+            "max_attainable_coverage_pct": 69.89999999999999,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 93,
+            "n_neg": 500,
+            "n_rej_pos": 91,
+            "n_pos": 500,
+            "rej_neg_pct": 18.6,
+            "rej_pos_pct": 18.2,
+            "gap_pt": 0.4,
+            "coverage_pct": 18.4,
+            "target_coverage_pct": 59.199999999999996,
+            "max_attainable_coverage_pct": 18.4,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9705646484953225,
+            "n_rej_neg": 442,
+            "n_neg": 500,
+            "n_rej_pos": 150,
+            "n_pos": 500,
+            "rej_neg_pct": 88.4,
+            "rej_pos_pct": 30.0,
+            "gap_pt": 58.4,
+            "coverage_pct": 59.199999999999996,
+            "target_coverage_pct": 59.199999999999996,
+            "max_attainable_coverage_pct": 69.89999999999999,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.976807083428077,
+            "n_rej_neg": 444,
+            "n_neg": 500,
+            "n_rej_pos": 148,
+            "n_pos": 500,
+            "rej_neg_pct": 88.8,
+            "rej_pos_pct": 29.599999999999998,
+            "gap_pt": 59.199999999999996,
+            "coverage_pct": 59.199999999999996,
+            "target_coverage_pct": 59.199999999999996,
+            "max_attainable_coverage_pct": 61.6,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 18.4,
+            "all3": {
+              "threshold": 0.7267407106616768,
+              "n_rej_neg": 183,
+              "n_neg": 500,
+              "n_rej_pos": 1,
+              "n_pos": 500,
+              "rej_neg_pct": 36.6,
+              "rej_pos_pct": 0.2,
+              "gap_pt": 36.4,
+              "coverage_pct": 18.4,
+              "target_coverage_pct": 18.4,
+              "max_attainable_coverage_pct": 69.89999999999999,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 93,
+              "n_neg": 500,
+              "n_rej_pos": 91,
+              "n_pos": 500,
+              "rej_neg_pct": 18.6,
+              "rej_pos_pct": 18.2,
+              "gap_pt": 0.4,
+              "coverage_pct": 18.4,
+              "target_coverage_pct": 18.4,
+              "max_attainable_coverage_pct": 18.4,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -36.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 59.199999999999996,
+            "all3": {
+              "threshold": 0.9802788797139763,
+              "n_rej_neg": 442,
+              "n_neg": 500,
+              "n_rej_pos": 150,
+              "n_pos": 500,
+              "rej_neg_pct": 88.4,
+              "rej_pos_pct": 30.0,
+              "gap_pt": 58.4,
+              "coverage_pct": 59.199999999999996,
+              "target_coverage_pct": 59.199999999999996,
+              "max_attainable_coverage_pct": 69.89999999999999,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9705646484953225,
+              "n_rej_neg": 442,
+              "n_neg": 500,
+              "n_rej_pos": 150,
+              "n_pos": 500,
+              "rej_neg_pct": 88.4,
+              "rej_pos_pct": 30.0,
+              "gap_pt": 58.4,
+              "coverage_pct": 59.199999999999996,
+              "target_coverage_pct": 59.199999999999996,
+              "max_attainable_coverage_pct": 69.89999999999999,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 59.199999999999996,
+            "all3": {
+              "threshold": 0.9802788797139763,
+              "n_rej_neg": 442,
+              "n_neg": 500,
+              "n_rej_pos": 150,
+              "n_pos": 500,
+              "rej_neg_pct": 88.4,
+              "rej_pos_pct": 30.0,
+              "gap_pt": 58.4,
+              "coverage_pct": 59.199999999999996,
+              "target_coverage_pct": 59.199999999999996,
+              "max_attainable_coverage_pct": 69.89999999999999,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.976807083428077,
+              "n_rej_neg": 444,
+              "n_neg": 500,
+              "n_rej_pos": 148,
+              "n_pos": 500,
+              "rej_neg_pct": 88.8,
+              "rej_pos_pct": 29.599999999999998,
+              "gap_pt": 59.199999999999996,
+              "coverage_pct": 59.199999999999996,
+              "target_coverage_pct": 59.199999999999996,
+              "max_attainable_coverage_pct": 61.6,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.7999999999999972
+          }
+        },
+        "auc": {
+          "all3": 0.900282,
+          "drop_sharp": 0.509008,
+          "drop_contr": 0.900042,
+          "drop_clip": 0.901024
+        }
+      },
+      "gauss_blur_k9": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 98.4,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 484,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 96.8,
+            "gap_pt": 3.2,
+            "coverage_pct": 98.4
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 66,
+            "n_neg": 500,
+            "n_rej_pos": 7,
+            "n_pos": 500,
+            "rej_neg_pct": 13.200000000000001,
+            "rej_pos_pct": 1.4000000000000001,
+            "gap_pt": 11.799999999999999,
+            "coverage_pct": 7.3
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 486,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 97.2,
+            "gap_pt": 2.8000000000000003,
+            "coverage_pct": 98.6
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 486,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 97.2,
+            "gap_pt": 2.8000000000000003,
+            "coverage_pct": 98.6
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9804111244454266,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 484,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 96.8,
+            "gap_pt": 3.2,
+            "coverage_pct": 98.4,
+            "target_coverage_pct": 98.4,
+            "max_attainable_coverage_pct": 99.1,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 93,
+            "n_neg": 500,
+            "n_rej_pos": 46,
+            "n_pos": 500,
+            "rej_neg_pct": 18.6,
+            "rej_pos_pct": 9.2,
+            "gap_pt": 9.4,
+            "coverage_pct": 13.900000000000002,
+            "target_coverage_pct": 98.4,
+            "max_attainable_coverage_pct": 13.900000000000002,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9707610564655871,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 484,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 96.8,
+            "gap_pt": 3.2,
+            "coverage_pct": 98.4,
+            "target_coverage_pct": 98.4,
+            "max_attainable_coverage_pct": 99.1,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9750224188993967,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 484,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 96.8,
+            "gap_pt": 3.2,
+            "coverage_pct": 98.4,
+            "target_coverage_pct": 98.4,
+            "max_attainable_coverage_pct": 99.0,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 13.900000000000002,
+            "all3": {
+              "threshold": 0.5961078478018312,
+              "n_rej_neg": 138,
+              "n_neg": 500,
+              "n_rej_pos": 1,
+              "n_pos": 500,
+              "rej_neg_pct": 27.6,
+              "rej_pos_pct": 0.2,
+              "gap_pt": 27.400000000000002,
+              "coverage_pct": 13.900000000000002,
+              "target_coverage_pct": 13.900000000000002,
+              "max_attainable_coverage_pct": 99.1,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 93,
+              "n_neg": 500,
+              "n_rej_pos": 46,
+              "n_pos": 500,
+              "rej_neg_pct": 18.6,
+              "rej_pos_pct": 9.2,
+              "gap_pt": 9.4,
+              "coverage_pct": 13.900000000000002,
+              "target_coverage_pct": 13.900000000000002,
+              "max_attainable_coverage_pct": 13.900000000000002,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -18.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 98.4,
+            "all3": {
+              "threshold": 0.9804111244454266,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 484,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 96.8,
+              "gap_pt": 3.2,
+              "coverage_pct": 98.4,
+              "target_coverage_pct": 98.4,
+              "max_attainable_coverage_pct": 99.1,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9707610564655871,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 484,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 96.8,
+              "gap_pt": 3.2,
+              "coverage_pct": 98.4,
+              "target_coverage_pct": 98.4,
+              "max_attainable_coverage_pct": 99.1,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 98.4,
+            "all3": {
+              "threshold": 0.9804111244454266,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 484,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 96.8,
+              "gap_pt": 3.2,
+              "coverage_pct": 98.4,
+              "target_coverage_pct": 98.4,
+              "max_attainable_coverage_pct": 99.1,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9750224188993967,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 484,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 96.8,
+              "gap_pt": 3.2,
+              "coverage_pct": 98.4,
+              "target_coverage_pct": 98.4,
+              "max_attainable_coverage_pct": 99.0,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.926732,
+          "drop_sharp": 0.552548,
+          "drop_contr": 0.926428,
+          "drop_clip": 0.92704
+        }
+      },
+      "gauss_blur_k15": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 100.0,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 99,
+            "n_neg": 500,
+            "n_rej_pos": 4,
+            "n_pos": 500,
+            "rej_neg_pct": 19.8,
+            "rej_pos_pct": 0.8,
+            "gap_pt": 19.0,
+            "coverage_pct": 10.299999999999999
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.810745765704266,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.9,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0000000000000002,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 14.7,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 0.7300070154012472,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.9,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.7300070154012472,
+            "n_rej_neg": 500,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.9,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 14.7,
+            "all3": {
+              "threshold": 0.5482176851877757,
+              "n_rej_neg": 139,
+              "n_neg": 500,
+              "n_rej_pos": 8,
+              "n_pos": 500,
+              "rej_neg_pct": 27.800000000000004,
+              "rej_pos_pct": 1.6,
+              "gap_pt": 26.200000000000003,
+              "coverage_pct": 14.7,
+              "target_coverage_pct": 14.7,
+              "max_attainable_coverage_pct": 99.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 128,
+              "n_neg": 500,
+              "n_rej_pos": 19,
+              "n_pos": 500,
+              "rej_neg_pct": 25.6,
+              "rej_pos_pct": 3.8,
+              "gap_pt": 21.8,
+              "coverage_pct": 14.7,
+              "target_coverage_pct": 14.7,
+              "max_attainable_coverage_pct": 14.7,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -4.400000000000002
+          },
+          "drop_contr": {
+            "target_coverage_pct": 99.9,
+            "all3": {
+              "threshold": 0.8107457657042659,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.8,
+              "gap_pt": 0.2,
+              "coverage_pct": 99.9,
+              "target_coverage_pct": 99.9,
+              "max_attainable_coverage_pct": 99.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.7300070154012471,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.8,
+              "gap_pt": 0.2,
+              "coverage_pct": 99.9,
+              "target_coverage_pct": 99.9,
+              "max_attainable_coverage_pct": 99.9,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 99.9,
+            "all3": {
+              "threshold": 0.8107457657042659,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.8,
+              "gap_pt": 0.2,
+              "coverage_pct": 99.9,
+              "target_coverage_pct": 99.9,
+              "max_attainable_coverage_pct": 99.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.7300070154012471,
+              "n_rej_neg": 500,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.8,
+              "gap_pt": 0.2,
+              "coverage_pct": 99.9,
+              "target_coverage_pct": 99.9,
+              "max_attainable_coverage_pct": 99.9,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.943632,
+          "drop_sharp": 0.61266,
+          "drop_contr": 0.9415,
+          "drop_clip": 0.943768
+        }
+      },
+      "motion_blur_15": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 73.3,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 472,
+            "n_neg": 500,
+            "n_rej_pos": 261,
+            "n_pos": 500,
+            "rej_neg_pct": 94.39999999999999,
+            "rej_pos_pct": 52.2,
+            "gap_pt": 42.199999999999996,
+            "coverage_pct": 73.3
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 93,
+            "n_neg": 500,
+            "n_rej_pos": 6,
+            "n_pos": 500,
+            "rej_neg_pct": 18.6,
+            "rej_pos_pct": 1.2,
+            "gap_pt": 17.4,
+            "coverage_pct": 9.9
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 475,
+            "n_neg": 500,
+            "n_rej_pos": 271,
+            "n_pos": 500,
+            "rej_neg_pct": 95.0,
+            "rej_pos_pct": 54.2,
+            "gap_pt": 40.8,
+            "coverage_pct": 74.6
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 474,
+            "n_neg": 500,
+            "n_rej_pos": 267,
+            "n_pos": 500,
+            "rej_neg_pct": 94.8,
+            "rej_pos_pct": 53.400000000000006,
+            "gap_pt": 41.4,
+            "coverage_pct": 74.1
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9807205104966437,
+            "n_rej_neg": 472,
+            "n_neg": 500,
+            "n_rej_pos": 261,
+            "n_pos": 500,
+            "rej_neg_pct": 94.39999999999999,
+            "rej_pos_pct": 52.2,
+            "gap_pt": 42.199999999999996,
+            "coverage_pct": 73.3,
+            "target_coverage_pct": 73.3,
+            "max_attainable_coverage_pct": 80.2,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 120,
+            "n_neg": 500,
+            "n_rej_pos": 48,
+            "n_pos": 500,
+            "rej_neg_pct": 24.0,
+            "rej_pos_pct": 9.6,
+            "gap_pt": 14.399999999999999,
+            "coverage_pct": 16.8,
+            "target_coverage_pct": 73.3,
+            "max_attainable_coverage_pct": 16.8,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9712206039180682,
+            "n_rej_neg": 472,
+            "n_neg": 500,
+            "n_rej_pos": 261,
+            "n_pos": 500,
+            "rej_neg_pct": 94.39999999999999,
+            "rej_pos_pct": 52.2,
+            "gap_pt": 42.199999999999996,
+            "coverage_pct": 73.3,
+            "target_coverage_pct": 73.3,
+            "max_attainable_coverage_pct": 80.2,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9735206331189417,
+            "n_rej_neg": 472,
+            "n_neg": 500,
+            "n_rej_pos": 261,
+            "n_pos": 500,
+            "rej_neg_pct": 94.39999999999999,
+            "rej_pos_pct": 52.2,
+            "gap_pt": 42.199999999999996,
+            "coverage_pct": 73.3,
+            "target_coverage_pct": 73.3,
+            "max_attainable_coverage_pct": 76.2,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 16.8,
+            "all3": {
+              "threshold": 0.6679954977056274,
+              "n_rej_neg": 167,
+              "n_neg": 500,
+              "n_rej_pos": 1,
+              "n_pos": 500,
+              "rej_neg_pct": 33.4,
+              "rej_pos_pct": 0.2,
+              "gap_pt": 33.2,
+              "coverage_pct": 16.8,
+              "target_coverage_pct": 16.8,
+              "max_attainable_coverage_pct": 80.2,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 120,
+              "n_neg": 500,
+              "n_rej_pos": 48,
+              "n_pos": 500,
+              "rej_neg_pct": 24.0,
+              "rej_pos_pct": 9.6,
+              "gap_pt": 14.399999999999999,
+              "coverage_pct": 16.8,
+              "target_coverage_pct": 16.8,
+              "max_attainable_coverage_pct": 16.8,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -18.800000000000004
+          },
+          "drop_contr": {
+            "target_coverage_pct": 73.3,
+            "all3": {
+              "threshold": 0.9807205104966437,
+              "n_rej_neg": 472,
+              "n_neg": 500,
+              "n_rej_pos": 261,
+              "n_pos": 500,
+              "rej_neg_pct": 94.39999999999999,
+              "rej_pos_pct": 52.2,
+              "gap_pt": 42.199999999999996,
+              "coverage_pct": 73.3,
+              "target_coverage_pct": 73.3,
+              "max_attainable_coverage_pct": 80.2,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9712206039180682,
+              "n_rej_neg": 472,
+              "n_neg": 500,
+              "n_rej_pos": 261,
+              "n_pos": 500,
+              "rej_neg_pct": 94.39999999999999,
+              "rej_pos_pct": 52.2,
+              "gap_pt": 42.199999999999996,
+              "coverage_pct": 73.3,
+              "target_coverage_pct": 73.3,
+              "max_attainable_coverage_pct": 80.2,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 73.3,
+            "all3": {
+              "threshold": 0.9807205104966437,
+              "n_rej_neg": 472,
+              "n_neg": 500,
+              "n_rej_pos": 261,
+              "n_pos": 500,
+              "rej_neg_pct": 94.39999999999999,
+              "rej_pos_pct": 52.2,
+              "gap_pt": 42.199999999999996,
+              "coverage_pct": 73.3,
+              "target_coverage_pct": 73.3,
+              "max_attainable_coverage_pct": 80.2,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9735206331189417,
+              "n_rej_neg": 472,
+              "n_neg": 500,
+              "n_rej_pos": 261,
+              "n_pos": 500,
+              "rej_neg_pct": 94.39999999999999,
+              "rej_pos_pct": 52.2,
+              "gap_pt": 42.199999999999996,
+              "coverage_pct": 73.3,
+              "target_coverage_pct": 73.3,
+              "max_attainable_coverage_pct": 76.2,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.90037,
+          "drop_sharp": 0.580494,
+          "drop_contr": 0.897734,
+          "drop_clip": 0.901668
+        }
+      },
+      "motion_blur_25": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 88.9,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 397,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 79.4,
+            "gap_pt": 19.0,
+            "coverage_pct": 88.9
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 151,
+            "n_neg": 500,
+            "n_rej_pos": 5,
+            "n_pos": 500,
+            "rej_neg_pct": 30.2,
+            "rej_pos_pct": 1.0,
+            "gap_pt": 29.2,
+            "coverage_pct": 15.6
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 400,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 80.0,
+            "gap_pt": 18.4,
+            "coverage_pct": 89.2
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 398,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 79.60000000000001,
+            "gap_pt": 18.8,
+            "coverage_pct": 89.0
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9810481861347293,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 397,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 79.4,
+            "gap_pt": 19.0,
+            "coverage_pct": 88.9,
+            "target_coverage_pct": 88.9,
+            "max_attainable_coverage_pct": 90.8,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 172,
+            "n_neg": 500,
+            "n_rej_pos": 30,
+            "n_pos": 500,
+            "rej_neg_pct": 34.4,
+            "rej_pos_pct": 6.0,
+            "gap_pt": 28.4,
+            "coverage_pct": 20.200000000000003,
+            "target_coverage_pct": 88.9,
+            "max_attainable_coverage_pct": 20.200000000000003,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.971707396907056,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 397,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 79.4,
+            "gap_pt": 19.0,
+            "coverage_pct": 88.9,
+            "target_coverage_pct": 88.9,
+            "max_attainable_coverage_pct": 90.8,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9742632058003925,
+            "n_rej_neg": 492,
+            "n_neg": 500,
+            "n_rej_pos": 397,
+            "n_pos": 500,
+            "rej_neg_pct": 98.4,
+            "rej_pos_pct": 79.4,
+            "gap_pt": 19.0,
+            "coverage_pct": 88.9,
+            "target_coverage_pct": 88.9,
+            "max_attainable_coverage_pct": 89.60000000000001,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 20.200000000000003,
+            "all3": {
+              "threshold": 0.6197560466663756,
+              "n_rej_neg": 196,
+              "n_neg": 500,
+              "n_rej_pos": 6,
+              "n_pos": 500,
+              "rej_neg_pct": 39.2,
+              "rej_pos_pct": 1.2,
+              "gap_pt": 38.0,
+              "coverage_pct": 20.200000000000003,
+              "target_coverage_pct": 20.200000000000003,
+              "max_attainable_coverage_pct": 90.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 172,
+              "n_neg": 500,
+              "n_rej_pos": 30,
+              "n_pos": 500,
+              "rej_neg_pct": 34.4,
+              "rej_pos_pct": 6.0,
+              "gap_pt": 28.4,
+              "coverage_pct": 20.200000000000003,
+              "target_coverage_pct": 20.200000000000003,
+              "max_attainable_coverage_pct": 20.200000000000003,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -9.600000000000001
+          },
+          "drop_contr": {
+            "target_coverage_pct": 88.9,
+            "all3": {
+              "threshold": 0.9810481861347293,
+              "n_rej_neg": 492,
+              "n_neg": 500,
+              "n_rej_pos": 397,
+              "n_pos": 500,
+              "rej_neg_pct": 98.4,
+              "rej_pos_pct": 79.4,
+              "gap_pt": 19.0,
+              "coverage_pct": 88.9,
+              "target_coverage_pct": 88.9,
+              "max_attainable_coverage_pct": 90.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.971707396907056,
+              "n_rej_neg": 492,
+              "n_neg": 500,
+              "n_rej_pos": 397,
+              "n_pos": 500,
+              "rej_neg_pct": 98.4,
+              "rej_pos_pct": 79.4,
+              "gap_pt": 19.0,
+              "coverage_pct": 88.9,
+              "target_coverage_pct": 88.9,
+              "max_attainable_coverage_pct": 90.8,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 88.9,
+            "all3": {
+              "threshold": 0.9810481861347293,
+              "n_rej_neg": 492,
+              "n_neg": 500,
+              "n_rej_pos": 397,
+              "n_pos": 500,
+              "rej_neg_pct": 98.4,
+              "rej_pos_pct": 79.4,
+              "gap_pt": 19.0,
+              "coverage_pct": 88.9,
+              "target_coverage_pct": 88.9,
+              "max_attainable_coverage_pct": 90.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9742632058003925,
+              "n_rej_neg": 492,
+              "n_neg": 500,
+              "n_rej_pos": 397,
+              "n_pos": 500,
+              "rej_neg_pct": 98.4,
+              "rej_pos_pct": 79.4,
+              "gap_pt": 19.0,
+              "coverage_pct": 88.9,
+              "target_coverage_pct": 88.9,
+              "max_attainable_coverage_pct": 89.60000000000001,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.899888,
+          "drop_sharp": 0.651122,
+          "drop_contr": 0.8952,
+          "drop_clip": 0.900168
+        }
+      },
+      "underexpose_0.35": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 71.39999999999999,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 479,
+            "n_neg": 500,
+            "n_rej_pos": 235,
+            "n_pos": 500,
+            "rej_neg_pct": 95.8,
+            "rej_pos_pct": 47.0,
+            "gap_pt": 48.8,
+            "coverage_pct": 71.39999999999999
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 455,
+            "n_neg": 500,
+            "n_rej_pos": 17,
+            "n_pos": 500,
+            "rej_neg_pct": 91.0,
+            "rej_pos_pct": 3.4000000000000004,
+            "gap_pt": 87.6,
+            "coverage_pct": 47.199999999999996
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 461,
+            "n_neg": 500,
+            "n_rej_pos": 240,
+            "n_pos": 500,
+            "rej_neg_pct": 92.2,
+            "rej_pos_pct": 48.0,
+            "gap_pt": 44.2,
+            "coverage_pct": 70.1
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 480,
+            "n_neg": 500,
+            "n_rej_pos": 242,
+            "n_pos": 500,
+            "rej_neg_pct": 96.0,
+            "rej_pos_pct": 48.4,
+            "gap_pt": 47.599999999999994,
+            "coverage_pct": 72.2
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9800565652107535,
+            "n_rej_neg": 479,
+            "n_neg": 500,
+            "n_rej_pos": 235,
+            "n_pos": 500,
+            "rej_neg_pct": 95.8,
+            "rej_pos_pct": 47.0,
+            "gap_pt": 48.8,
+            "coverage_pct": 71.39999999999999,
+            "target_coverage_pct": 71.39999999999999,
+            "max_attainable_coverage_pct": 85.9,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 463,
+            "n_neg": 500,
+            "n_rej_pos": 174,
+            "n_pos": 500,
+            "rej_neg_pct": 92.60000000000001,
+            "rej_pos_pct": 34.8,
+            "gap_pt": 57.8,
+            "coverage_pct": 63.7,
+            "target_coverage_pct": 71.39999999999999,
+            "max_attainable_coverage_pct": 63.7,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9894943134558747,
+            "n_rej_neg": 464,
+            "n_neg": 500,
+            "n_rej_pos": 250,
+            "n_pos": 500,
+            "rej_neg_pct": 92.80000000000001,
+            "rej_pos_pct": 50.0,
+            "gap_pt": 42.8,
+            "coverage_pct": 71.39999999999999,
+            "target_coverage_pct": 71.39999999999999,
+            "max_attainable_coverage_pct": 83.5,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9712248042585498,
+            "n_rej_neg": 479,
+            "n_neg": 500,
+            "n_rej_pos": 235,
+            "n_pos": 500,
+            "rej_neg_pct": 95.8,
+            "rej_pos_pct": 47.0,
+            "gap_pt": 48.8,
+            "coverage_pct": 71.39999999999999,
+            "target_coverage_pct": 71.39999999999999,
+            "max_attainable_coverage_pct": 74.6,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 63.7,
+            "all3": {
+              "threshold": 0.9325197941362368,
+              "n_rej_neg": 466,
+              "n_neg": 500,
+              "n_rej_pos": 171,
+              "n_pos": 500,
+              "rej_neg_pct": 93.2,
+              "rej_pos_pct": 34.2,
+              "gap_pt": 59.0,
+              "coverage_pct": 63.7,
+              "target_coverage_pct": 63.7,
+              "max_attainable_coverage_pct": 85.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 463,
+              "n_neg": 500,
+              "n_rej_pos": 174,
+              "n_pos": 500,
+              "rej_neg_pct": 92.60000000000001,
+              "rej_pos_pct": 34.8,
+              "gap_pt": 57.8,
+              "coverage_pct": 63.7,
+              "target_coverage_pct": 63.7,
+              "max_attainable_coverage_pct": 63.7,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -1.2000000000000028
+          },
+          "drop_contr": {
+            "target_coverage_pct": 71.39999999999999,
+            "all3": {
+              "threshold": 0.9800565652107535,
+              "n_rej_neg": 479,
+              "n_neg": 500,
+              "n_rej_pos": 235,
+              "n_pos": 500,
+              "rej_neg_pct": 95.8,
+              "rej_pos_pct": 47.0,
+              "gap_pt": 48.8,
+              "coverage_pct": 71.39999999999999,
+              "target_coverage_pct": 71.39999999999999,
+              "max_attainable_coverage_pct": 85.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9894943134558747,
+              "n_rej_neg": 464,
+              "n_neg": 500,
+              "n_rej_pos": 250,
+              "n_pos": 500,
+              "rej_neg_pct": 92.80000000000001,
+              "rej_pos_pct": 50.0,
+              "gap_pt": 42.8,
+              "coverage_pct": 71.39999999999999,
+              "target_coverage_pct": 71.39999999999999,
+              "max_attainable_coverage_pct": 83.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -6.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 71.39999999999999,
+            "all3": {
+              "threshold": 0.9800565652107535,
+              "n_rej_neg": 479,
+              "n_neg": 500,
+              "n_rej_pos": 235,
+              "n_pos": 500,
+              "rej_neg_pct": 95.8,
+              "rej_pos_pct": 47.0,
+              "gap_pt": 48.8,
+              "coverage_pct": 71.39999999999999,
+              "target_coverage_pct": 71.39999999999999,
+              "max_attainable_coverage_pct": 85.9,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9712248042585498,
+              "n_rej_neg": 479,
+              "n_neg": 500,
+              "n_rej_pos": 235,
+              "n_pos": 500,
+              "rej_neg_pct": 95.8,
+              "rej_pos_pct": 47.0,
+              "gap_pt": 48.8,
+              "coverage_pct": 71.39999999999999,
+              "target_coverage_pct": 71.39999999999999,
+              "max_attainable_coverage_pct": 74.6,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.937428,
+          "drop_sharp": 0.94576,
+          "drop_contr": 0.890084,
+          "drop_clip": 0.940958
+        }
+      },
+      "overexpose_2.2": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 99.7,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 499,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 99.8,
+            "gap_pt": -0.2,
+            "coverage_pct": 99.7
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 100.0,
+            "gap_pt": -0.4,
+            "coverage_pct": 99.8
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 500,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 100.0,
+            "gap_pt": -0.4,
+            "coverage_pct": 99.8
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 486,
+            "n_neg": 500,
+            "n_rej_pos": 5,
+            "n_pos": 500,
+            "rej_neg_pct": 97.2,
+            "rej_pos_pct": 1.0,
+            "gap_pt": 96.2,
+            "coverage_pct": 49.1
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9818173718601507,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 499,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 99.8,
+            "gap_pt": -0.2,
+            "coverage_pct": 99.7,
+            "target_coverage_pct": 99.7,
+            "max_attainable_coverage_pct": 99.8,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 0.9728504140704063,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 499,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 99.8,
+            "gap_pt": -0.2,
+            "coverage_pct": 99.7,
+            "target_coverage_pct": 99.7,
+            "max_attainable_coverage_pct": 99.8,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 0.9728504140704063,
+            "n_rej_neg": 498,
+            "n_neg": 500,
+            "n_rej_pos": 499,
+            "n_pos": 500,
+            "rej_neg_pct": 99.6,
+            "rej_pos_pct": 99.8,
+            "gap_pt": -0.2,
+            "coverage_pct": 99.7,
+            "target_coverage_pct": 99.7,
+            "max_attainable_coverage_pct": 99.8,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 1.0,
+            "n_rej_neg": 487,
+            "n_neg": 500,
+            "n_rej_pos": 6,
+            "n_pos": 500,
+            "rej_neg_pct": 97.39999999999999,
+            "rej_pos_pct": 1.2,
+            "gap_pt": 96.2,
+            "coverage_pct": 49.3,
+            "target_coverage_pct": 99.7,
+            "max_attainable_coverage_pct": 49.3,
+            "coverage_attained": false
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 99.7,
+            "all3": {
+              "threshold": 0.9818173718601507,
+              "n_rej_neg": 498,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 99.6,
+              "rej_pos_pct": 99.8,
+              "gap_pt": -0.2,
+              "coverage_pct": 99.7,
+              "target_coverage_pct": 99.7,
+              "max_attainable_coverage_pct": 99.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9728504140704063,
+              "n_rej_neg": 498,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 99.6,
+              "rej_pos_pct": 99.8,
+              "gap_pt": -0.2,
+              "coverage_pct": 99.7,
+              "target_coverage_pct": 99.7,
+              "max_attainable_coverage_pct": 99.8,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 99.7,
+            "all3": {
+              "threshold": 0.9818173718601507,
+              "n_rej_neg": 498,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 99.6,
+              "rej_pos_pct": 99.8,
+              "gap_pt": -0.2,
+              "coverage_pct": 99.7,
+              "target_coverage_pct": 99.7,
+              "max_attainable_coverage_pct": 99.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9728504140704063,
+              "n_rej_neg": 498,
+              "n_neg": 500,
+              "n_rej_pos": 499,
+              "n_pos": 500,
+              "rej_neg_pct": 99.6,
+              "rej_pos_pct": 99.8,
+              "gap_pt": -0.2,
+              "coverage_pct": 99.7,
+              "target_coverage_pct": 99.7,
+              "max_attainable_coverage_pct": 99.8,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 49.3,
+            "all3": {
+              "threshold": 0.0010000000000000005,
+              "n_rej_neg": 487,
+              "n_neg": 500,
+              "n_rej_pos": 6,
+              "n_pos": 500,
+              "rej_neg_pct": 97.39999999999999,
+              "rej_pos_pct": 1.2,
+              "gap_pt": 96.2,
+              "coverage_pct": 49.3,
+              "target_coverage_pct": 49.3,
+              "max_attainable_coverage_pct": 99.8,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 487,
+              "n_neg": 500,
+              "n_rej_pos": 6,
+              "n_pos": 500,
+              "rej_neg_pct": 97.39999999999999,
+              "rej_pos_pct": 1.2,
+              "gap_pt": 96.2,
+              "coverage_pct": 49.3,
+              "target_coverage_pct": 49.3,
+              "max_attainable_coverage_pct": 49.3,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.98304,
+          "drop_sharp": 0.983004,
+          "drop_contr": 0.9593,
+          "drop_clip": 0.98598
+        }
+      },
+      "lowcontrast_0.30": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 83.2,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 494,
+            "n_neg": 500,
+            "n_rej_pos": 338,
+            "n_pos": 500,
+            "rej_neg_pct": 98.8,
+            "rej_pos_pct": 67.60000000000001,
+            "gap_pt": 31.2,
+            "coverage_pct": 83.2
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 473,
+            "n_neg": 500,
+            "n_rej_pos": 33,
+            "n_pos": 500,
+            "rej_neg_pct": 94.6,
+            "rej_pos_pct": 6.6000000000000005,
+            "gap_pt": 88.0,
+            "coverage_pct": 50.6
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 484,
+            "n_neg": 500,
+            "n_rej_pos": 343,
+            "n_pos": 500,
+            "rej_neg_pct": 96.8,
+            "rej_pos_pct": 68.60000000000001,
+            "gap_pt": 28.199999999999996,
+            "coverage_pct": 82.69999999999999
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 496,
+            "n_neg": 500,
+            "n_rej_pos": 346,
+            "n_pos": 500,
+            "rej_neg_pct": 99.2,
+            "rej_pos_pct": 69.19999999999999,
+            "gap_pt": 30.0,
+            "coverage_pct": 84.2
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9806992374383775,
+            "n_rej_neg": 494,
+            "n_neg": 500,
+            "n_rej_pos": 338,
+            "n_pos": 500,
+            "rej_neg_pct": 98.8,
+            "rej_pos_pct": 67.60000000000001,
+            "gap_pt": 31.2,
+            "coverage_pct": 83.2,
+            "target_coverage_pct": 83.2,
+            "max_attainable_coverage_pct": 86.3,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 478,
+            "n_neg": 500,
+            "n_rej_pos": 37,
+            "n_pos": 500,
+            "rej_neg_pct": 95.6,
+            "rej_pos_pct": 7.3999999999999995,
+            "gap_pt": 88.2,
+            "coverage_pct": 51.5,
+            "target_coverage_pct": 83.2,
+            "max_attainable_coverage_pct": 51.5,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9874915555742835,
+            "n_rej_neg": 485,
+            "n_neg": 500,
+            "n_rej_pos": 347,
+            "n_pos": 500,
+            "rej_neg_pct": 97.0,
+            "rej_pos_pct": 69.39999999999999,
+            "gap_pt": 27.6,
+            "coverage_pct": 83.2,
+            "target_coverage_pct": 83.2,
+            "max_attainable_coverage_pct": 84.8,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9711890035993713,
+            "n_rej_neg": 494,
+            "n_neg": 500,
+            "n_rej_pos": 338,
+            "n_pos": 500,
+            "rej_neg_pct": 98.8,
+            "rej_pos_pct": 67.60000000000001,
+            "gap_pt": 31.2,
+            "coverage_pct": 83.2,
+            "target_coverage_pct": 83.2,
+            "max_attainable_coverage_pct": 86.3,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 51.5,
+            "all3": {
+              "threshold": 0.7914797080928301,
+              "n_rej_neg": 448,
+              "n_neg": 500,
+              "n_rej_pos": 67,
+              "n_pos": 500,
+              "rej_neg_pct": 89.60000000000001,
+              "rej_pos_pct": 13.4,
+              "gap_pt": 76.2,
+              "coverage_pct": 51.5,
+              "target_coverage_pct": 51.5,
+              "max_attainable_coverage_pct": 86.3,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 478,
+              "n_neg": 500,
+              "n_rej_pos": 37,
+              "n_pos": 500,
+              "rej_neg_pct": 95.6,
+              "rej_pos_pct": 7.3999999999999995,
+              "gap_pt": 88.2,
+              "coverage_pct": 51.5,
+              "target_coverage_pct": 51.5,
+              "max_attainable_coverage_pct": 51.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 12.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 83.2,
+            "all3": {
+              "threshold": 0.9806992374383775,
+              "n_rej_neg": 494,
+              "n_neg": 500,
+              "n_rej_pos": 338,
+              "n_pos": 500,
+              "rej_neg_pct": 98.8,
+              "rej_pos_pct": 67.60000000000001,
+              "gap_pt": 31.2,
+              "coverage_pct": 83.2,
+              "target_coverage_pct": 83.2,
+              "max_attainable_coverage_pct": 86.3,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9874915555742835,
+              "n_rej_neg": 485,
+              "n_neg": 500,
+              "n_rej_pos": 347,
+              "n_pos": 500,
+              "rej_neg_pct": 97.0,
+              "rej_pos_pct": 69.39999999999999,
+              "gap_pt": 27.6,
+              "coverage_pct": 83.2,
+              "target_coverage_pct": 83.2,
+              "max_attainable_coverage_pct": 84.8,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -3.599999999999998
+          },
+          "drop_clip": {
+            "target_coverage_pct": 83.2,
+            "all3": {
+              "threshold": 0.9806992374383775,
+              "n_rej_neg": 494,
+              "n_neg": 500,
+              "n_rej_pos": 338,
+              "n_pos": 500,
+              "rej_neg_pct": 98.8,
+              "rej_pos_pct": 67.60000000000001,
+              "gap_pt": 31.2,
+              "coverage_pct": 83.2,
+              "target_coverage_pct": 83.2,
+              "max_attainable_coverage_pct": 86.3,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9711890035993713,
+              "n_rej_neg": 494,
+              "n_neg": 500,
+              "n_rej_pos": 338,
+              "n_pos": 500,
+              "rej_neg_pct": 98.8,
+              "rej_pos_pct": 67.60000000000001,
+              "gap_pt": 31.2,
+              "coverage_pct": 83.2,
+              "target_coverage_pct": 83.2,
+              "max_attainable_coverage_pct": 86.3,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.94974,
+          "drop_sharp": 0.97034,
+          "drop_contr": 0.899532,
+          "drop_clip": 0.94974
+        }
+      },
+      "clean": {
+        "n": 1000,
+        "n_neg": 500,
+        "n_pos": 500,
+        "base_coverage_pct": 6.2,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 43,
+            "n_neg": 500,
+            "n_rej_pos": 19,
+            "n_pos": 500,
+            "rej_neg_pct": 8.6,
+            "rej_pos_pct": 3.8,
+            "gap_pt": 4.8,
+            "coverage_pct": 6.2
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 32,
+            "n_neg": 500,
+            "n_rej_pos": 26,
+            "n_pos": 500,
+            "rej_neg_pct": 6.4,
+            "rej_pos_pct": 5.2,
+            "gap_pt": 1.2,
+            "coverage_pct": 5.800000000000001
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 25,
+            "n_neg": 500,
+            "n_rej_pos": 26,
+            "n_pos": 500,
+            "rej_neg_pct": 5.0,
+            "rej_pos_pct": 5.2,
+            "gap_pt": -0.2,
+            "coverage_pct": 5.1
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 45,
+            "n_neg": 500,
+            "n_rej_pos": 0,
+            "n_pos": 500,
+            "rej_neg_pct": 9.0,
+            "rej_pos_pct": 0.0,
+            "gap_pt": 9.0,
+            "coverage_pct": 4.5
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9808769782270619,
+            "n_rej_neg": 43,
+            "n_neg": 500,
+            "n_rej_pos": 19,
+            "n_pos": 500,
+            "rej_neg_pct": 8.6,
+            "rej_pos_pct": 3.8,
+            "gap_pt": 4.8,
+            "coverage_pct": 6.2,
+            "target_coverage_pct": 6.2,
+            "max_attainable_coverage_pct": 38.800000000000004,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 0.9840565670408262,
+            "n_rej_neg": 33,
+            "n_neg": 500,
+            "n_rej_pos": 29,
+            "n_pos": 500,
+            "rej_neg_pct": 6.6000000000000005,
+            "rej_pos_pct": 5.800000000000001,
+            "gap_pt": 0.8,
+            "coverage_pct": 6.2,
+            "target_coverage_pct": 6.2,
+            "max_attainable_coverage_pct": 37.1,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 0.9872068792417961,
+            "n_rej_neg": 26,
+            "n_neg": 500,
+            "n_rej_pos": 36,
+            "n_pos": 500,
+            "rej_neg_pct": 5.2,
+            "rej_pos_pct": 7.199999999999999,
+            "gap_pt": -2.0,
+            "coverage_pct": 6.2,
+            "target_coverage_pct": 6.2,
+            "max_attainable_coverage_pct": 36.3,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 1.0,
+            "n_rej_neg": 54,
+            "n_neg": 500,
+            "n_rej_pos": 0,
+            "n_pos": 500,
+            "rej_neg_pct": 10.8,
+            "rej_pos_pct": 0.0,
+            "gap_pt": 10.8,
+            "coverage_pct": 5.4,
+            "target_coverage_pct": 6.2,
+            "max_attainable_coverage_pct": 5.4,
+            "coverage_attained": false
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 6.2,
+            "all3": {
+              "threshold": 0.9808769782270619,
+              "n_rej_neg": 43,
+              "n_neg": 500,
+              "n_rej_pos": 19,
+              "n_pos": 500,
+              "rej_neg_pct": 8.6,
+              "rej_pos_pct": 3.8,
+              "gap_pt": 4.8,
+              "coverage_pct": 6.2,
+              "target_coverage_pct": 6.2,
+              "max_attainable_coverage_pct": 38.800000000000004,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9840565670408262,
+              "n_rej_neg": 33,
+              "n_neg": 500,
+              "n_rej_pos": 29,
+              "n_pos": 500,
+              "rej_neg_pct": 6.6000000000000005,
+              "rej_pos_pct": 5.800000000000001,
+              "gap_pt": 0.8,
+              "coverage_pct": 6.2,
+              "target_coverage_pct": 6.2,
+              "max_attainable_coverage_pct": 37.1,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -4.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 6.2,
+            "all3": {
+              "threshold": 0.9808769782270619,
+              "n_rej_neg": 43,
+              "n_neg": 500,
+              "n_rej_pos": 19,
+              "n_pos": 500,
+              "rej_neg_pct": 8.6,
+              "rej_pos_pct": 3.8,
+              "gap_pt": 4.8,
+              "coverage_pct": 6.2,
+              "target_coverage_pct": 6.2,
+              "max_attainable_coverage_pct": 38.800000000000004,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9872068792417961,
+              "n_rej_neg": 26,
+              "n_neg": 500,
+              "n_rej_pos": 36,
+              "n_pos": 500,
+              "rej_neg_pct": 5.2,
+              "rej_pos_pct": 7.199999999999999,
+              "gap_pt": -2.0,
+              "coverage_pct": 6.2,
+              "target_coverage_pct": 6.2,
+              "max_attainable_coverage_pct": 36.3,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -6.8
+          },
+          "drop_clip": {
+            "target_coverage_pct": 5.4,
+            "all3": {
+              "threshold": 0.9765548964650863,
+              "n_rej_neg": 41,
+              "n_neg": 500,
+              "n_rej_pos": 13,
+              "n_pos": 500,
+              "rej_neg_pct": 8.200000000000001,
+              "rej_pos_pct": 2.6,
+              "gap_pt": 5.6000000000000005,
+              "coverage_pct": 5.4,
+              "target_coverage_pct": 5.4,
+              "max_attainable_coverage_pct": 38.800000000000004,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 54,
+              "n_neg": 500,
+              "n_rej_pos": 0,
+              "n_pos": 500,
+              "rej_neg_pct": 10.8,
+              "rej_pos_pct": 0.0,
+              "gap_pt": 10.8,
+              "coverage_pct": 5.4,
+              "target_coverage_pct": 5.4,
+              "max_attainable_coverage_pct": 5.4,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 5.2
+          }
+        },
+        "auc": {
+          "all3": 0.454344,
+          "drop_sharp": 0.42931,
+          "drop_contr": 0.419058,
+          "drop_clip": 0.554
+        }
+      }
+    },
+    "sample_596": {
+      "gauss_blur_k5": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 56.99999999999999,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 261,
+            "n_neg": 300,
+            "n_rej_pos": 81,
+            "n_pos": 300,
+            "rej_neg_pct": 87.0,
+            "rej_pos_pct": 27.0,
+            "gap_pt": 60.0,
+            "coverage_pct": 56.99999999999999
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 34,
+            "n_neg": 300,
+            "n_rej_pos": 10,
+            "n_pos": 300,
+            "rej_neg_pct": 11.333333333333332,
+            "rej_pos_pct": 3.3333333333333335,
+            "gap_pt": 8.0,
+            "coverage_pct": 7.333333333333333
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 262,
+            "n_neg": 300,
+            "n_rej_pos": 83,
+            "n_pos": 300,
+            "rej_neg_pct": 87.33333333333333,
+            "rej_pos_pct": 27.666666666666668,
+            "gap_pt": 59.66666666666667,
+            "coverage_pct": 57.49999999999999
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 261,
+            "n_neg": 300,
+            "n_rej_pos": 76,
+            "n_pos": 300,
+            "rej_neg_pct": 87.0,
+            "rej_pos_pct": 25.333333333333336,
+            "gap_pt": 61.66666666666667,
+            "coverage_pct": 56.166666666666664
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.98174892474022,
+            "n_rej_neg": 261,
+            "n_neg": 300,
+            "n_rej_pos": 81,
+            "n_pos": 300,
+            "rej_neg_pct": 87.0,
+            "rej_pos_pct": 27.0,
+            "gap_pt": 60.0,
+            "coverage_pct": 56.99999999999999,
+            "target_coverage_pct": 56.99999999999999,
+            "max_attainable_coverage_pct": 67.33333333333333,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 70,
+            "n_neg": 300,
+            "n_rej_pos": 60,
+            "n_pos": 300,
+            "rej_neg_pct": 23.333333333333332,
+            "rej_pos_pct": 20.0,
+            "gap_pt": 3.3333333333333335,
+            "coverage_pct": 21.666666666666668,
+            "target_coverage_pct": 56.99999999999999,
+            "max_attainable_coverage_pct": 21.666666666666668,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9727486828569855,
+            "n_rej_neg": 261,
+            "n_neg": 300,
+            "n_rej_pos": 81,
+            "n_pos": 300,
+            "rej_neg_pct": 87.0,
+            "rej_pos_pct": 27.0,
+            "gap_pt": 60.0,
+            "coverage_pct": 56.99999999999999,
+            "target_coverage_pct": 56.99999999999999,
+            "max_attainable_coverage_pct": 67.33333333333333,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9830438709441265,
+            "n_rej_neg": 261,
+            "n_neg": 300,
+            "n_rej_pos": 81,
+            "n_pos": 300,
+            "rej_neg_pct": 87.0,
+            "rej_pos_pct": 27.0,
+            "gap_pt": 60.0,
+            "coverage_pct": 56.99999999999999,
+            "target_coverage_pct": 56.99999999999999,
+            "max_attainable_coverage_pct": 58.166666666666664,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 21.666666666666668,
+            "all3": {
+              "threshold": 0.7331083410963554,
+              "n_rej_neg": 129,
+              "n_neg": 300,
+              "n_rej_pos": 1,
+              "n_pos": 300,
+              "rej_neg_pct": 43.0,
+              "rej_pos_pct": 0.33333333333333337,
+              "gap_pt": 42.66666666666667,
+              "coverage_pct": 21.666666666666668,
+              "target_coverage_pct": 21.666666666666668,
+              "max_attainable_coverage_pct": 67.33333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 70,
+              "n_neg": 300,
+              "n_rej_pos": 60,
+              "n_pos": 300,
+              "rej_neg_pct": 23.333333333333332,
+              "rej_pos_pct": 20.0,
+              "gap_pt": 3.3333333333333335,
+              "coverage_pct": 21.666666666666668,
+              "target_coverage_pct": 21.666666666666668,
+              "max_attainable_coverage_pct": 21.666666666666668,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -39.333333333333336
+          },
+          "drop_contr": {
+            "target_coverage_pct": 56.99999999999999,
+            "all3": {
+              "threshold": 0.98174892474022,
+              "n_rej_neg": 261,
+              "n_neg": 300,
+              "n_rej_pos": 81,
+              "n_pos": 300,
+              "rej_neg_pct": 87.0,
+              "rej_pos_pct": 27.0,
+              "gap_pt": 60.0,
+              "coverage_pct": 56.99999999999999,
+              "target_coverage_pct": 56.99999999999999,
+              "max_attainable_coverage_pct": 67.33333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9727486828569855,
+              "n_rej_neg": 261,
+              "n_neg": 300,
+              "n_rej_pos": 81,
+              "n_pos": 300,
+              "rej_neg_pct": 87.0,
+              "rej_pos_pct": 27.0,
+              "gap_pt": 60.0,
+              "coverage_pct": 56.99999999999999,
+              "target_coverage_pct": 56.99999999999999,
+              "max_attainable_coverage_pct": 67.33333333333333,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 56.99999999999999,
+            "all3": {
+              "threshold": 0.98174892474022,
+              "n_rej_neg": 261,
+              "n_neg": 300,
+              "n_rej_pos": 81,
+              "n_pos": 300,
+              "rej_neg_pct": 87.0,
+              "rej_pos_pct": 27.0,
+              "gap_pt": 60.0,
+              "coverage_pct": 56.99999999999999,
+              "target_coverage_pct": 56.99999999999999,
+              "max_attainable_coverage_pct": 67.33333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9830438709441265,
+              "n_rej_neg": 261,
+              "n_neg": 300,
+              "n_rej_pos": 81,
+              "n_pos": 300,
+              "rej_neg_pct": 87.0,
+              "rej_pos_pct": 27.0,
+              "gap_pt": 60.0,
+              "coverage_pct": 56.99999999999999,
+              "target_coverage_pct": 56.99999999999999,
+              "max_attainable_coverage_pct": 58.166666666666664,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.8952555555555556,
+          "drop_sharp": 0.5286166666666666,
+          "drop_contr": 0.8948444444444444,
+          "drop_clip": 0.8954111111111112
+        }
+      },
+      "gauss_blur_k9": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 96.33333333333334,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 279,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 93.0,
+            "gap_pt": 6.666666666666667,
+            "coverage_pct": 96.33333333333334
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 49,
+            "n_neg": 300,
+            "n_rej_pos": 4,
+            "n_pos": 300,
+            "rej_neg_pct": 16.333333333333332,
+            "rej_pos_pct": 1.3333333333333335,
+            "gap_pt": 15.0,
+            "coverage_pct": 8.833333333333334
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 279,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 93.0,
+            "gap_pt": 6.666666666666667,
+            "coverage_pct": 96.33333333333334
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 278,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 92.66666666666666,
+            "gap_pt": 7.000000000000001,
+            "coverage_pct": 96.16666666666667
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9870000250841185,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 279,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 93.0,
+            "gap_pt": 6.666666666666667,
+            "coverage_pct": 96.33333333333334,
+            "target_coverage_pct": 96.33333333333334,
+            "max_attainable_coverage_pct": 97.16666666666667,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 74,
+            "n_neg": 300,
+            "n_rej_pos": 31,
+            "n_pos": 300,
+            "rej_neg_pct": 24.666666666666668,
+            "rej_pos_pct": 10.333333333333334,
+            "gap_pt": 14.333333333333334,
+            "coverage_pct": 17.5,
+            "target_coverage_pct": 96.33333333333334,
+            "max_attainable_coverage_pct": 17.5,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9805635503670906,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 279,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 93.0,
+            "gap_pt": 6.666666666666667,
+            "coverage_pct": 96.33333333333334,
+            "target_coverage_pct": 96.33333333333334,
+            "max_attainable_coverage_pct": 97.16666666666667,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9825422872068865,
+            "n_rej_neg": 299,
+            "n_neg": 300,
+            "n_rej_pos": 279,
+            "n_pos": 300,
+            "rej_neg_pct": 99.66666666666667,
+            "rej_pos_pct": 93.0,
+            "gap_pt": 6.666666666666667,
+            "coverage_pct": 96.33333333333334,
+            "target_coverage_pct": 96.33333333333334,
+            "max_attainable_coverage_pct": 96.83333333333334,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 17.5,
+            "all3": {
+              "threshold": 0.5994537742678018,
+              "n_rej_neg": 105,
+              "n_neg": 300,
+              "n_rej_pos": 0,
+              "n_pos": 300,
+              "rej_neg_pct": 35.0,
+              "rej_pos_pct": 0.0,
+              "gap_pt": 35.0,
+              "coverage_pct": 17.5,
+              "target_coverage_pct": 17.5,
+              "max_attainable_coverage_pct": 97.16666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 74,
+              "n_neg": 300,
+              "n_rej_pos": 31,
+              "n_pos": 300,
+              "rej_neg_pct": 24.666666666666668,
+              "rej_pos_pct": 10.333333333333334,
+              "gap_pt": 14.333333333333334,
+              "coverage_pct": 17.5,
+              "target_coverage_pct": 17.5,
+              "max_attainable_coverage_pct": 17.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -20.666666666666664
+          },
+          "drop_contr": {
+            "target_coverage_pct": 96.33333333333334,
+            "all3": {
+              "threshold": 0.9870000250841185,
+              "n_rej_neg": 299,
+              "n_neg": 300,
+              "n_rej_pos": 279,
+              "n_pos": 300,
+              "rej_neg_pct": 99.66666666666667,
+              "rej_pos_pct": 93.0,
+              "gap_pt": 6.666666666666667,
+              "coverage_pct": 96.33333333333334,
+              "target_coverage_pct": 96.33333333333334,
+              "max_attainable_coverage_pct": 97.16666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9805635503670906,
+              "n_rej_neg": 299,
+              "n_neg": 300,
+              "n_rej_pos": 279,
+              "n_pos": 300,
+              "rej_neg_pct": 99.66666666666667,
+              "rej_pos_pct": 93.0,
+              "gap_pt": 6.666666666666667,
+              "coverage_pct": 96.33333333333334,
+              "target_coverage_pct": 96.33333333333334,
+              "max_attainable_coverage_pct": 97.16666666666667,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 96.33333333333334,
+            "all3": {
+              "threshold": 0.9870000250841185,
+              "n_rej_neg": 299,
+              "n_neg": 300,
+              "n_rej_pos": 279,
+              "n_pos": 300,
+              "rej_neg_pct": 99.66666666666667,
+              "rej_pos_pct": 93.0,
+              "gap_pt": 6.666666666666667,
+              "coverage_pct": 96.33333333333334,
+              "target_coverage_pct": 96.33333333333334,
+              "max_attainable_coverage_pct": 97.16666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9825422872068865,
+              "n_rej_neg": 299,
+              "n_neg": 300,
+              "n_rej_pos": 279,
+              "n_pos": 300,
+              "rej_neg_pct": 99.66666666666667,
+              "rej_pos_pct": 93.0,
+              "gap_pt": 6.666666666666667,
+              "coverage_pct": 96.33333333333334,
+              "target_coverage_pct": 96.33333333333334,
+              "max_attainable_coverage_pct": 96.83333333333334,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9401333333333334,
+          "drop_sharp": 0.5803222222222222,
+          "drop_contr": 0.9400666666666667,
+          "drop_clip": 0.9401888888888889
+        }
+      },
+      "gauss_blur_k15": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 100.0,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 70,
+            "n_neg": 300,
+            "n_rej_pos": 3,
+            "n_pos": 300,
+            "rej_neg_pct": 23.333333333333332,
+            "rej_pos_pct": 1.0,
+            "gap_pt": 22.333333333333332,
+            "coverage_pct": 12.166666666666668
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.8166530638566949,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.83333333333333,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0000000000000002,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 16.166666666666664,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 0.7380000540609833,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.83333333333333,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.7380000540609833,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 99.83333333333333,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 16.166666666666664,
+            "all3": {
+              "threshold": 0.5505823422990362,
+              "n_rej_neg": 95,
+              "n_neg": 300,
+              "n_rej_pos": 2,
+              "n_pos": 300,
+              "rej_neg_pct": 31.666666666666664,
+              "rej_pos_pct": 0.6666666666666667,
+              "gap_pt": 31.0,
+              "coverage_pct": 16.166666666666664,
+              "target_coverage_pct": 16.166666666666664,
+              "max_attainable_coverage_pct": 99.83333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 84,
+              "n_neg": 300,
+              "n_rej_pos": 13,
+              "n_pos": 300,
+              "rej_neg_pct": 28.000000000000004,
+              "rej_pos_pct": 4.333333333333334,
+              "gap_pt": 23.666666666666668,
+              "coverage_pct": 16.166666666666664,
+              "target_coverage_pct": 16.166666666666664,
+              "max_attainable_coverage_pct": 16.166666666666664,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -7.333333333333332
+          },
+          "drop_contr": {
+            "target_coverage_pct": 99.83333333333333,
+            "all3": {
+              "threshold": 0.8166530638566948,
+              "n_rej_neg": 300,
+              "n_neg": 300,
+              "n_rej_pos": 299,
+              "n_pos": 300,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.66666666666667,
+              "gap_pt": 0.33333333333333337,
+              "coverage_pct": 99.83333333333333,
+              "target_coverage_pct": 99.83333333333333,
+              "max_attainable_coverage_pct": 99.83333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.7380000540609832,
+              "n_rej_neg": 300,
+              "n_neg": 300,
+              "n_rej_pos": 299,
+              "n_pos": 300,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.66666666666667,
+              "gap_pt": 0.33333333333333337,
+              "coverage_pct": 99.83333333333333,
+              "target_coverage_pct": 99.83333333333333,
+              "max_attainable_coverage_pct": 99.83333333333333,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 99.83333333333333,
+            "all3": {
+              "threshold": 0.8166530638566948,
+              "n_rej_neg": 300,
+              "n_neg": 300,
+              "n_rej_pos": 299,
+              "n_pos": 300,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.66666666666667,
+              "gap_pt": 0.33333333333333337,
+              "coverage_pct": 99.83333333333333,
+              "target_coverage_pct": 99.83333333333333,
+              "max_attainable_coverage_pct": 99.83333333333333,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.7380000540609832,
+              "n_rej_neg": 300,
+              "n_neg": 300,
+              "n_rej_pos": 299,
+              "n_pos": 300,
+              "rej_neg_pct": 100.0,
+              "rej_pos_pct": 99.66666666666667,
+              "gap_pt": 0.33333333333333337,
+              "coverage_pct": 99.83333333333333,
+              "target_coverage_pct": 99.83333333333333,
+              "max_attainable_coverage_pct": 99.83333333333333,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9589777777777778,
+          "drop_sharp": 0.6233111111111111,
+          "drop_contr": 0.9580333333333333,
+          "drop_clip": 0.9588666666666666
+        }
+      },
+      "motion_blur_15": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 70.0,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 285,
+            "n_neg": 300,
+            "n_rej_pos": 135,
+            "n_pos": 300,
+            "rej_neg_pct": 95.0,
+            "rej_pos_pct": 45.0,
+            "gap_pt": 50.0,
+            "coverage_pct": 70.0
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 70,
+            "n_neg": 300,
+            "n_rej_pos": 5,
+            "n_pos": 300,
+            "rej_neg_pct": 23.333333333333332,
+            "rej_pos_pct": 1.6666666666666667,
+            "gap_pt": 21.666666666666668,
+            "coverage_pct": 12.5
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 286,
+            "n_neg": 300,
+            "n_rej_pos": 140,
+            "n_pos": 300,
+            "rej_neg_pct": 95.33333333333334,
+            "rej_pos_pct": 46.666666666666664,
+            "gap_pt": 48.66666666666667,
+            "coverage_pct": 71.0
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 286,
+            "n_neg": 300,
+            "n_rej_pos": 137,
+            "n_pos": 300,
+            "rej_neg_pct": 95.33333333333334,
+            "rej_pos_pct": 45.666666666666664,
+            "gap_pt": 49.666666666666664,
+            "coverage_pct": 70.5
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.982339498796686,
+            "n_rej_neg": 285,
+            "n_neg": 300,
+            "n_rej_pos": 135,
+            "n_pos": 300,
+            "rej_neg_pct": 95.0,
+            "rej_pos_pct": 45.0,
+            "gap_pt": 50.0,
+            "coverage_pct": 70.0,
+            "target_coverage_pct": 70.0,
+            "max_attainable_coverage_pct": 74.66666666666667,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 86,
+            "n_neg": 300,
+            "n_rej_pos": 27,
+            "n_pos": 300,
+            "rej_neg_pct": 28.666666666666668,
+            "rej_pos_pct": 9.0,
+            "gap_pt": 19.666666666666664,
+            "coverage_pct": 18.833333333333332,
+            "target_coverage_pct": 70.0,
+            "max_attainable_coverage_pct": 18.833333333333332,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9736265547458463,
+            "n_rej_neg": 285,
+            "n_neg": 300,
+            "n_rej_pos": 135,
+            "n_pos": 300,
+            "rej_neg_pct": 95.0,
+            "rej_pos_pct": 45.0,
+            "gap_pt": 50.0,
+            "coverage_pct": 70.0,
+            "target_coverage_pct": 70.0,
+            "max_attainable_coverage_pct": 74.66666666666667,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9740669414217379,
+            "n_rej_neg": 286,
+            "n_neg": 300,
+            "n_rej_pos": 134,
+            "n_pos": 300,
+            "rej_neg_pct": 95.33333333333334,
+            "rej_pos_pct": 44.666666666666664,
+            "gap_pt": 50.66666666666667,
+            "coverage_pct": 70.0,
+            "target_coverage_pct": 70.0,
+            "max_attainable_coverage_pct": 71.5,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 18.833333333333332,
+            "all3": {
+              "threshold": 0.6785563574262389,
+              "n_rej_neg": 113,
+              "n_neg": 300,
+              "n_rej_pos": 0,
+              "n_pos": 300,
+              "rej_neg_pct": 37.666666666666664,
+              "rej_pos_pct": 0.0,
+              "gap_pt": 37.666666666666664,
+              "coverage_pct": 18.833333333333332,
+              "target_coverage_pct": 18.833333333333332,
+              "max_attainable_coverage_pct": 74.66666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 86,
+              "n_neg": 300,
+              "n_rej_pos": 27,
+              "n_pos": 300,
+              "rej_neg_pct": 28.666666666666668,
+              "rej_pos_pct": 9.0,
+              "gap_pt": 19.666666666666664,
+              "coverage_pct": 18.833333333333332,
+              "target_coverage_pct": 18.833333333333332,
+              "max_attainable_coverage_pct": 18.833333333333332,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -18.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 70.0,
+            "all3": {
+              "threshold": 0.982339498796686,
+              "n_rej_neg": 285,
+              "n_neg": 300,
+              "n_rej_pos": 135,
+              "n_pos": 300,
+              "rej_neg_pct": 95.0,
+              "rej_pos_pct": 45.0,
+              "gap_pt": 50.0,
+              "coverage_pct": 70.0,
+              "target_coverage_pct": 70.0,
+              "max_attainable_coverage_pct": 74.66666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9736265547458463,
+              "n_rej_neg": 285,
+              "n_neg": 300,
+              "n_rej_pos": 135,
+              "n_pos": 300,
+              "rej_neg_pct": 95.0,
+              "rej_pos_pct": 45.0,
+              "gap_pt": 50.0,
+              "coverage_pct": 70.0,
+              "target_coverage_pct": 70.0,
+              "max_attainable_coverage_pct": 74.66666666666667,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 70.0,
+            "all3": {
+              "threshold": 0.982339498796686,
+              "n_rej_neg": 285,
+              "n_neg": 300,
+              "n_rej_pos": 135,
+              "n_pos": 300,
+              "rej_neg_pct": 95.0,
+              "rej_pos_pct": 45.0,
+              "gap_pt": 50.0,
+              "coverage_pct": 70.0,
+              "target_coverage_pct": 70.0,
+              "max_attainable_coverage_pct": 74.66666666666667,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9740669414217379,
+              "n_rej_neg": 286,
+              "n_neg": 300,
+              "n_rej_pos": 134,
+              "n_pos": 300,
+              "rej_neg_pct": 95.33333333333334,
+              "rej_pos_pct": 44.666666666666664,
+              "gap_pt": 50.66666666666667,
+              "coverage_pct": 70.0,
+              "target_coverage_pct": 70.0,
+              "max_attainable_coverage_pct": 71.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.6666666666666714
+          }
+        },
+        "auc": {
+          "all3": 0.9238055555555555,
+          "drop_sharp": 0.6084611111111111,
+          "drop_contr": 0.9203833333333333,
+          "drop_clip": 0.9219
+        }
+      },
+      "motion_blur_25": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 83.5,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 205,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 68.33333333333333,
+            "gap_pt": 30.333333333333336,
+            "coverage_pct": 83.5
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 92,
+            "n_neg": 300,
+            "n_rej_pos": 2,
+            "n_pos": 300,
+            "rej_neg_pct": 30.666666666666664,
+            "rej_pos_pct": 0.6666666666666667,
+            "gap_pt": 30.0,
+            "coverage_pct": 15.666666666666668
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 207,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 69.0,
+            "gap_pt": 29.666666666666668,
+            "coverage_pct": 83.83333333333334
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 205,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 68.33333333333333,
+            "gap_pt": 30.333333333333336,
+            "coverage_pct": 83.5
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9822190448571562,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 205,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 68.33333333333333,
+            "gap_pt": 30.333333333333336,
+            "coverage_pct": 83.5,
+            "target_coverage_pct": 83.5,
+            "max_attainable_coverage_pct": 87.0,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 112,
+            "n_neg": 300,
+            "n_rej_pos": 17,
+            "n_pos": 300,
+            "rej_neg_pct": 37.333333333333336,
+            "rej_pos_pct": 5.666666666666666,
+            "gap_pt": 31.666666666666664,
+            "coverage_pct": 21.5,
+            "target_coverage_pct": 83.5,
+            "max_attainable_coverage_pct": 21.5,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9734474818910366,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 205,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 68.33333333333333,
+            "gap_pt": 30.333333333333336,
+            "coverage_pct": 83.5,
+            "target_coverage_pct": 83.5,
+            "max_attainable_coverage_pct": 87.0,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9832243784504118,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 205,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 68.33333333333333,
+            "gap_pt": 30.333333333333336,
+            "coverage_pct": 83.5,
+            "target_coverage_pct": 83.5,
+            "max_attainable_coverage_pct": 85.33333333333334,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 21.5,
+            "all3": {
+              "threshold": 0.6272293086182222,
+              "n_rej_neg": 129,
+              "n_neg": 300,
+              "n_rej_pos": 0,
+              "n_pos": 300,
+              "rej_neg_pct": 43.0,
+              "rej_pos_pct": 0.0,
+              "gap_pt": 43.0,
+              "coverage_pct": 21.5,
+              "target_coverage_pct": 21.5,
+              "max_attainable_coverage_pct": 87.0,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 112,
+              "n_neg": 300,
+              "n_rej_pos": 17,
+              "n_pos": 300,
+              "rej_neg_pct": 37.333333333333336,
+              "rej_pos_pct": 5.666666666666666,
+              "gap_pt": 31.666666666666664,
+              "coverage_pct": 21.5,
+              "target_coverage_pct": 21.5,
+              "max_attainable_coverage_pct": 21.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -11.333333333333336
+          },
+          "drop_contr": {
+            "target_coverage_pct": 83.5,
+            "all3": {
+              "threshold": 0.9822190448571562,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 205,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 68.33333333333333,
+              "gap_pt": 30.333333333333336,
+              "coverage_pct": 83.5,
+              "target_coverage_pct": 83.5,
+              "max_attainable_coverage_pct": 87.0,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9734474818910366,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 205,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 68.33333333333333,
+              "gap_pt": 30.333333333333336,
+              "coverage_pct": 83.5,
+              "target_coverage_pct": 83.5,
+              "max_attainable_coverage_pct": 87.0,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 83.5,
+            "all3": {
+              "threshold": 0.9822190448571562,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 205,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 68.33333333333333,
+              "gap_pt": 30.333333333333336,
+              "coverage_pct": 83.5,
+              "target_coverage_pct": 83.5,
+              "max_attainable_coverage_pct": 87.0,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9832243784504118,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 205,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 68.33333333333333,
+              "gap_pt": 30.333333333333336,
+              "coverage_pct": 83.5,
+              "target_coverage_pct": 83.5,
+              "max_attainable_coverage_pct": 85.33333333333334,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9264666666666667,
+          "drop_sharp": 0.6671,
+          "drop_contr": 0.9220555555555555,
+          "drop_clip": 0.9257166666666666
+        }
+      },
+      "underexpose_0.35": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 66.66666666666666,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 111,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 37.0,
+            "gap_pt": 59.333333333333336,
+            "coverage_pct": 66.66666666666666
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 270,
+            "n_neg": 300,
+            "n_rej_pos": 5,
+            "n_pos": 300,
+            "rej_neg_pct": 90.0,
+            "rej_pos_pct": 1.6666666666666667,
+            "gap_pt": 88.33333333333333,
+            "coverage_pct": 45.83333333333333
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 273,
+            "n_neg": 300,
+            "n_rej_pos": 116,
+            "n_pos": 300,
+            "rej_neg_pct": 91.0,
+            "rej_pos_pct": 38.666666666666664,
+            "gap_pt": 52.33333333333333,
+            "coverage_pct": 64.83333333333333
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 115,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 38.333333333333336,
+            "gap_pt": 57.99999999999999,
+            "coverage_pct": 67.33333333333333
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9807414907521961,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 111,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 37.0,
+            "gap_pt": 59.333333333333336,
+            "coverage_pct": 66.66666666666666,
+            "target_coverage_pct": 66.66666666666666,
+            "max_attainable_coverage_pct": 83.83333333333334,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 274,
+            "n_neg": 300,
+            "n_rej_pos": 110,
+            "n_pos": 300,
+            "rej_neg_pct": 91.33333333333333,
+            "rej_pos_pct": 36.666666666666664,
+            "gap_pt": 54.666666666666664,
+            "coverage_pct": 64.0,
+            "target_coverage_pct": 66.66666666666666,
+            "max_attainable_coverage_pct": 64.0,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9926102312589133,
+            "n_rej_neg": 279,
+            "n_neg": 300,
+            "n_rej_pos": 121,
+            "n_pos": 300,
+            "rej_neg_pct": 93.0,
+            "rej_pos_pct": 40.33333333333333,
+            "gap_pt": 52.666666666666664,
+            "coverage_pct": 66.66666666666666,
+            "target_coverage_pct": 66.66666666666666,
+            "max_attainable_coverage_pct": 81.66666666666667,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9722839179328865,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 111,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 37.0,
+            "gap_pt": 59.333333333333336,
+            "coverage_pct": 66.66666666666666,
+            "target_coverage_pct": 66.66666666666666,
+            "max_attainable_coverage_pct": 69.33333333333334,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 64.0,
+            "all3": {
+              "threshold": 0.9661179628720572,
+              "n_rej_neg": 285,
+              "n_neg": 300,
+              "n_rej_pos": 99,
+              "n_pos": 300,
+              "rej_neg_pct": 95.0,
+              "rej_pos_pct": 33.0,
+              "gap_pt": 62.0,
+              "coverage_pct": 64.0,
+              "target_coverage_pct": 64.0,
+              "max_attainable_coverage_pct": 83.83333333333334,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 274,
+              "n_neg": 300,
+              "n_rej_pos": 110,
+              "n_pos": 300,
+              "rej_neg_pct": 91.33333333333333,
+              "rej_pos_pct": 36.666666666666664,
+              "gap_pt": 54.666666666666664,
+              "coverage_pct": 64.0,
+              "target_coverage_pct": 64.0,
+              "max_attainable_coverage_pct": 64.0,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -7.333333333333336
+          },
+          "drop_contr": {
+            "target_coverage_pct": 66.66666666666666,
+            "all3": {
+              "threshold": 0.9807414907521961,
+              "n_rej_neg": 289,
+              "n_neg": 300,
+              "n_rej_pos": 111,
+              "n_pos": 300,
+              "rej_neg_pct": 96.33333333333334,
+              "rej_pos_pct": 37.0,
+              "gap_pt": 59.333333333333336,
+              "coverage_pct": 66.66666666666666,
+              "target_coverage_pct": 66.66666666666666,
+              "max_attainable_coverage_pct": 83.83333333333334,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9926102312589133,
+              "n_rej_neg": 279,
+              "n_neg": 300,
+              "n_rej_pos": 121,
+              "n_pos": 300,
+              "rej_neg_pct": 93.0,
+              "rej_pos_pct": 40.33333333333333,
+              "gap_pt": 52.666666666666664,
+              "coverage_pct": 66.66666666666666,
+              "target_coverage_pct": 66.66666666666666,
+              "max_attainable_coverage_pct": 81.66666666666667,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -6.666666666666671
+          },
+          "drop_clip": {
+            "target_coverage_pct": 66.66666666666666,
+            "all3": {
+              "threshold": 0.9807414907521961,
+              "n_rej_neg": 289,
+              "n_neg": 300,
+              "n_rej_pos": 111,
+              "n_pos": 300,
+              "rej_neg_pct": 96.33333333333334,
+              "rej_pos_pct": 37.0,
+              "gap_pt": 59.333333333333336,
+              "coverage_pct": 66.66666666666666,
+              "target_coverage_pct": 66.66666666666666,
+              "max_attainable_coverage_pct": 83.83333333333334,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9722839179328865,
+              "n_rej_neg": 289,
+              "n_neg": 300,
+              "n_rej_pos": 111,
+              "n_pos": 300,
+              "rej_neg_pct": 96.33333333333334,
+              "rej_pos_pct": 37.0,
+              "gap_pt": 59.333333333333336,
+              "coverage_pct": 66.66666666666666,
+              "target_coverage_pct": 66.66666666666666,
+              "max_attainable_coverage_pct": 69.33333333333334,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9435222222222223,
+          "drop_sharp": 0.9394777777777777,
+          "drop_contr": 0.8974444444444445,
+          "drop_clip": 0.9474888888888889
+        }
+      },
+      "overexpose_2.2": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 100.0,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 293,
+            "n_neg": 300,
+            "n_rej_pos": 5,
+            "n_pos": 300,
+            "rej_neg_pct": 97.66666666666667,
+            "rej_pos_pct": 1.6666666666666667,
+            "gap_pt": 96.0,
+            "coverage_pct": 49.666666666666664
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.0010000000000000007,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 49.833333333333336,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 3.16227766016838e-05,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 49.833333333333336,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 3.16227766016838e-05,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 46.5,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 1.0000000000000002,
+            "n_rej_neg": 300,
+            "n_neg": 300,
+            "n_rej_pos": 300,
+            "n_pos": 300,
+            "rej_neg_pct": 100.0,
+            "rej_pos_pct": 100.0,
+            "gap_pt": 0.0,
+            "coverage_pct": 100.0,
+            "target_coverage_pct": 100.0,
+            "max_attainable_coverage_pct": 49.833333333333336,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 49.833333333333336,
+            "all3": {
+              "threshold": 0.0010000000000000005,
+              "n_rej_neg": 294,
+              "n_neg": 300,
+              "n_rej_pos": 5,
+              "n_pos": 300,
+              "rej_neg_pct": 98.0,
+              "rej_pos_pct": 1.6666666666666667,
+              "gap_pt": 96.33333333333334,
+              "coverage_pct": 49.833333333333336,
+              "target_coverage_pct": 49.833333333333336,
+              "max_attainable_coverage_pct": 49.833333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 3.1622776601683795e-05,
+              "n_rej_neg": 294,
+              "n_neg": 300,
+              "n_rej_pos": 5,
+              "n_pos": 300,
+              "rej_neg_pct": 98.0,
+              "rej_pos_pct": 1.6666666666666667,
+              "gap_pt": 96.33333333333334,
+              "coverage_pct": 49.833333333333336,
+              "target_coverage_pct": 49.833333333333336,
+              "max_attainable_coverage_pct": 49.833333333333336,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 46.5,
+            "all3": {
+              "threshold": 0.000763943941957631,
+              "n_rej_neg": 278,
+              "n_neg": 300,
+              "n_rej_pos": 1,
+              "n_pos": 300,
+              "rej_neg_pct": 92.66666666666666,
+              "rej_pos_pct": 0.33333333333333337,
+              "gap_pt": 92.33333333333333,
+              "coverage_pct": 46.5,
+              "target_coverage_pct": 46.5,
+              "max_attainable_coverage_pct": 49.833333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 3.1622776601683795e-05,
+              "n_rej_neg": 278,
+              "n_neg": 300,
+              "n_rej_pos": 1,
+              "n_pos": 300,
+              "rej_neg_pct": 92.66666666666666,
+              "rej_pos_pct": 0.33333333333333337,
+              "gap_pt": 92.33333333333333,
+              "coverage_pct": 46.5,
+              "target_coverage_pct": 46.5,
+              "max_attainable_coverage_pct": 46.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          },
+          "drop_clip": {
+            "target_coverage_pct": 49.833333333333336,
+            "all3": {
+              "threshold": 0.0010000000000000005,
+              "n_rej_neg": 294,
+              "n_neg": 300,
+              "n_rej_pos": 5,
+              "n_pos": 300,
+              "rej_neg_pct": 98.0,
+              "rej_pos_pct": 1.6666666666666667,
+              "gap_pt": 96.33333333333334,
+              "coverage_pct": 49.833333333333336,
+              "target_coverage_pct": 49.833333333333336,
+              "max_attainable_coverage_pct": 49.833333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 294,
+              "n_neg": 300,
+              "n_rej_pos": 5,
+              "n_pos": 300,
+              "rej_neg_pct": 98.0,
+              "rej_pos_pct": 1.6666666666666667,
+              "gap_pt": 96.33333333333334,
+              "coverage_pct": 49.833333333333336,
+              "target_coverage_pct": 49.833333333333336,
+              "max_attainable_coverage_pct": 49.833333333333336,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9894333333333334,
+          "drop_sharp": 0.9893444444444445,
+          "drop_contr": 0.9632111111111111,
+          "drop_clip": 0.9894333333333334
+        }
+      },
+      "lowcontrast_0.30": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 76.66666666666667,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 164,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 54.666666666666664,
+            "gap_pt": 44.0,
+            "coverage_pct": 76.66666666666667
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 285,
+            "n_neg": 300,
+            "n_rej_pos": 9,
+            "n_pos": 300,
+            "rej_neg_pct": 95.0,
+            "rej_pos_pct": 3.0,
+            "gap_pt": 92.0,
+            "coverage_pct": 49.0
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 165,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 55.00000000000001,
+            "gap_pt": 41.333333333333336,
+            "coverage_pct": 75.66666666666667
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 167,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 55.666666666666664,
+            "gap_pt": 43.0,
+            "coverage_pct": 77.16666666666666
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9816851917537877,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 164,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 54.666666666666664,
+            "gap_pt": 44.0,
+            "coverage_pct": 76.66666666666667,
+            "target_coverage_pct": 76.66666666666667,
+            "max_attainable_coverage_pct": 78.5,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 1.0,
+            "n_rej_neg": 287,
+            "n_neg": 300,
+            "n_rej_pos": 13,
+            "n_pos": 300,
+            "rej_neg_pct": 95.66666666666667,
+            "rej_pos_pct": 4.333333333333334,
+            "gap_pt": 91.33333333333333,
+            "coverage_pct": 50.0,
+            "target_coverage_pct": 76.66666666666667,
+            "max_attainable_coverage_pct": 50.0,
+            "coverage_attained": false
+          },
+          "drop_contr": {
+            "threshold": 0.9965109893131207,
+            "n_rej_neg": 289,
+            "n_neg": 300,
+            "n_rej_pos": 171,
+            "n_pos": 300,
+            "rej_neg_pct": 96.33333333333334,
+            "rej_pos_pct": 56.99999999999999,
+            "gap_pt": 39.33333333333333,
+            "coverage_pct": 76.66666666666667,
+            "target_coverage_pct": 76.66666666666667,
+            "max_attainable_coverage_pct": 76.83333333333333,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 0.9726539613285945,
+            "n_rej_neg": 296,
+            "n_neg": 300,
+            "n_rej_pos": 164,
+            "n_pos": 300,
+            "rej_neg_pct": 98.66666666666667,
+            "rej_pos_pct": 54.666666666666664,
+            "gap_pt": 44.0,
+            "coverage_pct": 76.66666666666667,
+            "target_coverage_pct": 76.66666666666667,
+            "max_attainable_coverage_pct": 78.5,
+            "coverage_attained": true
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 50.0,
+            "all3": {
+              "threshold": 0.7886352875968744,
+              "n_rej_neg": 269,
+              "n_neg": 300,
+              "n_rej_pos": 31,
+              "n_pos": 300,
+              "rej_neg_pct": 89.66666666666666,
+              "rej_pos_pct": 10.333333333333334,
+              "gap_pt": 79.33333333333333,
+              "coverage_pct": 50.0,
+              "target_coverage_pct": 50.0,
+              "max_attainable_coverage_pct": 78.5,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 287,
+              "n_neg": 300,
+              "n_rej_pos": 13,
+              "n_pos": 300,
+              "rej_neg_pct": 95.66666666666667,
+              "rej_pos_pct": 4.333333333333334,
+              "gap_pt": 91.33333333333333,
+              "coverage_pct": 50.0,
+              "target_coverage_pct": 50.0,
+              "max_attainable_coverage_pct": 50.0,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 12.0
+          },
+          "drop_contr": {
+            "target_coverage_pct": 76.66666666666667,
+            "all3": {
+              "threshold": 0.9816851917537877,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 164,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 54.666666666666664,
+              "gap_pt": 44.0,
+              "coverage_pct": 76.66666666666667,
+              "target_coverage_pct": 76.66666666666667,
+              "max_attainable_coverage_pct": 78.5,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9965109893131207,
+              "n_rej_neg": 289,
+              "n_neg": 300,
+              "n_rej_pos": 171,
+              "n_pos": 300,
+              "rej_neg_pct": 96.33333333333334,
+              "rej_pos_pct": 56.99999999999999,
+              "gap_pt": 39.33333333333333,
+              "coverage_pct": 76.66666666666667,
+              "target_coverage_pct": 76.66666666666667,
+              "max_attainable_coverage_pct": 76.83333333333333,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -4.666666666666671
+          },
+          "drop_clip": {
+            "target_coverage_pct": 76.66666666666667,
+            "all3": {
+              "threshold": 0.9816851917537877,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 164,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 54.666666666666664,
+              "gap_pt": 44.0,
+              "coverage_pct": 76.66666666666667,
+              "target_coverage_pct": 76.66666666666667,
+              "max_attainable_coverage_pct": 78.5,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9726539613285945,
+              "n_rej_neg": 296,
+              "n_neg": 300,
+              "n_rej_pos": 164,
+              "n_pos": 300,
+              "rej_neg_pct": 98.66666666666667,
+              "rej_pos_pct": 54.666666666666664,
+              "gap_pt": 44.0,
+              "coverage_pct": 76.66666666666667,
+              "target_coverage_pct": 76.66666666666667,
+              "max_attainable_coverage_pct": 78.5,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 0.0
+          }
+        },
+        "auc": {
+          "all3": 0.9573111111111111,
+          "drop_sharp": 0.97525,
+          "drop_contr": 0.9116222222222222,
+          "drop_clip": 0.9573111111111111
+        }
+      },
+      "clean": {
+        "n": 600,
+        "n_neg": 300,
+        "n_pos": 300,
+        "base_coverage_pct": 7.166666666666667,
+        "fixed_threshold": {
+          "all3": {
+            "threshold": 0.98,
+            "n_rej_neg": 33,
+            "n_neg": 300,
+            "n_rej_pos": 10,
+            "n_pos": 300,
+            "rej_neg_pct": 11.0,
+            "rej_pos_pct": 3.3333333333333335,
+            "gap_pt": 7.666666666666666,
+            "coverage_pct": 7.166666666666667
+          },
+          "drop_sharp": {
+            "threshold": 0.98,
+            "n_rej_neg": 26,
+            "n_neg": 300,
+            "n_rej_pos": 16,
+            "n_pos": 300,
+            "rej_neg_pct": 8.666666666666668,
+            "rej_pos_pct": 5.333333333333334,
+            "gap_pt": 3.3333333333333335,
+            "coverage_pct": 7.000000000000001
+          },
+          "drop_contr": {
+            "threshold": 0.98,
+            "n_rej_neg": 23,
+            "n_neg": 300,
+            "n_rej_pos": 16,
+            "n_pos": 300,
+            "rej_neg_pct": 7.666666666666666,
+            "rej_pos_pct": 5.333333333333334,
+            "gap_pt": 2.3333333333333335,
+            "coverage_pct": 6.5
+          },
+          "drop_clip": {
+            "threshold": 0.98,
+            "n_rej_neg": 30,
+            "n_neg": 300,
+            "n_rej_pos": 0,
+            "n_pos": 300,
+            "rej_neg_pct": 10.0,
+            "rej_pos_pct": 0.0,
+            "gap_pt": 10.0,
+            "coverage_pct": 5.0
+          }
+        },
+        "equal_coverage": {
+          "all3": {
+            "threshold": 0.9800027766129855,
+            "n_rej_neg": 33,
+            "n_neg": 300,
+            "n_rej_pos": 10,
+            "n_pos": 300,
+            "rej_neg_pct": 11.0,
+            "rej_pos_pct": 3.3333333333333335,
+            "gap_pt": 7.666666666666666,
+            "coverage_pct": 7.166666666666667,
+            "target_coverage_pct": 7.166666666666667,
+            "max_attainable_coverage_pct": 43.333333333333336,
+            "coverage_attained": true
+          },
+          "drop_sharp": {
+            "threshold": 0.9821812460029972,
+            "n_rej_neg": 26,
+            "n_neg": 300,
+            "n_rej_pos": 17,
+            "n_pos": 300,
+            "rej_neg_pct": 8.666666666666668,
+            "rej_pos_pct": 5.666666666666666,
+            "gap_pt": 3.0,
+            "coverage_pct": 7.166666666666667,
+            "target_coverage_pct": 7.166666666666667,
+            "max_attainable_coverage_pct": 41.66666666666667,
+            "coverage_attained": true
+          },
+          "drop_contr": {
+            "threshold": 0.9831742408007298,
+            "n_rej_neg": 24,
+            "n_neg": 300,
+            "n_rej_pos": 19,
+            "n_pos": 300,
+            "rej_neg_pct": 8.0,
+            "rej_pos_pct": 6.333333333333334,
+            "gap_pt": 1.6666666666666667,
+            "coverage_pct": 7.166666666666667,
+            "target_coverage_pct": 7.166666666666667,
+            "max_attainable_coverage_pct": 40.166666666666664,
+            "coverage_attained": true
+          },
+          "drop_clip": {
+            "threshold": 1.0,
+            "n_rej_neg": 37,
+            "n_neg": 300,
+            "n_rej_pos": 0,
+            "n_pos": 300,
+            "rej_neg_pct": 12.333333333333334,
+            "rej_pos_pct": 0.0,
+            "gap_pt": 12.333333333333334,
+            "coverage_pct": 6.166666666666667,
+            "target_coverage_pct": 7.166666666666667,
+            "max_attainable_coverage_pct": 6.166666666666667,
+            "coverage_attained": false
+          }
+        },
+        "matched_coverage": {
+          "drop_sharp": {
+            "target_coverage_pct": 7.166666666666667,
+            "all3": {
+              "threshold": 0.9800027766129855,
+              "n_rej_neg": 33,
+              "n_neg": 300,
+              "n_rej_pos": 10,
+              "n_pos": 300,
+              "rej_neg_pct": 11.0,
+              "rej_pos_pct": 3.3333333333333335,
+              "gap_pt": 7.666666666666666,
+              "coverage_pct": 7.166666666666667,
+              "target_coverage_pct": 7.166666666666667,
+              "max_attainable_coverage_pct": 43.333333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9821812460029972,
+              "n_rej_neg": 26,
+              "n_neg": 300,
+              "n_rej_pos": 17,
+              "n_pos": 300,
+              "rej_neg_pct": 8.666666666666668,
+              "rej_pos_pct": 5.666666666666666,
+              "gap_pt": 3.0,
+              "coverage_pct": 7.166666666666667,
+              "target_coverage_pct": 7.166666666666667,
+              "max_attainable_coverage_pct": 41.66666666666667,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -4.666666666666666
+          },
+          "drop_contr": {
+            "target_coverage_pct": 7.166666666666667,
+            "all3": {
+              "threshold": 0.9800027766129855,
+              "n_rej_neg": 33,
+              "n_neg": 300,
+              "n_rej_pos": 10,
+              "n_pos": 300,
+              "rej_neg_pct": 11.0,
+              "rej_pos_pct": 3.3333333333333335,
+              "gap_pt": 7.666666666666666,
+              "coverage_pct": 7.166666666666667,
+              "target_coverage_pct": 7.166666666666667,
+              "max_attainable_coverage_pct": 43.333333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 0.9831742408007298,
+              "n_rej_neg": 24,
+              "n_neg": 300,
+              "n_rej_pos": 19,
+              "n_pos": 300,
+              "rej_neg_pct": 8.0,
+              "rej_pos_pct": 6.333333333333334,
+              "gap_pt": 1.6666666666666667,
+              "coverage_pct": 7.166666666666667,
+              "target_coverage_pct": 7.166666666666667,
+              "max_attainable_coverage_pct": 40.166666666666664,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": -5.999999999999999
+          },
+          "drop_clip": {
+            "target_coverage_pct": 6.166666666666667,
+            "all3": {
+              "threshold": 0.9747201664683629,
+              "n_rej_neg": 30,
+              "n_neg": 300,
+              "n_rej_pos": 7,
+              "n_pos": 300,
+              "rej_neg_pct": 10.0,
+              "rej_pos_pct": 2.3333333333333335,
+              "gap_pt": 7.666666666666666,
+              "coverage_pct": 6.166666666666667,
+              "target_coverage_pct": 6.166666666666667,
+              "max_attainable_coverage_pct": 43.333333333333336,
+              "coverage_attained": true
+            },
+            "ablated": {
+              "threshold": 1.0,
+              "n_rej_neg": 37,
+              "n_neg": 300,
+              "n_rej_pos": 0,
+              "n_pos": 300,
+              "rej_neg_pct": 12.333333333333334,
+              "rej_pos_pct": 0.0,
+              "gap_pt": 12.333333333333334,
+              "coverage_pct": 6.166666666666667,
+              "target_coverage_pct": 6.166666666666667,
+              "max_attainable_coverage_pct": 6.166666666666667,
+              "coverage_attained": true
+            },
+            "delta_gap_pt": 4.666666666666668
+          }
+        },
+        "auc": {
+          "all3": 0.44719444444444445,
+          "drop_sharp": 0.4218277777777778,
+          "drop_contr": 0.4020722222222222,
+          "drop_clip": 0.5616666666666666
+        }
+      }
+    }
+  },
+  "qmin_sensitivity_pooled_degraded": {
+    "sample_596": {
+      "0.90": {
+        "all3": 40.33333333333333,
+        "drop_sharp": 28.583333333333332,
+        "drop_contr": 36.125,
+        "drop_clip": 49.041666666666664
+      },
+      "0.95": {
+        "all3": 35.083333333333336,
+        "drop_sharp": 32.54166666666667,
+        "drop_contr": 31.75,
+        "drop_clip": 44.79166666666667
+      },
+      "0.97": {
+        "all3": 32.208333333333336,
+        "drop_sharp": 34.0,
+        "drop_contr": 30.375000000000004,
+        "drop_clip": 43.75
+      },
+      "0.98": {
+        "all3": 31.291666666666668,
+        "drop_sharp": 34.66666666666667,
+        "drop_contr": 29.791666666666668,
+        "drop_clip": 43.20833333333333
+      },
+      "0.99": {
+        "all3": 30.208333333333332,
+        "drop_sharp": 35.125,
+        "drop_contr": 29.041666666666664,
+        "drop_clip": 42.541666666666664
+      },
+      "1.00": {
+        "all3": 23.458333333333332,
+        "drop_sharp": 29.833333333333336,
+        "drop_contr": 22.833333333333332,
+        "drop_clip": 41.70833333333333
+      }
+    },
+    "main_1000": {
+      "0.90": {
+        "all3": 36.05,
+        "drop_sharp": 26.625,
+        "drop_contr": 30.975,
+        "drop_clip": 43.974999999999994
+      },
+      "0.95": {
+        "all3": 29.625,
+        "drop_sharp": 30.049999999999997,
+        "drop_contr": 26.900000000000002,
+        "drop_clip": 39.95
+      },
+      "0.97": {
+        "all3": 26.974999999999998,
+        "drop_sharp": 31.724999999999998,
+        "drop_contr": 24.7,
+        "drop_clip": 37.724999999999994
+      },
+      "0.98": {
+        "all3": 25.324999999999996,
+        "drop_sharp": 32.35,
+        "drop_contr": 23.724999999999998,
+        "drop_clip": 36.925000000000004
+      },
+      "0.99": {
+        "all3": 23.75,
+        "drop_sharp": 32.85,
+        "drop_contr": 22.6,
+        "drop_clip": 36.375
+      },
+      "1.00": {
+        "all3": 17.8,
+        "drop_sharp": 27.500000000000004,
+        "drop_contr": 17.224999999999998,
+        "drop_clip": 35.4
+      }
+    }
+  },
+  "crosscheck_joint_table_saved_q": {
+    "0.90": 36.05,
+    "0.95": 29.625,
+    "0.97": 26.974999999999998,
+    "0.98": 25.324999999999996,
+    "0.99": 23.75,
+    "1.00": 17.8
+  },
+  "headroom": {
+    "main_1000": {
+      "clean_only": {
+        "cracked": {
+          "n": 500,
+          "median_V_over_Vref": 6.795905687902243,
+          "median_C_over_Cref": 6.113669190731119
+        },
+        "intact": {
+          "n": 500,
+          "median_V_over_Vref": 2.033326395262323,
+          "median_C_over_Cref": 1.6789533679398039
+        }
+      },
+      "degraded_pooled": {
+        "cracked": {
+          "n": 4000,
+          "median_V_over_Vref": 0.7991704140189013,
+          "median_C_over_Cref": 4.851841051680019
+        },
+        "intact": {
+          "n": 4000,
+          "median_V_over_Vref": 0.29296685537246725,
+          "median_C_over_Cref": 1.0162548140604883
+        }
+      },
+      "all9_pooled": {
+        "cracked": {
+          "n": 4500,
+          "median_V_over_Vref": 0.9065995840190808,
+          "median_C_over_Cref": 5.03877809051137
+        },
+        "intact": {
+          "n": 4500,
+          "median_V_over_Vref": 0.31790617877080785,
+          "median_C_over_Cref": 1.0993846084889467
+        }
+      }
+    },
+    "sample_596": {
+      "clean_only": {
+        "cracked": {
+          "n": 300,
+          "median_V_over_Vref": 8.034015312873395,
+          "median_C_over_Cref": 6.157591659951823
+        },
+        "intact": {
+          "n": 300,
+          "median_V_over_Vref": 2.085033553050292,
+          "median_C_over_Cref": 1.6479776255217056
+        }
+      },
+      "degraded_pooled": {
+        "cracked": {
+          "n": 2400,
+          "median_V_over_Vref": 0.8911703386249974,
+          "median_C_over_Cref": 4.837888556230634
+        },
+        "intact": {
+          "n": 2400,
+          "median_V_over_Vref": 0.2971816609748017,
+          "median_C_over_Cref": 0.9941069941311782
+        }
+      },
+      "all9_pooled": {
+        "cracked": {
+          "n": 2700,
+          "median_V_over_Vref": 1.0289162025506002,
+          "median_C_over_Cref": 5.057024281453461
+        },
+        "intact": {
+          "n": 2700,
+          "median_V_over_Vref": 0.3212574867419936,
+          "median_C_over_Cref": 1.075811568552695
+        }
+      }
+    }
+  }
+}

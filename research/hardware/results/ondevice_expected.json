@@ -1,0 +1,32 @@
+{
+  "tflite": "mnv2_full_int8_160.tflite",
+  "interpreter": "BUILTIN_REF (no XNNPACK delegate)",
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "rows": [
+    {
+      "pattern": 0,
+      "in_fnv1a": "1658DC5",
+      "out_int8": -86,
+      "damage_score": 0.1640625
+    },
+    {
+      "pattern": 1,
+      "in_fnv1a": "BE6F59C5",
+      "out_int8": -117,
+      "damage_score": 0.04296875
+    },
+    {
+      "pattern": 2,
+      "in_fnv1a": "BA3CF61F",
+      "out_int8": -117,
+      "damage_score": 0.04296875
+    },
+    {
+      "pattern": 3,
+      "in_fnv1a": "F38D8C09",
+      "out_int8": -122,
+      "damage_score": 0.0234375
+    }
+  ]
+}

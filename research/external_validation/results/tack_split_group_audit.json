@@ -1,0 +1,486 @@
+{
+  "repository": "TACK-project/TACK_Tunnel_Data",
+  "revision": "352da6d82b7d2fb2097ffb93baab2ddbdce820b8",
+  "group_rule": "regex ^(T[ABC]_Camera[0-9]+_[0-9]+) on the tile filename; suffixes identify tiles/regions within the same named camera frame",
+  "source_csvs": [
+    {
+      "repo_path": "2_model_input/TA_train.csv",
+      "bytes": 20980,
+      "sha256": "df35dfde776e74f33da87f53769bbdb076b03410c62e94a90103b89b4025dcf2"
+    },
+    {
+      "repo_path": "2_model_input/TA_val.csv",
+      "bytes": 5978,
+      "sha256": "5e07f1f230d100cbeeb369f188b2b3280f3e263f53e50afb0c7674be32350cd3"
+    },
+    {
+      "repo_path": "2_model_input/TA_test.csv",
+      "bytes": 3142,
+      "sha256": "10037dda5049364de218db5f9d428f9a2c6ebaeb602ae773d10155a0c18bbe92"
+    },
+    {
+      "repo_path": "2_model_input/TB_train.csv",
+      "bytes": 14378,
+      "sha256": "7bb137b3e06e246338b7c74c6afd479aecf92b15088e2b86c8a17aece26aeef3"
+    },
+    {
+      "repo_path": "2_model_input/TB_val.csv",
+      "bytes": 4112,
+      "sha256": "e8ecba760625d5a694498c4c7518fe70ffa463ff451efc814dd9dc010071c6c5"
+    },
+    {
+      "repo_path": "2_model_input/TB_test.csv",
+      "bytes": 2111,
+      "sha256": "ca008218ab7a1b803cb82972a9014ba04ee8a1d7ac1a207f2720e86e07265002"
+    },
+    {
+      "repo_path": "2_model_input/TC_train.csv",
+      "bytes": 11408,
+      "sha256": "1e57bda7c67feff26657cd7f86cac28a2311b0b1be36507c44ef94fe5d5451dc"
+    },
+    {
+      "repo_path": "2_model_input/TC_val.csv",
+      "bytes": 3288,
+      "sha256": "f4d8830620b7b58574094dcbd4bd74d97da398c41ef41b92341fa5061a6eace9"
+    },
+    {
+      "repo_path": "2_model_input/TC_test.csv",
+      "bytes": 1702,
+      "sha256": "732f931348c4f1162bc9d1f4ba8756d7fcad7d1eeda0cc62b0cdd2fb7998ceb8"
+    }
+  ],
+  "rows": 1516,
+  "split_rows": {
+    "train": 1058,
+    "val": 302,
+    "test": 156
+  },
+  "tunnel_rows": {
+    "TA": 674,
+    "TB": 472,
+    "TC": 370
+  },
+  "base_camera_frame_groups": 369,
+  "groups_spanning_splits": 223,
+  "crossing_groups_by_tunnel": {
+    "TA": 90,
+    "TB": 71,
+    "TC": 62
+  },
+  "examples": [
+    {
+      "base_camera_frame": "TA_Camera3_000001",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000001_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000001_D.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000001_G.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000001_I.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000001_C.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000001_H.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000001_N.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera3_000148",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000148_D_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000148_D_C.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000148_D_D.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera3_000149",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000149_C_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera3_000149_C_C.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000149_C_B.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera3_000149_C_D.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000001",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_E.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_F.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_G.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_M.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000001_N.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000001_H.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000001_I.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000001_L.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000014",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        {
+          "split": "test",
+          "filename": "TA_Camera4_000014_F.png"
+        },
+        {
+          "split": "test",
+          "filename": "TA_Camera4_000014_G.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_H.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_L.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000014_N.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000032",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000032_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000032_D.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000032_G.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000032_I.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000032_N.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000032_C.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000032_E.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000032_F.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000057",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_D.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_E.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_F.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_L.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_M.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000057_N.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000057_A.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000057_I.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000101",
+      "splits": [
+        "test",
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "test",
+          "filename": "TA_Camera4_000101_D_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000101_B_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000101_B_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000101_D_A.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000101_D_C.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000102",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "members": [
+        {
+          "split": "test",
+          "filename": "TA_Camera4_000102_A_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000102_A_D.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000102_C_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000102_C_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000102_C_D.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000125",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000125_B_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000125_D_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000125_D_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000125_D_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000125_D_D.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000125_B_A.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000125_B_D.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000126",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000126_A_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000126_A_C.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000126_C_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000126_C_C.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000126_A_B.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000126_A_D.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000126_C_B.png"
+        }
+      ]
+    },
+    {
+      "base_camera_frame": "TA_Camera4_000147",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "members": [
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000147_D_A.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000147_D_B.png"
+        },
+        {
+          "split": "train",
+          "filename": "TA_Camera4_000147_D_D.png"
+        },
+        {
+          "split": "val",
+          "filename": "TA_Camera4_000147_D_C.png"
+        }
+      ]
+    }
+  ],
+  "interpretation": "The published tile-level CSV partitions are not independent at this filename-derived base-camera-frame grouping. This is a grouping audit, not a pixel-identity claim."
+}

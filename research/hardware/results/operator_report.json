@@ -1,0 +1,551 @@
+{
+  "experiment": "E14 operator action and remote command on a latched supervisor",
+  "on_target_threshold_selections": {
+    "HW-2 (QRecapture2)": 0.919419,
+    "HW-3 (QRecapture3)": 0.851196,
+    "E14 (inject)": 1.0,
+    "E14 (operator)": 1.0
+  },
+  "inject_arm_latency_caveat": "the inject arm's alert->release interval contains the deliberate 120 ms spacing between injected commands and is therefore not a command round-trip measurement; read latency from the operator arm.",
+  "command_channel": "wired serial control channel to the vehicle; the command is integrity-checked and carries a single-use nonce issued at escalation.",
+  "on_target_decision_latency_ms": 275.0,
+  "arms": {
+    "inject": {
+      "threshold": 1.0,
+      "escalated": 20,
+      "alerts": 20,
+      "cleared": 20,
+      "held_unreleased": 0,
+      "alert_to_release_ms": {
+        "n": 20,
+        "min": 535,
+        "median": 647.5,
+        "max": 677
+      },
+      "human_response_ms": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "reject_counters": {
+        "reject_bad_crc": 20,
+        "reject_bad_nonce": 20,
+        "reject_bad_id": 20,
+        "reject_no_latch": 0,
+        "reject_replay": 19,
+        "reject_malformed": 20
+      },
+      "reject_events": [
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "0",
+          "got": "DEADBEEF",
+          "want": "9A4F95EC"
+        },
+        {
+          "reason": "bad_id",
+          "id": "999",
+          "latched": "0"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "0"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "1",
+          "got": "DEADBEEF",
+          "want": "14D4C9C8"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1000",
+          "latched": "1"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "1"
+        },
+        {
+          "reason": "replay",
+          "id": "0"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "2",
+          "got": "DEADBEEF",
+          "want": "AF1FB411"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1001",
+          "latched": "2"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "2"
+        },
+        {
+          "reason": "replay",
+          "id": "1"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "3",
+          "got": "DEADBEEF",
+          "want": "E9379148"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1002",
+          "latched": "3"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "3"
+        },
+        {
+          "reason": "replay",
+          "id": "2"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "4",
+          "got": "DEADBEEF",
+          "want": "D64E8C35"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1003",
+          "latched": "4"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "4"
+        },
+        {
+          "reason": "replay",
+          "id": "3"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "5",
+          "got": "DEADBEEF",
+          "want": "68E98F45"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1004",
+          "latched": "5"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "5"
+        },
+        {
+          "reason": "replay",
+          "id": "4"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "6",
+          "got": "DEADBEEF",
+          "want": "E2BAB154"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1005",
+          "latched": "6"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "6"
+        },
+        {
+          "reason": "replay",
+          "id": "5"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "7",
+          "got": "DEADBEEF",
+          "want": "E5982660"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1006",
+          "latched": "7"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "7"
+        },
+        {
+          "reason": "replay",
+          "id": "6"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "8",
+          "got": "DEADBEEF",
+          "want": "75BE358C"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1007",
+          "latched": "8"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "8"
+        },
+        {
+          "reason": "replay",
+          "id": "7"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "9",
+          "got": "DEADBEEF",
+          "want": "43B56DB"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1008",
+          "latched": "9"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "9"
+        },
+        {
+          "reason": "replay",
+          "id": "8"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "10",
+          "got": "DEADBEEF",
+          "want": "ECDFB7A3"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1009",
+          "latched": "10"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "10"
+        },
+        {
+          "reason": "replay",
+          "id": "9"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "11",
+          "got": "DEADBEEF",
+          "want": "61010CEA"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1010",
+          "latched": "11"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "11"
+        },
+        {
+          "reason": "replay",
+          "id": "10"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "12",
+          "got": "DEADBEEF",
+          "want": "F050E2B5"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1011",
+          "latched": "12"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "12"
+        },
+        {
+          "reason": "replay",
+          "id": "11"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "13",
+          "got": "DEADBEEF",
+          "want": "E9F7FAA2"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1012",
+          "latched": "13"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "13"
+        },
+        {
+          "reason": "replay",
+          "id": "12"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "14",
+          "got": "DEADBEEF",
+          "want": "F56B5390"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1013",
+          "latched": "14"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "14"
+        },
+        {
+          "reason": "replay",
+          "id": "13"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "15",
+          "got": "DEADBEEF",
+          "want": "970CA85B"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1014",
+          "latched": "15"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "15"
+        },
+        {
+          "reason": "replay",
+          "id": "14"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "16",
+          "got": "DEADBEEF",
+          "want": "E1DBE98F"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1015",
+          "latched": "16"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "16"
+        },
+        {
+          "reason": "replay",
+          "id": "15"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "17",
+          "got": "DEADBEEF",
+          "want": "2B66484E"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1016",
+          "latched": "17"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "17"
+        },
+        {
+          "reason": "replay",
+          "id": "16"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "18",
+          "got": "DEADBEEF",
+          "want": "AEDF1A24"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1017",
+          "latched": "18"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "18"
+        },
+        {
+          "reason": "replay",
+          "id": "17"
+        },
+        {
+          "reason": "malformed"
+        },
+        {
+          "reason": "bad_crc",
+          "id": "19",
+          "got": "DEADBEEF",
+          "want": "92FD5F00"
+        },
+        {
+          "reason": "bad_id",
+          "id": "1018",
+          "latched": "19"
+        },
+        {
+          "reason": "bad_nonce",
+          "id": "19"
+        },
+        {
+          "reason": "replay",
+          "id": "18"
+        }
+      ],
+      "postclear_n": 20,
+      "postclear_false_accepts": 0,
+      "postclear_nominal_rejected": 0
+    },
+    "operator": {
+      "threshold": 1.0,
+      "escalated": 20,
+      "alerts": 20,
+      "cleared": 20,
+      "held_unreleased": 0,
+      "alert_to_release_ms": {
+        "n": 20,
+        "min": 899,
+        "median": 1424.5,
+        "max": 5949
+      },
+      "human_response_ms": {
+        "n": 20,
+        "min": 680,
+        "median": 1185.5,
+        "max": 5695
+      },
+      "reject_counters": {
+        "reject_bad_crc": 0,
+        "reject_bad_nonce": 0,
+        "reject_bad_id": 0,
+        "reject_no_latch": 0,
+        "reject_replay": 0,
+        "reject_malformed": 0
+      },
+      "reject_events": [],
+      "postclear_n": 20,
+      "postclear_false_accepts": 0,
+      "postclear_nominal_rejected": 2
+    }
+  },
+  "checks": [
+    {
+      "name": "O1 every escalation raised exactly one alert",
+      "pass": true,
+      "detail": "alerts match escalations"
+    },
+    {
+      "name": "O2 every injected non-authorised command was rejected",
+      "pass": true,
+      "detail": "99 rejections over 20 alerts (>= 80 expected), latch still released 20/20 times by the valid command only"
+    },
+    {
+      "name": "O3 a replayed genuine command was rejected",
+      "pass": true,
+      "detail": "reject_replay=19 over 19 replay opportunities"
+    },
+    {
+      "name": "O4 every valid command released the latch",
+      "pass": true,
+      "detail": "all alerts released"
+    },
+    {
+      "name": "O5 release never re-enabled acceptance of a degraded frame",
+      "pass": true,
+      "detail": "0 false accepts across 40 post-release probes"
+    },
+    {
+      "name": "O5b post-release nominal acceptance reported, not averaged away",
+      "pass": true,
+      "detail": "38 of 40 post-release nominal frames accepted; the 2 rejections are the conservative direction and occur where the on-board selection put the threshold at its pilot's ceiling, leaving no margin -- the same zero-margin effect HW-3 recorded"
+    },
+    {
+      "name": "O6 operator-loop latency reported against the latencies it must compete with",
+      "pass": true,
+      "detail": "median alert->release 1424 ms = 5.2x the 275 ms on-target decision latency and 14.7x the 96.8 ms E6 evidence-identity bound"
+    }
+  ],
+  "not_established": "one operator, attending the console, on a bench; this is not a field human-factors result, and the command channel is wired."
+}

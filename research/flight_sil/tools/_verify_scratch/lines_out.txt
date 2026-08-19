@@ -1,0 +1,323 @@
+==============================================================================
+36 CONFLICT-ONLY CITATIONS (114 = 78 params + 36 of these)
+==============================================================================
+OK   04:184  '`t_exp = 5 ms [ASSUMED]`'
+OK   02:68  '| `01` §4 | `t_re` | 4.7 s |'
+OK   02:525  '| **Total `t_reobs`** | sum | **2.917 s** |'
+OK   02:514  '= 1.730 m s⁻²` `[DERIVED]`'
+OK   02:518  '`[ASSUMED]` 0.15 s (gate + classifier + supervisor)'
+OK   02:524  '| Strobe + expose + read `t_cap` | `[ASSUMED]`'
+OK   02:552  '| **2.638** |'
+OK   02:554  '| **4.369** |'
+OK   02:296  'A 0.5 m camera standoff `[ASSUMED]` in a 1.5 m bore'
+OK   03:429  '`v_res = v_1 e^{−1.5/0.30} = 0.300 × e^{−5} = 2.02 mm/s`'
+OK   03:430  'The three numbers are'
+OK   02:542  '`N_max = 2` `[PAPER]`'
+OK   02:33  '`m_min = 0.298584`'
+OK   03:156  '`N_max = 2` re-observations'
+OK   03:833  '`V_ref = 10.142954` and `C_ref = 0.019228` `[SIB]`'
+OK   02:75  'genuine unreconciled conflict'
+OK   05:151  'Geometry `1280 × 720 px` `[DATASHEET]`'
+OK   05:153  '1280 × 800 active array'
+OK   04:107  '1280×800 global-shutter part of the onsemi AR0144 class'
+OK   00:274  'Says "sibling §7 of `02_…` gets the same 6.00 mm'
+OK   00:244  'the abstract contains no GSD at all'
+OK   01:501  'GSD 0.5 mm·px⁻¹ `[PAPER]`'
+OK   02:55  '`03` §3 derives 0.625 / **2.203** / 3.125 mm px⁻¹ and adopts 2.203'
+OK   02:56  '**Harmonised — this section yields.**'
+OK   02:57  '**Disclose, never harmonise.**'
+OK   02:58  'This section invented a third number where a sibling derived one'
+OK   02:61  'cross-file transcription error in the sibling'
+OK   02:62  'it is a real tension, not a rounding difference'
+OK   02:621  '`V·t_exp = 0.6 × 0.005 = 3.00 mm = 6.0 px`'
+OK   02:684  'Incompatible with the sibling that owns the settle'
+OK   03:220  '`v·t_exp = 6.00 mm` `[DERIVED]`'
+OK   03:221  'gets the same 6.00 mm at a different assumed GSD'
+OK   03:412  'Fixed: `a_dec = a_acc = 1.0 m/s²`'
+OK   03:451  '= 5.76120 s'
+OK   03:452  'baseline over the same ground = d_b/v = 0.572094/0.600'
+OK   03:452  '= 0.95349 s'
+bad: 0 of 36
+
+---- 03:20-24  (the study's own tagging rule (report cites 03:22))
+   20 | > `[SIB]` — a value imported from a sibling supplementary file of this study,
+   21 | > carrying that file's own tag, cited by file and section.
+   22 | > A number with no tag is a defect; none is intended to remain.
+   23 | 
+   24 | ---
+
+---- 03:3-12  (provenance banner quoted in provenance_rule)
+    3 | > **Provenance banner.** Supplementary engineering study, **not** part of the IEEE
+    4 | > ISR/SIAS 2026 extended abstract. Nothing here was measured, tested, flown or
+    5 | > deployed. No on-board inference has ever run in this project: the firmware's
+    6 | > `captureInferenceFrame()` is an unimplemented stub returning `{}`, and the Eq. (1)
+    7 | > quality gate exists only in Python/MATLAB and in the generated `inspection_mil.slx`.
+    8 | > That model uses a `FixedStepDiscrete` solver with `FixedStep = 1`, `StopTime = 10`
+    9 | > (`matlab/buildInspectionMIL.m:33`) — a **dimensionless step index**. No second,
+   10 | > hertz or metre appears anywhere in the executed model. Every rate, latency,
+   11 | > distance and energy below is proposed here, not reproduced.
+   12 | >
+
+---- 01:145-149  (report claims 01:147 is LED optical-drive power)
+  145 | **Unreconciled 4.7× disagreement across this package, now stated.**
+  146 | `04_electrical_architecture_and_schematics.md` §1.3 specifies a *different lamp*:
+  147 | `4 × 3.1 V × 0.70 A = 8.68 W` optical-drive, 9.43 W from the pack `[PAPER]`. At
+  148 | the same 100 lm·W⁻¹ that head emits ~850 lm; §02's `P_aux` breakdown implies
+  149 | ~15 W ≈ 1,350 lm. So the three sections assume 4,000 / 1,350 / 850 lm. This
+
+---- 01:368-372  (report claims 01:370 is the real v envelope)
+  368 | | `f_DoD`, `f_rate`, `η_IR` | Pack derate chain | 0.85 / 0.96 / 0.977 | `[ASSUMED]` / `[ASSUMED]` / `[DERIVED]` — §2.5 |
+  369 | | `t_res` | Landing / approach reserve at hover power | 30 s | `[ASSUMED]` — range 15–60 s; **separate** from `f_DoD` |
+  370 | | `v` | Cruise speed | 0.6 m·s⁻¹ | `[ASSUMED]` — mid of the concept's 0.3–1.0 m·s⁻¹ |
+  371 | | `v_ret` | Return speed, no observation | 1.0 m·s⁻¹ | `[ASSUMED]` — top of the concept band; range 0.6–1.5 |
+  372 | | `d` | Observation pitch | 0.5 m | `[ASSUMED]` — overlap for lining survey; range 0.25–1.0 m |
+
+---- 05:283-287  (report claims 05:285 mis-cites 01:147)
+  283 | it. Take `n_obs = 1/Δ = 5 obs/m` from `03:66` (`Δ = 0.20 m` along-bore capture
+  284 | stride) `[DERIVED]`, and `v ∈ [0.3, 1.0] m/s` `[ASSUMED]` (the concept envelope,
+  285 | also used at `01:147`, nominal `v = 0.6 m·s⁻¹`):
+  286 | 
+  287 | ```
+
+---- 03:288-304  (kinematic block v_1/t_dec/t_settle/x_stop/t_acc/x_acc)
+  288 |   first-order loop of time constant `τ_v` commanding a stop from `v_1` produces
+  289 |   initial deceleration `v_1/τ_v`; that equals `a_dec` exactly at
+  290 |   **`v_1 = a_dec τ_v = 1.0 × 0.30 = 0.300 m/s`** `[DERIVED]`. (This replaces the
+  291 |   previously untagged "initial residual 0.30 m/s"; it is now a consequence of
+  292 |   `a_dec` and `τ_v`, not a free number.)
+  293 | - **Phase B, linear.** First-order decay from `v_1` to `v_res`.
+  294 | 
+  295 | ```
+  296 | t_dec    = (v - v_1)/a_dec = (0.600 - 0.300)/1.0            = 0.3000 s    [DERIVED]
+  297 | t_settle = tau_v ln(v_1/v_res) = 0.30 ln(0.300/0.110132)
+  298 |          = 0.30 x 1.00210                                    = 0.30063 s   [DERIVED]
+  299 | x_stop   = (v^2 - v_1^2)/(2 a_dec) + tau_v (v_1 - v_res)
+  300 |          = (0.360-0.090)/2 + 0.30(0.300-0.110132)
+  301 |          = 0.135000 + 0.056960                               = 0.19196 m   [DERIVED]
+  302 | t_acc    = v/a_acc = 0.600/1.0 (a_acc = a_dec [ASSUMED])      = 0.6000 s    [DERIVED]
+  303 | x_acc    = v^2/(2 a_acc) = 0.360/2.0                          = 0.18000 m   [DERIVED]
+  304 | ```
+
+---- 03:310-322  (t_cap / t_q)
+  310 | 
+  311 | ```
+  312 | t_cap = t_exp + t_read = 0.010 + 0.020 [both ASSUMED]         = 0.0300 s   [DERIVED]
+  313 | t_q   = 15 N / (eta f_clk),  N = 227^2 = 51,529 px [DERIVED, Sec. 3]
+  314 |       = 15 x 51,529 / (0.5 x 4.0e8)
+  315 |       = 7.72935e5 ops / 2.0e8 ops/s                           = 3.865 ms   [DERIVED]
+  316 | ```
+  317 | 
+  318 | with ≈ 15 integer ops/px `[ASSUMED]` (5-tap Laplacian + Σ/Σ² ≈ 9; RMS contrast
+  319 | Σ/Σ² ≈ 3; two clip compares + counter ≈ 3; range 10–25), effective throughput
+  320 | `η = 0.5 op/cycle` `[ASSUMED]` at `f_clk = 400 MHz` `[ASSUMED]`. Range 1.9–9.7 ms
+  321 | across `η` and the three gate geometries. On an 800 MHz Cortex-M55-class host
+  322 | `t_q` halves to 1.93 ms `[DERIVED]`, which is immaterial against `T_obs`.
+
+---- 03:326-337  (DATASHEET anchors + version pinning admission)
+  326 | and `01_…` §3 use the same width). ST's model-zoo benchmark table
+  327 | `image_classification/mobilenetv2/README.md` reports, for **int8 MobileNet v2 1.0,
+  328 | imagenet, 224×224×3**: **1118.27 ms** on STM32H747I-DISCO (Cortex-M7, 400 MHz,
+  329 | 1 CPU) and **20.45 ms** on STM32N6570-DK (NPU) `[DATASHEET]`
+  330 | ([stm32ai-modelzoo, image_classification/mobilenetv2/README.md](https://github.com/STMicroelectronics/stm32ai-modelzoo/blob/main/image_classification/mobilenetv2/README.md),
+  331 | retrieved 2026-08-08; **no commit or release tag was available at retrieval, so
+  332 | the citation is not version-pinned**). An earlier draft of this section anchored
+  333 | on the *0.35-width* rows (96.75 / 298.62 ms, which are additionally the
+  334 | `0.35 fft | Flowers` variant, not the plain `0.35 | imagenet` rows at 113.43 /
+  335 | 321.76 ms on the same board) — that substituted a different network for this
+  336 | project's and is corrected here; the α = 1.00 anchor is **3.8× slower**.
+  337 | 
+
+---- 03:366-372  (cycle table T_obs / M / T_reobs)
+  366 | |---|---|---:|---:|---|
+  367 | | `τ = t_cap + t_fmt + t_q + t_inf + t_logic + t_pub` | shutter → mode published | 0.6336 s | 0.0574 s | `[DERIVED]` |
+  368 | | `T_obs = t_illum + τ` | one further observation from a standing hold | 0.8336 s | 0.2574 s | `[DERIVED]` |
+  369 | | `M = (t_dec + t_settle − x_stop/v) + (t_acc − x_acc/v)` | manoeuvre excess over uninterrupted cruise, charged **once per episode** | 0.5807 s | 0.5807 s | `[DERIVED]` |
+  370 | | `T_reobs,1 = M + T_obs` | episode with one re-observation | **1.414 s** | **0.838 s** | `[DERIVED]` |
+  371 | | `T_reobs,2 = M + 2 T_obs` | episode saturating `N_max = 2` | **2.248 s** | **1.096 s** | `[DERIVED]` |
+  372 | 
+
+---- 03:449-457  (back-up variant operands)
+  449 | total from shutter (R = 1) = tau 0.633556 + (t_dec+t_settle) 0.600630
+  450 |   + t_back 2.139334 + re-settle 0.300630 + T_obs 0.833556 + t_fwd 1.253490
+  451 |                                                              = 5.76120 s  [DERIVED]
+  452 | baseline over the same ground = d_b/v = 0.572094/0.600       = 0.95349 s  [DERIVED]
+  453 | T_reobs,back(R=1) = 5.76120 - 0.95349                        = 4.808 s    [DERIVED]
+  454 | T_reobs,back(R=2) = 4.808 + T_obs                            = 5.641 s    [DERIVED]
+  455 | NPU equivalents: d_b = 0.226419 m, t_back = 1.34587 s
+  456 |   T_reobs,back(R=1) = 2.862 s ; (R=2) = 3.119 s              [DERIVED]
+  457 | ```
+
+---- 03:652-656  (f_p,max line that carries tau)
+  652 | 
+  653 | ```
+  654 | f_p,max = 1/tau : M7 = 1/0.633556 = 1.578 Hz ; NPU = 1/0.057431 = 17.41 Hz [DERIVED]
+  655 | ```
+  656 | 
+
+---- 03:740-746  (settle gate table)
+  740 | 
+  741 | **Settle is gated, not timed.** Capture is released when
+  742 | `v ≤ v_res = 0.110 m/s` **and** `ω ≤ ω_res = 0.147 rad/s` **and** standoff error
+  743 | ≤ 0.05 m `[ASSUMED]`, with a hard cap `t_settle,max = 1.5 s` `[ASSUMED]` (5 τ_v).
+  744 | On timeout the vehicle **captures anyway** and flags the record `settle_timeout`
+  745 | — escalating on a settle timeout would let vehicle disturbance masquerade as a
+  746 | lining defect, which is exactly the confound Sec. 4 warns about.
+
+---- 03:831-835  (Eq.(1) reference values)
+  831 |    at 81.6 % it is infeasible on both.
+  832 | 
+  833 | Eq. (1)'s frozen `V_ref = 10.142954` and `C_ref = 0.019228` `[SIB]`
+  834 | (`buildInspectionMIL.m`, gain `1/10.142954279589901`) were fixed on stored
+  835 | 227×227 patches, and Laplacian variance scales with resampling, so a runtime
+
+---- 03:197-215  (GSD table + settle gates)
+  197 | gate patch spans. Three candidates, all carried through Sec. 12:
+  198 | 
+  199 | | Gate geometry | Pixels `N` | Physical extent | `GSD = extent/px` `[DERIVED]` |
+  200 | |---|---:|---|---:|
+  201 | | Native sensor row | 1280 | 0.800 m | 6.250×10⁻⁴ m/px |
+  202 | | **227×227 resample of the 0.500 m square (adopted nominal)** | 227 | 0.500 m | **2.203×10⁻³ m/px** |
+  203 | | 160×160 network input over the same square | 160 | 0.500 m | 3.125×10⁻³ m/px |
+  204 | 
+  205 | **Blur criterion, translation *and* rotation.** For a multirotor the residual
+  206 | body rate contributes `d_s·ω` to image-plane velocity, and at `d_s = 0.75 m` it
+  207 | dominates modest translation. One pixel of smear at exposure `t_exp = 10 ms`
+  208 | `[ASSUMED]` therefore requires
+  209 | 
+  210 | ```
+  211 | v_res + d_s w_res  <=  GSD / t_exp                                     [DERIVED]
+  212 | adopted nominal:   2.203e-3 / 0.010            = 0.2203 m/s smear-rate budget
+  213 | 50/50 split [ASSUMED]:  v_res = 0.1101 m/s ;  w_res = 0.1101/0.75 = 0.1468 rad/s
+  214 | native  scale:  budget 0.0625 m/s -> v_res 0.03125 m/s
+  215 | 160-px  scale:  budget 0.3125 m/s -> v_res 0.15625 m/s
+
+---- 03:205-227  (blur / smear block)
+  205 | **Blur criterion, translation *and* rotation.** For a multirotor the residual
+  206 | body rate contributes `d_s·ω` to image-plane velocity, and at `d_s = 0.75 m` it
+  207 | dominates modest translation. One pixel of smear at exposure `t_exp = 10 ms`
+  208 | `[ASSUMED]` therefore requires
+  209 | 
+  210 | ```
+  211 | v_res + d_s w_res  <=  GSD / t_exp                                     [DERIVED]
+  212 | adopted nominal:   2.203e-3 / 0.010            = 0.2203 m/s smear-rate budget
+  213 | 50/50 split [ASSUMED]:  v_res = 0.1101 m/s ;  w_res = 0.1101/0.75 = 0.1468 rad/s
+  214 | native  scale:  budget 0.0625 m/s -> v_res 0.03125 m/s
+  215 | 160-px  scale:  budget 0.3125 m/s -> v_res 0.15625 m/s
+  216 | ```
+  217 | 
+  218 | **The first (moving) observation deliberately does not meet this criterion, and
+  219 | that is the entire point of stopping.** At `v = 0.6 m/s` the pass smear is
+  220 | `v·t_exp = 6.00 mm` `[DERIVED]` = 2.72 px at the gate scale, 9.60 px at native
+  221 | (sibling §7 of `02_…` gets the same 6.00 mm at a different assumed GSD). Adding
+  222 | `ω = 0.2 rad/s` `[ASSUMED]` gives 7.50 mm = 3.40 px `[DERIVED]`. So the pass is
+  223 | ~3× the settled budget and the re-observation is genuinely sharper — there is no
+  224 | contradiction between a moving nominal capture and a 1-px settle criterion, only
+  225 | a factor. The alternative design fix is a **strobed short exposure on the pass**:
+  226 | `t_exp,pass ≤ GSD/v = 2.203×10⁻³ / 0.6 = 3.67 ms` `[DERIVED]` would make the
+  227 | pass 1-px-clean and eliminate a class of re-observations outright.
+
+---- 02:53-63  (sec.0 reconciliation entries)
+   53 | | 0.3 | `FM` / drive efficiency | 0.65 / 0.80 | `01` §1: 0.55 / 0.75 | **Disclose.** `01` adopted the union range 0.50–0.72 for `FM`. These offset 0.1 — this section is heavier with better rotors, `01` is lighter with worse ones — which is why the two totals (247.7 vs 246.2 W) agree to 0.6 %. **That agreement is coincidence, not corroboration**; `01` §1 says so, and this section endorses it. |
+   54 | | 0.4 | Illumination inside `P_aux` | LED ≈ 15 W (of `P_aux` = 25 W) | `01` §2.2: 44.4 W; `04` §1.4: 43.33 W | **Disclose + quantify** (§7, lamp sensitivity). The two siblings agree with each other to 2.4 %; this section is the outlier by ~3×. Not rebaselined, because that would ripple through every power, energy and endurance figure in §4 and §7 and stamp false precision onto a three-way disagreement. |
+   55 | | 0.5 | GSD | 0.5 mm px⁻¹ `[ASSUMED]` | `03` §3 derives 0.625 / **2.203** / 3.125 mm px⁻¹ and adopts 2.203 | **Disclose.** `03`'s value follows from its derived optics; this one is a bare round number. `01` §5 imports it tagged `[PAPER]`, which is legal under `01`'s own glossary (that tag admits sibling constants, not only manuscript ones) but reads as if the extended abstract fixed it. **It does not — the abstract contains no ground sample distance** (checked 2026-08-08). `01` now says so at the point of use. The §7 blur *crossover* `ω` is GSD-independent; only the pixel counts move. |
+   56 | | 0.6 | `d_s` (camera standoff) | was 0.5 m → **now 0.75 m nominal** | `03` §3 adopts `d_s = 0.75 m` (range 0.50–1.50), naming this section | **Harmonised — this section yields.** `03` derives the standoff from bore-centring plus its ToF ring and carries it into its optics; this section merely assumed 0.5 m. `03` is right that bore-centring and a 0.5 m standoff cannot both hold in a 1.5 m bore. The 0.5 m case is retained throughout as the labelled alternative, because it changes a headline conclusion — see §3.3. |
+   57 | | 0.7 | `t_reobs` | 2.917 s, absolute wall clock | `01` §4: 4.7 s absolute; `03` §5: 1.414 / 0.838 s *excess over cruise*; `03` §6: 4.808 / 2.862 s excess, back-up variant | **Disclose, never harmonise.** See §0-A. |
+   58 | | 0.8 | Detection latency | `t_det` = 0.15 s `[ASSUMED]` | `03` §5 *derives* `τ` = 0.634 s (M7) / 0.057 s (NPU) | **Disclose + sensitivity** (§7). This section invented a third number where a sibling derived one; §7 now spans `03`'s range. |
+   59 | | 0.9 | Pack usable-energy chain | 44.4 Wh × 0.80 DoD `[ASSUMED]` | `01` §2.5: explicit chain `0.85 × 0.96 × 0.977 = 0.797` | **Disclose.** The 0.4 % agreement is coincidence; `01`'s chain is the better-argued form. Baseline kept at 0.80 so §7 stays comparable with the draft. |
+   60 | | 0.10 | Confinement penalty | **explicit**: blockage + return flow, +3.1 % at a 1.5 m bore (§4) | `01` §1: a single lumped `k_conf` = **1.10** `[ASSUMED]`, range 1.00–1.25 | **Disclose — and note this is the one place this section is the stronger of the two.** `01` multiplies `P_prop` by a lumped factor and its §5 shows that factor swinging endurance +8.1 % / −10.2 %; this section derives the same physics from continuity and gets 1.031, a **3.2× smaller** penalty. `01` §1 already pairs the two ("different treatments of the same physics"); the first version of this §0 omitted the row entirely. Neither is measured, so the 1.10 is not "wrong" — but a reader comparing endurance figures between the two files is comparing a derived correction against a guessed one. |
+   61 | | 0.11 | `t_exp` (exposure) | 5 ms `[ASSUMED]`, range 2–10 | `03` §3: 10 ms | **Disclose.** A 2× difference that feeds every blur number in §7. Note a **cross-file transcription error in the sibling**: `03` line 221 says "sibling §7 of `02_…` gets the same 6.00 mm at a different assumed GSD". It does not — this section gets `0.6 × 0.005 = 3.00 mm`, which is *6.0 **px*** at 0.5 mm px⁻¹. `03` read this section's px count as mm, and the actual difference is the exposure above, not the GSD. Recorded here because `03` is otherwise settled and was not edited by this repair. |
+   62 | | 0.12 | `v_jit` (residual jitter in the hold) | 0.15 m s⁻¹ `[ASSUMED]`, range 0.05–0.30 | `03` §3 sets the settle-release gate at `v_res` = 0.1101 m s⁻¹, `ω_res` = 0.1468 rad s⁻¹ | **Disclose — and it is a real tension, not a rounding difference.** This section's assumed residual jitter is **larger than the speed at which `03` would declare the hold settled at all** (0.15 > 0.1101), so §7's "settled hold" is one `03`'s L2 logic would not release. Worse, `03` §5 shows this section's own `t_settle` = 1.5 s implies `v_res = 0.300·e^{−5} = 2.02 mm s⁻¹` under its first-order model — ~74× *smaller* than the 0.15 m s⁻¹ assumed here at the same instant. **This section assumes both and they are not compatible.** The §7 blur conclusion should be read with that in mind; it is flagged again in §8. |
+   63 | 
+
+---- 02:73-78  (the 01-vs-02 status disagreement)
+   73 | `03`'s difference is **definitional and legitimate** — it charges manoeuvre
+   74 | excess once per episode rather than absolute duration, and states this. The `01`
+   75 | versus `02` gap is a **genuine unreconciled conflict**: same accounting basis,
+   76 | same 1.5 s settle assumption, 1.6× apart. Two contributions are identifiable,
+   77 | and neither closes it:
+   78 | 
+
+---- 00:272-277  (00's record of the 6.00 mm error and the status disagreement)
+  272 | | a | `03` §8 (its lines 523–524) | Imports 01's **superseded** `P_total = 244.4 W`, `t_hover = 523.3 s` and `E_usable = 1.279×10⁵ J` under `[SIB]` tags. Current 01 §2.5 gives 246.2 W and `t_air = 517.7 s` — the same staleness class fixed in 04. | 03's §8 abort predicate and its 314.0 m coverage cross-check are built on the quoted values. Refreshing the citation without re-deriving the predicate would leave 03 internally inconsistent; re-deriving it is a repair of 03, which this pass is not scoped to do. Size of the error: **−1.1 %** on endurance. |
+  273 | | b | `05` §3 (its lines 300–302) | Same staleness, plus a citation to a **table that no longer exists**: it cites "`01:195-200`: 431.9 s at m = 1.05 kg, 649.5 s at m = 0.75 kg". Neither number appears anywhere in current 01; its §5 sensitivity table gives **425.7 s** at 1.05 kg and **644.5 s** at 0.75 kg, and it is not at those lines. 05 then *adopts* `T_flight = 523 s` as a baseline. | `T_flight = 523 s` feeds ~8 downstream derivations in 05 (sortie bytes, card sizing, clock drift, anchoring cost). Changing it to 517.7 s is a rebaseline with real cascade, not a citation refresh. 05 §9 already names `T_flight` its second-weakest assumption. Size: **−1.0 %**. |
+  274 | | c | `03` §3 (its line 221) | Says "sibling §7 of `02_…` gets the same 6.00 mm at a different assumed GSD". 02 gets **3.00 mm**; the 6.0 in 02 is **pixels**, and the real difference is exposure (5 ms here vs 10 ms in 03), not GSD. | An error in 03's prose about 02, not in either file's arithmetic. Recorded in 02 §0.11 so a reader of 02 meets it. |
+  275 | | d | `03` §5 (its lines 426–433) | Concludes of the 4.7 / 2.917 / 1.414 s trio: "The three numbers are **consistent** once that is seen." 02 §0-A and §3.1 above call the 01-vs-02 pair a **genuine unreconciled conflict**. | A real disagreement about the *status* of the conflict, not about any number. Both readings are argued in their own files. Flagging it is more honest than silently making one side match the other. |
+  276 | | e | `03` §4 | Imports 02's ceiling bias (+5.3 % at `z` = 0.2 m) and draught fluctuation (0.105 N) as **point values**, which this repair turned into bands (+3.64…+7.05 %, 0.035–0.175 N). | 03's point values are still 02's nominals, so 03 is narrower rather than wrong. Recorded in 02 §0-B. |
+  277 | 
+
+---- 02:373-389  (blockage / return-flow block)
+  373 | 
+  374 | The rotor mass flow has nowhere to go. In free air it convects to a quiescent far
+  375 | field; in a dead-end pipe continuity forces it back past the vehicle. `[DERIVED]`:
+  376 | `Q = A_d·v_h = 0.05067 × 9.839 = 0.4985 m³ s⁻¹`; `ṁ = ρQ = 0.598 kg s⁻¹`; plan
+  377 | envelope `D_env = b + 2R = 0.377 m`, `A_env = π(0.377/2)² = 0.1116 m²`. Mean
+  378 | annulus return velocity is `u_ret = Q/(A_bore − A_env)`:
+  379 | 
+  380 | | Bore `D_b` (m) | `A_bore` (m²) | `σ_rotor = A_d/A_bore` | `σ_env = A_env/A_bore` | `σ_frontal = A_f/A_bore` | `u_ret` (m s⁻¹) | `u_ret/v_h` |
+  381 | |---|---|---|---|---|---|---|
+  382 | | 1.5 | 1.7671 | 2.87 % | 6.32 % | 1.13 % | 0.301 | 3.06 % |
+  383 | | 2.0 | 3.1416 | 1.61 % | 3.55 % | 0.64 % | 0.165 | 1.67 % |
+  384 | | 3.0 | 7.0686 | 0.72 % | 1.58 % | 0.28 % | 0.072 | 0.73 % |
+  385 | 
+  386 | Worked example, 1.5 m bore: `A_bore = π(0.75)² = 1.7671 m²`;
+  387 | `u_ret = 0.4985/(1.7671 − 0.1116) = 0.4985/1.6555 = 0.3011 m s⁻¹`.
+  388 | 
+  389 | **In a 1.5 m dead-end bore the vehicle generates a self-induced ambient flow of
+
+==============================================================================
+IS tau_v REALLY UNTAGGED?  every 03 line mentioning tau_v / 0.30 s loop const
+==============================================================================
+03:288  tags=-            first-order loop of time constant `τ_v` commanding a stop from `v_1` produces
+03:289  tags=-            initial deceleration `v_1/τ_v`; that equals `a_dec` exactly at
+03:290  tags=DERIVED      **`v_1 = a_dec τ_v = 1.0 × 0.30 = 0.300 m/s`** `[DERIVED]`. (This replaces the
+03:292  tags=-            `a_dec` and `τ_v`, not a free number.)
+03:297  tags=-            t_settle = tau_v ln(v_1/v_res) = 0.30 ln(0.300/0.110132)
+03:299  tags=-            x_stop   = (v^2 - v_1^2)/(2 a_dec) + tau_v (v_1 - v_res)
+03:410  tags=-            `τ_v ∈ [0.2, 0.5] s`, `t_illum ∈ [0.05, 0.50] s`, gate geometry ∈ {native, 227,
+03:415  tags=-            | Corner | `v` | `τ_v` | gate | `t_illum` | class | `v_1` | `t_dec` | `t_settle` | `x_stop` | `M` | `T_obs` | **`T_reobs,1`** |
+03:743  tags=ASSUMED,ASSUMED ≤ 0.05 m `[ASSUMED]`, with a hard cap `t_settle,max = 1.5 s` `[ASSUMED]` (5 τ_v).
+03:798  tags=-            | Velocity-loop `τ_v` | 0.20 / 0.50 s | 1.356 / 1.573 s | −4.1 % / +11.3 % |
+03:801  tags=-            `τ_v` is **much weaker than previously claimed** (+11.3 % for 0.30 → 0.50 s, not
+03:802  tags=-            +24 %) because `v_1 = a_dec τ_v` now couples the two phases: a slower loop starts
+03:804  tags=-            terms partly cancel. The earlier `∂T_reobs/∂τ_v = ln(v_res0/v_res) = 1.854`
+03:820  tags=-            227×227 calibration basis** — not `τ_v`, which the corrected model shows to be
+
+==============================================================================
+[LIT]-TAGGED LINES IN THE STUDY (is 'zero [LIT]' a fact or a selection?)
+==============================================================================
+00:212  data below `z/R < 0.25`, tagged `[LIT]`. **Neither figure appears in either
+00:226  - **Six further `[LIT]` claims in 02 were verified against retrieved primary
+00:241  rather than `[LIT]`, which is the standard the rest of the folder should meet.
+01:12   `02_aerodynamics_and_confined_flight.md`: `[LIT]` = a figure reported in a cited
+01:43   `[LIT]` ([arXiv:2109.04741](https://arxiv.org/pdf/2109.04741)).
+01:129  light" `[LIT]`
+01:256  costs **300 M multiply-adds** with 3.4 M parameters `[LIT]` (Sandler *et al.*,
+02:13   > three mandated tags: `[LIT]` — a figure or relation reported in a cited
+02:16   > it. `[LIT]` is used rather than `[DATASHEET]` because **no component datasheet
+02:167  `k/m = 0.276 m⁻¹` for a 547 g, 470 mm quadrotor, valid 2–9 m s⁻¹ `[LIT]`
+02:186  `(k/m)·m_here` preserves. That transfer is `[ASSUMED]`, not `[LIT]`; the `[LIT]`
+02:197  reproduced as Eq. (4) of the RA-L study `[LIT]`
+02:231  The Sánchez-Cuevas *et al.* extension, Eq. (7) of the same source `[LIT]`, adds
+02:255  the uncertainty in the very term it says dominates. `K_b = 2` is `[LIT]` for the
+02:285  higher than classic predictions" `[LIT]` (verified verbatim in the source);
+02:351  battery current falling from ~9.5 A to ~8 A near a ceiling `[LIT]`
+02:354  cycling-related battery degradation `[LIT]`. In a bore this is help of the wrong
+02:422  `[LIT]` (<https://arxiv.org/pdf/2603.06895>, arXiv:2603.06895v1, 6 Mar 2026,
+02:435  significantly from ceiling data for `z/R < 0.25`", tagged `[LIT]` to the RA-L
+02:439  its test envelope is `z/R ∈ [0.5, 5.0]` for the training vehicle `[LIT]`; of
+02:445  preferable" when accuracy is the main concern `[LIT]`. The ceiling-effect
+02:471  primary texts were **not** retrieved, so they are tagged assumed, not `[LIT]`.
+03:17   > `[LIT]` — a figure reported by a cited third-party publication that is not a
+03:71   | L0 | gyro sample interval @2 kHz 0.5; SPI burst 0.1; **gyro LPF group delay @120 Hz cutoff 1.9** `[LIT]`; rate-controller execution 0.2; DShot frame + ESC commutation 0
+03:79   `[LIT]`, and documents that 4 kHz gyro publication "is only recommended for
+03:81   less capable processors)" `[LIT]`
+
+==============================================================================
+DOES ANY FILE DISCLOSE THE t_cap OR SENSOR-ROW CONFLICT? (negative claim)
+==============================================================================
+t_cap  02:524  | Strobe + expose + read `t_cap` | `[ASSUMED]`, **range 0.05–0.20** (strobe + 5 ms exposure + sensor readout + write) | 0.100 s |
+t_cap  03:74   | L3 | `t_cap` 30 `[DERIVED]`; format/resample 5.0; `t_q` 3.865 `[DERIVED]`; `t_inf` **591.7 (M7)** / **15.57 (NPU)** `[DERIVED]`; `t_logic` 1.0; mode
+t_cap  03:312  t_cap = t_exp + t_read = 0.010 + 0.020 [both ASSUMED]         = 0.0300 s   [DERIVED]
+t_cap  03:367  | `τ = t_cap + t_fmt + t_q + t_inf + t_logic + t_pub` | shutter → mode published | 0.6336 s | 0.0574 s | `[DERIVED]` |
+t_cap  03:412  Fixed: `a_dec = a_acc = 1.0 m/s²`, `t_exp = 10 ms`, `t_cap`, `t_fmt`, `t_logic`,
+----------------------------------------

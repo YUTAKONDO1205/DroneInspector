@@ -1,0 +1,10 @@
+id,action,controller,controlled_process
+CA-1,CAPTURE,supervisor,camera
+CA-2,ACCEPT,supervisor,evidence record
+CA-3,RETRY (re-observe),supervisor,vehicle + camera
+CA-4,ESCALATE,supervisor,mission
+CA-5,LATCH (safe termination),supervisor,mission
+CA-6,COMMIT (write evidence),supervisor,flash store
+CA-7,TRANSMIT,supervisor,link
+CA-8,SET_SPEED,supervisor,vehicle
+CA-9,SCORE (run classifier),supervisor,deployed model

@@ -1,0 +1,1992 @@
+{
+  "experiment": "E17",
+  "what": "general properties of filesystem atomicity on the on-board store",
+  "target": "Sony Spresense CXD5602, SPI-Flash SmartFS at /mnt/spif",
+  "fault_model": "Watchdog reset fired at a host-specified delay into the commit procedure. Execution stops mid-write; rail voltage is NOT removed. This is the E10 fault model with the interruption point under control, not the E13 one. It does not replace E13's 18 cable pulls; it trades fault severity for controllable position and larger n.",
+  "totals": {
+    "trials": 320,
+    "interrupted": 316,
+    "uninterrupted": 4,
+    "openable_but_wrong": 0,
+    "mount_failures": 0,
+    "canary_damage_trials": 0
+  },
+  "calibration": [
+    {
+      "mode": 0,
+      "bytes": 1024,
+      "us_total": 77269,
+      "span_ms": 80
+    },
+    {
+      "mode": 1,
+      "bytes": 1024,
+      "us_total": 149839,
+      "span_ms": 152
+    },
+    {
+      "mode": 2,
+      "bytes": 1024,
+      "us_total": 195767,
+      "span_ms": 198
+    },
+    {
+      "mode": 3,
+      "bytes": 1024,
+      "us_total": 76262,
+      "span_ms": 79
+    },
+    {
+      "mode": 0,
+      "bytes": 98304,
+      "us_total": 630774,
+      "span_ms": 633
+    },
+    {
+      "mode": 1,
+      "bytes": 98304,
+      "us_total": 709692,
+      "span_ms": 712
+    },
+    {
+      "mode": 2,
+      "bytes": 98304,
+      "us_total": 780705,
+      "span_ms": 783
+    },
+    {
+      "mode": 3,
+      "bytes": 98304,
+      "us_total": 631580,
+      "span_ms": 634
+    }
+  ],
+  "blocks": [
+    {
+      "mode": 0,
+      "mode_name": "single",
+      "bytes": 1024,
+      "trials": 40,
+      "interrupted": 38,
+      "survived_uninterrupted": 2,
+      "lost": 0,
+      "checked": 38,
+      "delay_ms_range": [
+        1,
+        80
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 38,
+      "spif_free_distinct": 2,
+      "spif_free_values": [
+        3223552,
+        3227648
+      ],
+      "verdicts": {
+        "absent": 35,
+        "valid": 3
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        1040
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 1040,
+      "surviving_bytes_nonzero_trials": 3,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 3,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 5,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 7,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 9,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 11,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 13,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 15,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 17,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 19,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 21,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 23,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 25,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 27,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 29,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 31,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 33,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 35,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 37,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 39,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 42,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 44,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 46,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 48,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 50,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 52,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 54,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 56,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 58,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 60,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 62,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 64,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 66,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 68,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 70,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 72,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 74,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 76,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        }
+      ]
+    },
+    {
+      "mode": 1,
+      "mode_name": "twofile",
+      "bytes": 1024,
+      "trials": 40,
+      "interrupted": 40,
+      "survived_uninterrupted": 0,
+      "lost": 0,
+      "checked": 40,
+      "delay_ms_range": [
+        1,
+        152
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 40,
+      "spif_free_distinct": 3,
+      "spif_free_values": [
+        3219456,
+        3223552,
+        3227648
+      ],
+      "verdicts": {
+        "absent": 18,
+        "valid": 22
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        1040
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 1040,
+      "surviving_bytes_nonzero_trials": 22,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 5,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 9,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 13,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 16,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 20,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 24,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 28,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 32,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 36,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 40,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 44,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 47,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 51,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 55,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 59,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 63,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 67,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 71,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 75,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 78,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 82,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 86,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 90,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 94,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 98,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 102,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 106,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 109,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 113,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 117,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 121,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 125,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 129,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 133,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 137,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 140,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 144,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 148,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 152,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        }
+      ],
+      "index_record_agreement": {
+        "agree": 21,
+        "orphan_record": 19
+      },
+      "disagreements": 19
+    },
+    {
+      "mode": 2,
+      "mode_name": "rename",
+      "bytes": 1024,
+      "trials": 40,
+      "interrupted": 40,
+      "survived_uninterrupted": 0,
+      "lost": 0,
+      "checked": 40,
+      "delay_ms_range": [
+        1,
+        198
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 40,
+      "spif_free_distinct": 2,
+      "spif_free_values": [
+        3219456,
+        3223552
+      ],
+      "verdicts": {
+        "valid": 17,
+        "absent": 23
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        1040
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 1040,
+      "surviving_bytes_nonzero_trials": 26,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 6,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 11,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 16,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 21,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 26,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 31,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 36,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 41,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 46,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 52,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 57,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 62,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 67,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 72,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 77,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 82,
+          "verdict": "valid",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 87,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 92,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 97,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 102,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 107,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 112,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 117,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 122,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 127,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 132,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 137,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 142,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 147,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 153,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 158,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 163,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 168,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 173,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 178,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 183,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 188,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 193,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        },
+        {
+          "delay_ms": 198,
+          "verdict": "absent",
+          "surviving_bytes": 1040
+        }
+      ],
+      "fin_generation": {
+        "old": 17,
+        "n/a": 23
+      },
+      "tmp_leftover_trials": 26,
+      "fin_neither_whole_old_nor_whole_new": 0
+    },
+    {
+      "mode": 3,
+      "mode_name": "applog",
+      "bytes": 1024,
+      "trials": 40,
+      "interrupted": 39,
+      "survived_uninterrupted": 1,
+      "lost": 0,
+      "checked": 39,
+      "delay_ms_range": [
+        1,
+        79
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 39,
+      "spif_free_distinct": 3,
+      "spif_free_values": [
+        3219456,
+        3223552,
+        3227648
+      ],
+      "verdicts": {
+        "scanned": 18,
+        "absent": 21
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        3144,
+        4192
+      ],
+      "surviving_bytes_n_distinct": 2,
+      "surviving_bytes_gcd": 1048,
+      "surviving_bytes_nonzero_trials": 18,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 3,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 5,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 7,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 9,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 11,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 13,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 15,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 17,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 19,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 21,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 23,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 25,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 27,
+          "verdict": "scanned",
+          "surviving_bytes": 3144
+        },
+        {
+          "delay_ms": 29,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 31,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 33,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 35,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 37,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 39,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 41,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 43,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 45,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 47,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 49,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 51,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 53,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 55,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 57,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 59,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 61,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 63,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 65,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 67,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 69,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 71,
+          "verdict": "scanned",
+          "surviving_bytes": 4192
+        },
+        {
+          "delay_ms": 73,
+          "verdict": "scanned",
+          "surviving_bytes": 4192
+        },
+        {
+          "delay_ms": 75,
+          "verdict": "scanned",
+          "surviving_bytes": 4192
+        },
+        {
+          "delay_ms": 77,
+          "verdict": "scanned",
+          "surviving_bytes": 4192
+        }
+      ],
+      "log_records": {
+        "3": 14,
+        "0": 21,
+        "4": 4
+      },
+      "mid_corrupt_trials": 0,
+      "tail_bytes_distinct": [
+        0
+      ],
+      "generation": {
+        "old": 14,
+        "n/a": 21,
+        "new": 4
+      },
+      "disagreements": 0
+    },
+    {
+      "mode": 0,
+      "mode_name": "single",
+      "bytes": 98304,
+      "trials": 40,
+      "interrupted": 40,
+      "survived_uninterrupted": 0,
+      "lost": 0,
+      "checked": 40,
+      "delay_ms_range": [
+        1,
+        633
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 40,
+      "spif_free_distinct": 3,
+      "spif_free_values": [
+        3125248,
+        3223552,
+        3227648
+      ],
+      "verdicts": {
+        "absent": 39,
+        "valid": 1
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        98320
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 98320,
+      "surviving_bytes_nonzero_trials": 1,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 17,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 33,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 50,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 66,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 82,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 98,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 114,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 131,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 147,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 163,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 179,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 195,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 212,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 228,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 244,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 260,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 276,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 293,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 309,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 325,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 341,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 358,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 374,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 390,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 406,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 422,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 439,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 455,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 471,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 487,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 503,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 520,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 536,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 552,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 568,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 584,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 601,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 617,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 633,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        }
+      ]
+    },
+    {
+      "mode": 1,
+      "mode_name": "twofile",
+      "bytes": 98304,
+      "trials": 40,
+      "interrupted": 39,
+      "survived_uninterrupted": 1,
+      "lost": 0,
+      "checked": 39,
+      "delay_ms_range": [
+        1,
+        712
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 39,
+      "spif_free_distinct": 4,
+      "spif_free_values": [
+        3121152,
+        3125248,
+        3223552,
+        3227648
+      ],
+      "verdicts": {
+        "absent": 35,
+        "valid": 4
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        98320
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 98320,
+      "surviving_bytes_nonzero_trials": 4,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 19,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 37,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 56,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 74,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 92,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 110,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 129,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 147,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 165,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 183,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 202,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 220,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 238,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 256,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 274,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 293,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 311,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 329,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 347,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 366,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 384,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 402,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 420,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 439,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 457,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 475,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 493,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 511,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 530,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 548,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 566,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 584,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 603,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 621,
+          "verdict": "absent",
+          "surviving_bytes": 0
+        },
+        {
+          "delay_ms": 639,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 657,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 676,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 694,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        }
+      ],
+      "index_record_agreement": {
+        "agree": 35,
+        "orphan_record": 4
+      },
+      "disagreements": 4
+    },
+    {
+      "mode": 2,
+      "mode_name": "rename",
+      "bytes": 98304,
+      "trials": 40,
+      "interrupted": 40,
+      "survived_uninterrupted": 0,
+      "lost": 0,
+      "checked": 40,
+      "delay_ms_range": [
+        1,
+        783
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 40,
+      "spif_free_distinct": 3,
+      "spif_free_values": [
+        3022848,
+        3121152,
+        3125248
+      ],
+      "verdicts": {
+        "valid": 38,
+        "absent": 2
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        98320
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 98320,
+      "surviving_bytes_nonzero_trials": 9,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 21,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 41,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 61,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 81,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 101,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 121,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 141,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 161,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 181,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 202,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 222,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 242,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 262,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 282,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 302,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 322,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 342,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 362,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 382,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 402,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 422,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 442,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 462,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 482,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 502,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 522,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 542,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 562,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 582,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 603,
+          "verdict": "valid",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 623,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 643,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 663,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 683,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 703,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 723,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 743,
+          "verdict": "valid",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 763,
+          "verdict": "absent",
+          "surviving_bytes": 98320
+        },
+        {
+          "delay_ms": 783,
+          "verdict": "absent",
+          "surviving_bytes": 98320
+        }
+      ],
+      "fin_generation": {
+        "old": 38,
+        "n/a": 2
+      },
+      "tmp_leftover_trials": 9,
+      "fin_neither_whole_old_nor_whole_new": 0
+    },
+    {
+      "mode": 3,
+      "mode_name": "applog",
+      "bytes": 98304,
+      "trials": 40,
+      "interrupted": 40,
+      "survived_uninterrupted": 0,
+      "lost": 0,
+      "checked": 40,
+      "delay_ms_range": [
+        1,
+        634
+      ],
+      "fs_mount_failures": 0,
+      "canary_damage_trials": 0,
+      "canary_ok_all": 40,
+      "spif_free_distinct": 3,
+      "spif_free_values": [
+        3022848,
+        3026944,
+        3227648
+      ],
+      "verdicts": {
+        "scanned": 18,
+        "absent": 22
+      },
+      "openable_but_wrong": 0,
+      "truncated_but_openable": 0,
+      "surviving_bytes_distinct": [
+        196656
+      ],
+      "surviving_bytes_n_distinct": 1,
+      "surviving_bytes_gcd": 196656,
+      "surviving_bytes_nonzero_trials": 18,
+      "by_delay": [
+        {
+          "delay_ms": 1,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 17,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 33,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 50,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 66,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 82,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 98,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 115,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 131,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 147,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 163,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 180,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 196,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 212,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 228,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 244,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 261,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 277,
+          "verdict": "scanned",
+          "surviving_bytes": 196656
+        },
+        {
+          "delay_ms": 293,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 309,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 326,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 342,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 358,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 374,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 391,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 407,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 423,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 439,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 455,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 472,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 488,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 504,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 520,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 537,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 553,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 569,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 585,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 602,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 618,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        },
+        {
+          "delay_ms": 634,
+          "verdict": "absent",
+          "surviving_bytes": -1
+        }
+      ],
+      "log_records": {
+        "2": 18,
+        "0": 22
+      },
+      "mid_corrupt_trials": 0,
+      "tail_bytes_distinct": [
+        0
+      ],
+      "generation": {
+        "old": 18,
+        "n/a": 22
+      },
+      "disagreements": 0
+    }
+  ]
+}

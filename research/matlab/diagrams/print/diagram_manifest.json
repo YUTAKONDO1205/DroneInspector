@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.1",
+  "generatedUtc": "2026-08-12T12:44:18Z",
+  "sourceModel": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\models\\inspection_mil.slx",
+  "implementation": "Simulink dataflow plus deterministic MATLAB Function blocks; not Stateflow",
+  "exportFontSize": 24,
+  "fontNote": "Font size applied in memory for print legibility; block positions and the on-disk model are unchanged",
+  "items": [
+    {
+      "name": "inspection_mil_architecture",
+      "description": "Top-level CSV replay to records and communication MIL architecture",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\inspection_mil_architecture.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\inspection_mil_architecture.pdf",
+      "pngBytes": 6.264944E+6,
+      "pdfBytes": 86958,
+      "dpi": 600
+    },
+    {
+      "name": "q_image_circuit",
+      "description": "Equation (1) q_image arithmetic circuit",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\q_image_circuit.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\q_image_circuit.pdf",
+      "pngBytes": 352857,
+      "pdfBytes": 18528,
+      "dpi": 600
+    },
+    {
+      "name": "decision_margin_circuit",
+      "description": "Decision-margin primary comparator and fixed-boundary legacy output",
+      "png": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\decision_margin_circuit.png",
+      "pdf": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\matlab\\diagrams\\print\\decision_margin_circuit.pdf",
+      "pngBytes": 583723,
+      "pdfBytes": 21914,
+      "dpi": 600
+    }
+  ]
+}

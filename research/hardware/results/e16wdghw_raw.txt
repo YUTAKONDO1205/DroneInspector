@@ -1,0 +1,58 @@
+﻿#E16WDGHW_BEGIN
+budget_ms=200
+overrun_passes=3
+armed=1
+_assert: Current Version: NuttX  12.3.0 SDK3.4.5-10d4df6 Sep 24 2025 19:17:41 arm
+_assert: Assertion failed panic: at file: :0 task: spresense_main 0xd002b59
+up_dump_register: R0: 0d090640 R1: 00000000 R2: 0d09db88  R3: 0d09ba90
+up_dump_register: R4: 0d09ba90 R5: 0d090640 R6: 00000000  FP: 0d08f1c0
+up_dump_register: R8: 0d07ad2c SB: 00000000 SL: 0d08eac4 R11: 0d082000
+up_dump_register: IP: 00000000 SP: 0d08f1a8 LR: 0d017239  PC: 0d017239
+up_dump_register: xPSR: 60000002 BASEPRI: 00000080 CONTROL: 00000000
+up_dump_register: EXC_RETURN: a1540e0d
+dump_stack: IRQ Stack:
+dump_stack:   base: 0xd08eac8
+dump_stack:   size: 00002048
+dump_stack:     sp: 0xd08f1a8
+stack_dump: 0xd08f1a0: 0d08f1c0 0d017329 00000240 00000000 0d09bb1c 0d002b59 deadbeef deadbeef
+stack_dump: 0xd08f1c0: 0d08f1a8 00000080 00000000 0d09de88 00001fe0 00000001 0d09ba90 0d090640
+stack_dump: 0xd08f1e0: 0d07ad2c 00000000 00000000 7474754e dead0058 deadbeef deadbeef deadbeef
+stack_dump: 0xd08f200: dead00ef deadbeef deadbeef deadbeef deadbeef deadbeef deadbeef deadbeef
+stack_dump: 0xd08f220: 2e323100 00302e33 0d0971e0 0d096910 0d0900d4 445376f5 342e334b 312d352e
+stack_dump: 0xd08f240: 64346430 53203666 32207065 30322034 31203532 37313a39 0031343a 000000e0
+stack_dump: 0xd08f260: 0d0900d4 0d0185fb 6d726103 0d080e00 0000005b 00000057 0d080f10 00000002
+stack_dump: 0xd08f280: 0d080ef4 0d09db88 00000003 5704a79a 41a51e22 0000008e 0d089ded 00000000
+stack_dump: 0xd08f2a0: 0d082000 0d0073f1 00000080 0d017013 0d016ffd 0d006f57 00000002 00000002
+dump_stack: User Stack:
+dump_stack:   base: 0xd09bea8
+dump_stack:   size: 00008160
+dump_stack:     sp: 0xd09dc60
+stack_dump: 0xd09dc60: dec3b8d5 41ea67f0 000000e3 0d007513 00000000 0d0115a5 00000000 00000000
+stack_dump: 0xd09dc80: 00000000 0000000e 00000001 0d09dcb8 0d09dcb8 0d08e990 00000000 00000000
+stack_dump: 0xd09dca0: 00000000 000000c8 00000000 0000000e 00000000 00000000 0da1be58 00000003
+stack_dump: 0xd09dcc0: 0d082000 0d0018cf 0d09dd04 59565955 00000007 deadbeef 00000003 3ff00000
+stack_dump: 0xd09dce0: 0d08e990 0bc36965 0bcc6bef 00000000 0a30d890 0a353d98 0a367609 3f5db724
+stack_dump: 0xd09dd00: 00000014 00000003 00055730 40fac7ee d10d46c4 3fd293e8 0b10af4d 01000193
+stack_dump: 0xd09dd20: 0000000a 00000000 000000e7 40fac7ee d10d46c4 3fd293e8 0aa64ec5 01000193
+stack_dump: 0xd09dd40: 0000000a 00000000 263c112d 40fac7ee d10d46c4 3fd293e8 0b025ea9 3fa8d498
+stack_dump: 0xd09dd60: 108cd9d6 3fe9a681 000000c8 40fac7ee d10d46c4 3fd293e8 00000001 0bc7e079
+stack_dump: 0xd09dd80: 0bc7e079 00000000 00000003 40fac7ee d10d46c4 3fd293e8 00000001 0bbec8a4
+stack_dump: 0xd09dda0: 0bbec8a4 00000000 57363145 57484744 30303220 30003320 00003320 0d0115a5
+stack_dump: 0xd09ddc0: 00000000 00000000 00000030 18000000 60000000 0d011a6d 0d09be30 0d09ddf0
+stack_dump: 0xd09dde0: 0d09ddfc 0d08e990 0d00284f 00000308 0d09ddfc 00000000 0d08e990 000003ff
+stack_dump: 0xd09de00: 00000000 0d0029d1 00000000 00000000 7665642f 7974742f 00003053 00000000
+stack_dump: 0xd09de20: 00000000 00000004 00001032 00000000 00000000 00000000 00000000 00000000
+stack_dump: 0xd09de40: 00000000 0d002b59 00000000 00000000 00000000 00000000 00000000 00000000
+stack_dump: 0xd09de60: 00000000 0d002b7d 00000001 0d01f497 0d09be90 00000001 0d09be90 0d01941b
+dump_tasks:    PID GROUP PRI POLICY   TYPE    NPX STATE   EVENT      SIGMASK          STACKBASE  STACKSIZE      USED   FILLED    COMMAND
+dump_tasks:   ----   --- --- -------- ------- --- ------- ---------- ---------------- 0xd08eac8      2048       608    29.6%    irq
+dump_task:       0     0   0 FIFO     Kthread N-- Ready              0000000000000000 0xd091860      1016       568    55.9%    Idle_Task
+dump_task:       1     1 224 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd092e18      1992       312    15.6%    hpwork 0xd090888 0xd09089c
+dump_task:       2     2 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd0939f8      1992       312    15.6%    lpwork 0xd0908b0 0xd0908c4
+dump_task:       3     3 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd0945d8      1992       312    15.6%    lpwork 0xd0908b0 0xd0908d8
+dump_task:       4     4 100 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd0951b8      1992       312    15.6%    lpwork 0xd0908b0 0xd0908ec
+dump_task:       6     6 200 RR       Task    --- Waiting MQ empty   0000000000000000 0xd096d28       992       464    46.7%    cxd56_pm_task
+dump_task:       7     7 255 RR       Kthread --- Waiting Semaphore  0000000000000000 0xd09b410       992       312    31.4%    gnss_receiver
+dump_task:       8     8 100 RR       Task    --- Running            0000000000000000 0xd09bea8      8160      1192    14.6%    spresense_main
+#WCET_READY
+#HOST_rebooted=1

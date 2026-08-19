@@ -1,0 +1,11 @@
+id,component,failure_mode,effect,mitigation,status,artifacts
+F-1,Camera,Returns a stale frame buffer,Retry counted that never happened,Per-frame hash on the target,VERIFIED,_hardware/results/recapture3_report.json
+F-2,Camera,Device not enumerated at session start,No evidence for the whole mission,Check the initialisation return code and escalate,VERIFIED,_hardware/results/recapture3_raw.txt
+F-3,SPI-Flash store,Write interrupted mid-transfer,Unverifiable evidence record,Read-back CRC before commit is acknowledged,VERIFIED,_hardware/results/store_report.json
+F-4,SPI-Flash store,Free space exhausted,Silent loss of subsequent records,Free-space check as an escalation condition,VERIFIED,_hardware/results/store_report.json
+F-5,Link,Receiver stops consuming,Queue overflow and record loss,Non-blocking send with explicit discard accounting,VERIFIED,_hardware/results/link_report.json
+F-6,Deployed model,Quantized artifact differs from checkpoint,Decisions move without any code change,Replay the artifact and count moved decisions,VERIFIED,_analysis_and_design/results/deployment_inference.json
+F-7,Deployed model,Does not fit target memory,Unvalidated substitute deployed,Budget frontier computed before selection,VERIFIED,_analysis_and_design/results/sram_frontier.json
+F-8,Vehicle,Attitude lag lengthens the arrest,Re-capture lands further downstream than designed,6-DOF arrest measurement feeding the identity bound,VERIFIED,_flight_sil/results/flight6dof.json
+F-9,Supervisor,Implementation diverges from the reference,Safety logic not the one that was validated,Signal-by-signal equivalence over a recorded stimulus,VERIFIED,matlab/results
+F-10,Power,Brown-out during a mission,Loss of vehicle and of uncommitted evidence,"Partly addressed: the evidence-side consequence is measured. 18 real rail-voltage cuts mid-commit left no openable-but-wrong record, but left the record and its index disagreeing in 18 of 18 (E13), so an interrupted mission loses the ability to find committed evidence, or claims evidence it does not hold. The power subsystem itself -- consumption, battery, brown-out detection -- is still neither implemented nor measured.",OPEN,_hardware/results/durable_report.json

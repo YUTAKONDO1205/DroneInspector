@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "keras_model": "C:\\Users\\PC_User\\crack_v11\\models\\crack_classifier_best.keras",
+  "keras_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+  "tflite_model": "C:\\Users\\PC_User\\DroneInspector\\crack_classifier_mobilenetv2.tflite",
+  "tflite_sha256": "7b1755d363eeb12d2cfcc5bf03a4ff5e7345ed454bb6d37000fe50affa6f4be3",
+  "tflite_input_shape": [
+    1,
+    160,
+    160,
+    3
+  ],
+  "tflite_input_dtype": "float32",
+  "tflite_quantization": [
+    0.0,
+    0
+  ],
+  "tensorflow": "2.20.0",
+  "observations": 9000,
+  "images": 1000,
+  "conditions": 9,
+  "execution_host": "x86-64 CPU with the TensorFlow Lite XNNPACK delegate",
+  "not_measured": "On-target execution, latency and power for THIS artifact. The shipped dynamic-range build was scored on a host CPU only. On-device inference itself is no longer open: E8 ran the full-integer int8 build on the Spresense, bit-exact against the host reference interpreter in 12 of 12 comparisons at 94.3 s per inference (_hardware/00_E8_E10_RESULTS.md), and E19 replayed that build through the same supervisor (_hardware/04_E19_RESULTS.md).",
+  "score_gap": {
+    "max": 0.6462985873222351,
+    "median": 9.122927258431446e-05,
+    "p99": 0.13739762991666846,
+    "mean": 0.005090497603424663
+  },
+  "keras_vs_stored_max_abs": 4.999354332685477e-07,
+  "latency_ms": {
+    "median": 16.53159991838038,
+    "mean": 17.0642663984456,
+    "p95": 21.095139859244227,
+    "min": 13.314399868249893,
+    "max": 59.41639980301261
+  },
+  "decisions": {
+    "delta_0.30": {
+      "class_flips": 25,
+      "margin_flips": 394,
+      "fused_flips": 42,
+      "class_positive_keras": 4418,
+      "class_positive_tflite": 4405,
+      "margin_reject_keras": 1710,
+      "margin_reject_tflite": 1600
+    },
+    "delta_0.50": {
+      "class_flips": 40,
+      "margin_flips": 485,
+      "fused_flips": 85,
+      "class_positive_keras": 4378,
+      "class_positive_tflite": 4362,
+      "margin_reject_keras": 2266,
+      "margin_reject_tflite": 2291
+    }
+  }
+}

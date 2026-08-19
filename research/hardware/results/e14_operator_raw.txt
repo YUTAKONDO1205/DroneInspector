@@ -1,0 +1,801 @@
+﻿[23:04:02.815] SENT E14 20 60000 (mode=operator)
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#OPREADY send 'E14 <trials> <hold_ms>'
+#E14_BEGIN
+camera_begin=0
+still_format=0
+trials=20
+hold_ms=60000
+max_retry=2
+#PILOT_BEGIN
+REC tag=PILOT i=0 attempt=0 phase=nominal
+q=1.000000
+hash=FFFDAC9C
+us_capture=521078
+us_score=297834
+REC tag=PILOT i=1 attempt=0 phase=nominal
+q=1.000000
+hash=1CB5BFDD
+us_capture=308435
+us_score=297663
+REC tag=PILOT i=2 attempt=0 phase=nominal
+q=1.000000
+hash=93FAE74D
+us_capture=308638
+us_score=297632
+REC tag=PILOT i=3 attempt=0 phase=nominal
+q=1.000000
+hash=B528EAD6
+us_capture=308618
+us_score=297774
+REC tag=PILOT i=4 attempt=0 phase=nominal
+q=1.000000
+hash=1432EB99
+us_capture=308527
+us_score=297784
+REC tag=PILOT i=5 attempt=0 phase=nominal
+q=1.000000
+hash=EBF03334
+us_capture=308466
+us_score=297835
+REC tag=PILOT i=6 attempt=0 phase=nominal
+q=1.000000
+hash=4D18760
+us_capture=308466
+us_score=297784
+REC tag=PILOT i=7 attempt=0 phase=nominal
+q=1.000000
+hash=71581490
+us_capture=308576
+us_score=297846
+REC tag=PILOT i=8 attempt=0 phase=nominal
+q=1.000000
+hash=36E3A8C1
+us_capture=308436
+us_score=297834
+REC tag=PILOT i=9 attempt=0 phase=nominal
+q=1.000000
+hash=7DC08CAE
+us_capture=308466
+us_score=297876
+REC tag=PILOT i=10 attempt=0 phase=nominal
+q=1.000000
+hash=6A3336E4
+us_capture=308394
+us_score=297479
+REC tag=PILOT i=11 attempt=0 phase=nominal
+q=1.000000
+hash=E17254DB
+us_capture=308710
+us_score=297602
+REC tag=PILOT i=12 attempt=0 phase=nominal
+q=1.000000
+hash=CAC4FFBE
+us_capture=308558
+us_score=297693
+REC tag=PILOT i=13 attempt=0 phase=nominal
+q=1.000000
+hash=EE634FAA
+us_capture=308496
+us_score=297529
+REC tag=PILOT i=14 attempt=0 phase=nominal
+q=1.000000
+hash=FADCACF3
+us_capture=308649
+us_score=297632
+REC tag=PILOT i=0 attempt=0 phase=degraded
+q=0.041276
+hash=A51F6D97
+us_capture=199856
+us_score=271498
+REC tag=PILOT i=1 attempt=0 phase=degraded
+q=0.043414
+hash=D3F663BE
+us_capture=175045
+us_score=272181
+REC tag=PILOT i=2 attempt=0 phase=degraded
+q=0.039783
+hash=F747B702
+us_capture=174344
+us_score=272120
+REC tag=PILOT i=3 attempt=0 phase=degraded
+q=0.039951
+hash=D2E24E9A
+us_capture=174455
+us_score=272089
+REC tag=PILOT i=4 attempt=0 phase=degraded
+q=0.036266
+hash=E6C72987
+us_capture=174435
+us_score=272028
+REC tag=PILOT i=5 attempt=0 phase=degraded
+q=0.035812
+hash=25246AB4
+us_capture=174484
+us_score=272700
+REC tag=PILOT i=6 attempt=0 phase=degraded
+q=0.037244
+hash=B173BDC
+us_capture=173825
+us_score=272059
+REC tag=PILOT i=7 attempt=0 phase=degraded
+q=0.039778
+hash=62F5E1FC
+us_capture=174557
+us_score=272139
+REC tag=PILOT i=8 attempt=0 phase=degraded
+q=0.041260
+hash=3BD180A2
+us_capture=174435
+us_score=271479
+REC tag=PILOT i=9 attempt=0 phase=degraded
+q=0.038383
+hash=885A7D64
+us_capture=175045
+us_score=272078
+REC tag=PILOT i=10 attempt=0 phase=degraded
+q=0.040821
+hash=1B6DBEDC
+us_capture=174435
+us_score=272120
+REC tag=PILOT i=11 attempt=0 phase=degraded
+q=0.037432
+hash=8FBBCFB
+us_capture=174313
+us_score=272749
+REC tag=PILOT i=12 attempt=0 phase=degraded
+q=0.038616
+hash=41D1F00A
+us_capture=173825
+us_score=271418
+REC tag=PILOT i=13 attempt=0 phase=degraded
+q=0.036547
+hash=496F105E
+us_capture=175015
+us_score=272047
+REC tag=PILOT i=14 attempt=0 phase=degraded
+q=0.040872
+hash=6804B129
+us_capture=174404
+us_score=272120
+#PILOT_END
+#THRESHOLD
+selected=1.000000
+youden_j=1.000000
+REC tag=TRIAL i=0 attempt=0 phase=degraded
+q=0.034781
+hash=79DD3A26
+us_capture=191189
+us_score=272669
+REC tag=TRIAL i=0 attempt=1 phase=recapture_degraded
+q=0.042005
+hash=2096D488
+us_capture=173855
+us_score=271529
+REC tag=TRIAL i=0 attempt=2 phase=recapture_degraded
+q=0.038648
+hash=5E9805E4
+us_capture=174161
+us_score=272089
+OUTCOME t=0 result=escalated attempts=2
+ALERT id=0 nonce=b0a173d7 ms=42331
+[23:04:42.472] OPERATOR id=0 human_response_ms=5695
+[23:04:42.472] HOST t_send_offset_ms=5924
+CLEARED id=0 ms=48280 alert_to_clear_ms=5949
+REC tag=POSTCLEAR i=0 attempt=0 phase=nominal
+q=1.000000
+hash=B094D121
+us_capture=304071
+us_score=297785
+REC tag=POSTCLEAR i=0 attempt=1 phase=degraded
+q=0.042306
+hash=2FD7A736
+us_capture=199459
+us_score=271499
+POSTCLEAR id=0 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=1 attempt=0 phase=degraded
+q=0.040637
+hash=DF40C767
+us_capture=192959
+us_score=271498
+REC tag=TRIAL i=1 attempt=1 phase=recapture_degraded
+q=0.038511
+hash=24A9AF78
+us_capture=175045
+us_score=271418
+REC tag=TRIAL i=1 attempt=2 phase=recapture_degraded
+q=0.039641
+hash=B2475D56
+us_capture=174222
+us_score=271467
+OUTCOME t=1 result=escalated attempts=2
+ALERT id=1 nonce=2f34cd17 ms=52900
+[23:04:50.702] OPERATOR id=1 human_response_ms=3368
+[23:04:50.703] HOST t_send_offset_ms=3607
+CLEARED id=1 ms=56515 alert_to_clear_ms=3615
+REC tag=POSTCLEAR i=1 attempt=0 phase=nominal
+q=1.000000
+hash=A65DCF9E
+us_capture=209224
+us_score=297652
+REC tag=POSTCLEAR i=1 attempt=1 phase=degraded
+q=0.000001
+hash=7B35F21
+us_capture=199612
+us_score=212875
+POSTCLEAR id=1 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=2 attempt=0 phase=degraded
+q=0.065694
+hash=28404EFB
+us_capture=185837
+us_score=272791
+REC tag=TRIAL i=2 attempt=1 phase=recapture_degraded
+q=0.063762
+hash=D3C29890
+us_capture=173733
+us_score=273341
+REC tag=TRIAL i=2 attempt=2 phase=recapture_degraded
+q=0.065366
+hash=9B0450D
+us_capture=172329
+us_score=272811
+OUTCOME t=2 result=escalated attempts=2
+ALERT id=2 nonce=8de83f53 ms=60976
+[23:04:56.262] OPERATOR id=2 human_response_ms=874
+[23:04:56.267] HOST t_send_offset_ms=1089
+CLEARED id=2 ms=62078 alert_to_clear_ms=1102
+REC tag=POSTCLEAR i=2 attempt=0 phase=nominal
+q=1.000000
+hash=B1E9B96B
+us_capture=217220
+us_score=297632
+REC tag=POSTCLEAR i=2 attempt=1 phase=degraded
+q=0.065045
+hash=340E1BB1
+us_capture=199582
+us_score=272760
+POSTCLEAR id=2 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=3 attempt=0 phase=degraded
+q=0.063245
+hash=E23AB329
+us_capture=191707
+us_score=272029
+REC tag=TRIAL i=3 attempt=1 phase=recapture_degraded
+q=0.062554
+hash=30EFD035
+us_capture=174515
+us_score=272639
+REC tag=TRIAL i=3 attempt=2 phase=recapture_degraded
+q=0.063943
+hash=EC9A2B05
+us_capture=173001
+us_score=272059
+OUTCOME t=3 result=escalated attempts=2
+ALERT id=3 nonce=6b7aa0a8 ms=66612
+[23:05:03.320] OPERATOR id=3 human_response_ms=2291
+[23:05:03.322] HOST t_send_offset_ms=2511
+CLEARED id=3 ms=69134 alert_to_clear_ms=2522
+REC tag=POSTCLEAR i=3 attempt=0 phase=nominal
+q=1.000000
+hash=11C44FB5
+us_capture=305597
+us_score=297846
+REC tag=POSTCLEAR i=3 attempt=1 phase=degraded
+q=0.063391
+hash=2BA09A6E
+us_capture=199398
+us_score=272669
+POSTCLEAR id=3 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=4 attempt=0 phase=degraded
+q=0.067657
+hash=29C8B8FE
+us_capture=191768
+us_score=273482
+REC tag=TRIAL i=4 attempt=1 phase=recapture_degraded
+q=0.066108
+hash=3A1D942C
+us_capture=173062
+us_score=273401
+REC tag=TRIAL i=4 attempt=2 phase=recapture_degraded
+q=0.062947
+hash=F9EE1B21
+us_capture=172238
+us_score=272109
+OUTCOME t=4 result=escalated attempts=2
+ALERT id=4 nonce=ce9c1728 ms=73756
+[23:05:09.562] OPERATOR id=4 human_response_ms=1400
+[23:05:09.562] HOST t_send_offset_ms=1610
+CLEARED id=4 ms=75383 alert_to_clear_ms=1627
+REC tag=POSTCLEAR i=4 attempt=0 phase=nominal
+q=1.000000
+hash=A9573412
+us_capture=220455
+us_score=297785
+REC tag=POSTCLEAR i=4 attempt=1 phase=degraded
+q=0.062360
+hash=2230A71B
+us_capture=199429
+us_score=272658
+POSTCLEAR id=4 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=5 attempt=0 phase=degraded
+q=0.067565
+hash=7CFB291B
+us_capture=191830
+us_score=272841
+REC tag=TRIAL i=5 attempt=1 phase=recapture_degraded
+q=0.065397
+hash=29A9334E
+us_capture=173703
+us_score=273402
+REC tag=TRIAL i=5 attempt=2 phase=recapture_degraded
+q=0.066265
+hash=99F80723
+us_capture=172268
+us_score=272841
+OUTCOME t=5 result=escalated attempts=2
+ALERT id=5 nonce=a1f2811a ms=79921
+[23:05:15.751] OPERATOR id=5 human_response_ms=1399
+[23:05:15.751] HOST t_send_offset_ms=1640
+CLEARED id=5 ms=81567 alert_to_clear_ms=1646
+REC tag=POSTCLEAR i=5 attempt=0 phase=nominal
+q=1.000000
+hash=D05C17E0
+us_capture=200283
+us_score=297835
+REC tag=POSTCLEAR i=5 attempt=1 phase=degraded
+q=0.060929
+hash=9C556B5C
+us_capture=199398
+us_score=272627
+POSTCLEAR id=5 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=6 attempt=0 phase=degraded
+q=0.068201
+hash=F3ED598
+us_capture=191848
+us_score=272853
+REC tag=TRIAL i=6 attempt=1 phase=recapture_degraded
+q=0.062836
+hash=73EB567
+us_capture=173764
+us_score=272669
+REC tag=TRIAL i=6 attempt=2 phase=recapture_degraded
+q=0.065869
+hash=E72D6FAC
+us_capture=173112
+us_score=272791
+OUTCOME t=6 result=escalated attempts=2
+ALERT id=6 nonce=0249c9c3 ms=86085
+[23:05:21.282] OPERATOR id=6 human_response_ms=778
+[23:05:21.282] HOST t_send_offset_ms=1002
+CLEARED id=6 ms=87102 alert_to_clear_ms=1017
+REC tag=POSTCLEAR i=6 attempt=0 phase=nominal
+q=1.000000
+hash=928730FA
+us_capture=294122
+us_score=297785
+REC tag=POSTCLEAR i=6 attempt=1 phase=degraded
+q=0.070361
+hash=87C0C76B
+us_capture=199459
+us_score=272914
+POSTCLEAR id=6 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=7 attempt=0 phase=degraded
+q=0.066819
+hash=D98225DC
+us_capture=191524
+us_score=272872
+REC tag=TRIAL i=7 attempt=1 phase=recapture_degraded
+q=0.067080
+hash=FE55AE9F
+us_capture=173673
+us_score=272822
+REC tag=TRIAL i=7 attempt=2 phase=recapture_degraded
+q=0.063915
+hash=6A1FB631
+us_capture=172849
+us_score=272730
+OUTCOME t=7 result=escalated attempts=2
+ALERT id=7 nonce=e4d7a76c ms=91714
+[23:05:27.576] OPERATOR id=7 human_response_ms=1440
+[23:05:27.586] HOST t_send_offset_ms=1674
+CLEARED id=7 ms=93388 alert_to_clear_ms=1674
+REC tag=POSTCLEAR i=7 attempt=0 phase=nominal
+q=1.000000
+hash=F79E4CCA
+us_capture=296747
+us_score=297846
+REC tag=POSTCLEAR i=7 attempt=1 phase=degraded
+q=0.069137
+hash=24349E08
+us_capture=199398
+us_score=273574
+POSTCLEAR id=7 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=8 attempt=0 phase=degraded
+q=0.061674
+hash=1DEA9331
+us_capture=190903
+us_score=272669
+REC tag=TRIAL i=8 attempt=1 phase=recapture_degraded
+q=0.066934
+hash=F1FE5BBF
+us_capture=173855
+us_score=273463
+REC tag=TRIAL i=8 attempt=2 phase=recapture_degraded
+q=0.066620
+hash=1FDADE79
+us_capture=172176
+us_score=273452
+OUTCOME t=8 result=escalated attempts=2
+ALERT id=8 nonce=464804fe ms=98003
+[23:05:33.494] OPERATOR id=8 human_response_ms=1088
+[23:05:33.501] HOST t_send_offset_ms=1295
+CLEARED id=8 ms=99314 alert_to_clear_ms=1311
+REC tag=POSTCLEAR i=8 attempt=0 phase=nominal
+q=1.000000
+hash=C996C10F
+us_capture=205288
+us_score=297663
+REC tag=POSTCLEAR i=8 attempt=1 phase=degraded
+q=0.064545
+hash=690C2377
+us_capture=199581
+us_score=273371
+POSTCLEAR id=8 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=9 attempt=0 phase=degraded
+q=0.066595
+hash=85096090
+us_capture=191067
+us_score=273451
+REC tag=TRIAL i=9 attempt=1 phase=recapture_degraded
+q=0.065224
+hash=EC6B6FCE
+us_capture=173092
+us_score=273402
+REC tag=TRIAL i=9 attempt=2 phase=recapture_degraded
+q=0.068539
+hash=1A968308
+us_capture=172238
+us_score=273512
+OUTCOME t=9 result=escalated attempts=2
+ALERT id=9 nonce=3be7b717 ms=103837
+[23:05:39.525] OPERATOR id=9 human_response_ms=1274
+[23:05:39.529] HOST t_send_offset_ms=1494
+CLEARED id=9 ms=105341 alert_to_clear_ms=1504
+REC tag=POSTCLEAR i=9 attempt=0 phase=nominal
+q=1.000000
+hash=5D882559
+us_capture=209500
+us_score=297815
+REC tag=POSTCLEAR i=9 attempt=1 phase=degraded
+q=0.065381
+hash=28E585C9
+us_capture=199368
+us_score=272841
+POSTCLEAR id=9 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=10 attempt=0 phase=degraded
+q=0.068414
+hash=461C5097
+us_capture=191647
+us_score=273481
+REC tag=TRIAL i=10 attempt=1 phase=recapture_degraded
+q=0.067135
+hash=85686A3E
+us_capture=172971
+us_score=272822
+REC tag=TRIAL i=10 attempt=2 phase=recapture_degraded
+q=0.071609
+hash=79FEC7E1
+us_capture=172757
+us_score=273635
+OUTCOME t=10 result=escalated attempts=2
+ALERT id=10 nonce=9a823c87 ms=109870
+[23:05:45.106] OPERATOR id=10 human_response_ms=806
+[23:05:45.113] HOST t_send_offset_ms=1040
+CLEARED id=10 ms=110921 alert_to_clear_ms=1051
+REC tag=POSTCLEAR i=10 attempt=0 phase=nominal
+q=1.000000
+hash=25D7B36B
+us_capture=201339
+us_score=297571
+REC tag=POSTCLEAR i=10 attempt=1 phase=degraded
+q=0.068799
+hash=2365E3D3
+us_capture=199551
+us_score=273493
+POSTCLEAR id=10 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=11 attempt=0 phase=degraded
+q=0.069173
+hash=69DC8B42
+us_capture=190762
+us_score=252101
+REC tag=TRIAL i=11 attempt=1 phase=recapture_degraded
+q=0.065441
+hash=228BF882
+us_capture=194332
+us_score=273421
+REC tag=TRIAL i=11 attempt=2 phase=recapture_degraded
+q=0.066674
+hash=F9BD9175
+us_capture=172147
+us_score=273463
+OUTCOME t=11 result=escalated attempts=2
+ALERT id=11 nonce=78a7c7b4 ms=115441
+[23:05:50.971] OPERATOR id=11 human_response_ms=1097
+[23:05:50.971] HOST t_send_offset_ms=1336
+CLEARED id=11 ms=116786 alert_to_clear_ms=1345
+REC tag=POSTCLEAR i=11 attempt=0 phase=nominal
+q=1.000000
+hash=DBB18794
+us_capture=294356
+us_score=297846
+REC tag=POSTCLEAR i=11 attempt=1 phase=degraded
+q=0.071722
+hash=93A67251
+us_capture=199306
+us_score=273646
+POSTCLEAR id=11 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=12 attempt=0 phase=degraded
+q=0.069661
+hash=63820B59
+us_capture=190610
+us_score=272944
+REC tag=TRIAL i=12 attempt=1 phase=recapture_degraded
+q=0.067483
+hash=EB6F6348
+us_capture=173519
+us_score=272841
+REC tag=TRIAL i=12 attempt=2 phase=recapture_degraded
+q=0.062904
+hash=40122127
+us_capture=172757
+us_score=272028
+OUTCOME t=12 result=escalated attempts=2
+ALERT id=12 nonce=df8170fe ms=121398
+[23:05:56.481] OPERATOR id=12 human_response_ms=680
+[23:05:56.481] HOST t_send_offset_ms=888
+CLEARED id=12 ms=122297 alert_to_clear_ms=899
+REC tag=POSTCLEAR i=12 attempt=0 phase=nominal
+q=1.000000
+hash=C091A57C
+us_capture=223201
+us_score=297632
+REC tag=POSTCLEAR i=12 attempt=1 phase=degraded
+q=0.065377
+hash=ADF69446
+us_capture=199489
+us_score=272761
+POSTCLEAR id=12 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=13 attempt=0 phase=degraded
+q=0.071155
+hash=B198D468
+us_capture=191494
+us_score=252150
+REC tag=TRIAL i=13 attempt=1 phase=recapture_degraded
+q=0.064739
+hash=31BB4DBD
+us_capture=194302
+us_score=273402
+REC tag=TRIAL i=13 attempt=2 phase=recapture_degraded
+q=0.070417
+hash=A762519A
+us_capture=172146
+us_score=273574
+OUTCOME t=13 result=escalated attempts=2
+ALERT id=13 nonce=bd7ae476 ms=126839
+[23:06:01.962] OPERATOR id=13 human_response_ms=710
+[23:06:01.962] HOST t_send_offset_ms=928
+CLEARED id=13 ms=127778 alert_to_clear_ms=939
+REC tag=POSTCLEAR i=13 attempt=0 phase=nominal
+q=1.000000
+hash=68158B1
+us_capture=305769
+us_score=297755
+REC tag=POSTCLEAR i=13 attempt=1 phase=degraded
+q=0.071358
+hash=87883F79
+us_capture=199459
+us_score=273555
+POSTCLEAR id=13 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=14 attempt=0 phase=degraded
+q=0.065895
+hash=5E5EE1A1
+us_capture=190701
+us_score=273432
+REC tag=TRIAL i=14 attempt=1 phase=recapture_degraded
+q=0.067111
+hash=9985417F
+us_capture=173031
+us_score=273513
+REC tag=TRIAL i=14 attempt=2 phase=recapture_degraded
+q=0.068271
+hash=9CAB8EBD
+us_capture=172086
+us_score=273493
+OUTCOME t=14 result=escalated attempts=2
+ALERT id=14 nonce=12c80a15 ms=132402
+[23:06:07.901] OPERATOR id=14 human_response_ms=1093
+[23:06:07.911] HOST t_send_offset_ms=1310
+CLEARED id=14 ms=133725 alert_to_clear_ms=1323
+REC tag=POSTCLEAR i=14 attempt=0 phase=nominal
+q=1.000000
+hash=F657E9C
+us_capture=317396
+us_score=297907
+REC tag=POSTCLEAR i=14 attempt=1 phase=degraded
+q=0.069206
+hash=520C0B62
+us_capture=199337
+us_score=272883
+POSTCLEAR id=14 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=15 attempt=0 phase=degraded
+q=0.066000
+hash=1327226D
+us_capture=191373
+us_score=272760
+REC tag=TRIAL i=15 attempt=1 phase=recapture_degraded
+q=0.068454
+hash=9183E512
+us_capture=173672
+us_score=252089
+REC tag=TRIAL i=15 attempt=2 phase=recapture_degraded
+q=0.064647
+hash=B6C27269
+us_capture=193478
+us_score=273402
+OUTCOME t=15 result=escalated attempts=2
+ALERT id=15 nonce=ff5b9946 ms=138361
+[23:06:14.313] OPERATOR id=15 human_response_ms=1547
+[23:06:14.313] HOST t_send_offset_ms=1762
+CLEARED id=15 ms=140129 alert_to_clear_ms=1768
+REC tag=POSTCLEAR i=15 attempt=0 phase=nominal
+q=1.000000
+hash=6D367787
+us_capture=208400
+us_score=297846
+REC tag=POSTCLEAR i=15 attempt=1 phase=degraded
+q=0.072144
+hash=6C393F64
+us_capture=199307
+us_score=273005
+POSTCLEAR id=15 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=16 attempt=0 phase=degraded
+q=0.068213
+hash=9407E4F4
+us_capture=191250
+us_score=273543
+REC tag=TRIAL i=16 attempt=1 phase=recapture_degraded
+q=0.067956
+hash=C8C88FBB
+us_capture=172940
+us_score=272822
+REC tag=TRIAL i=16 attempt=2 phase=recapture_degraded
+q=0.066839
+hash=10203C2E
+us_capture=172726
+us_score=273433
+OUTCOME t=16 result=escalated attempts=2
+ALERT id=16 nonce=59cc328e ms=144656
+[23:06:20.531] OPERATOR id=16 human_response_ms=1466
+[23:06:20.541] HOST t_send_offset_ms=1681
+CLEARED id=16 ms=146353 alert_to_clear_ms=1697
+REC tag=POSTCLEAR i=16 attempt=0 phase=nominal
+q=1.000000
+hash=7EAAAE19
+us_capture=213924
+us_score=297724
+REC tag=POSTCLEAR i=16 attempt=1 phase=degraded
+q=0.070245
+hash=D3680104
+us_capture=199429
+us_score=272932
+POSTCLEAR id=16 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=17 attempt=0 phase=degraded
+q=0.067255
+hash=F84D01D4
+us_capture=191341
+us_score=273482
+REC tag=TRIAL i=17 attempt=1 phase=recapture_degraded
+q=0.070567
+hash=B0C0F938
+us_capture=173001
+us_score=272914
+REC tag=TRIAL i=17 attempt=2 phase=recapture_degraded
+q=0.070743
+hash=E2CFF08D
+us_capture=172634
+us_score=272933
+OUTCOME t=17 result=escalated attempts=2
+ALERT id=17 nonce=3b75ce08 ms=150886
+[23:06:26.201] OPERATOR id=17 human_response_ms=896
+[23:06:26.201] HOST t_send_offset_ms=1127
+CLEARED id=17 ms=152025 alert_to_clear_ms=1139
+REC tag=POSTCLEAR i=17 attempt=0 phase=nominal
+q=1.000000
+hash=F4DC17B0
+us_capture=303156
+us_score=297907
+REC tag=POSTCLEAR i=17 attempt=1 phase=degraded
+q=0.069906
+hash=56A37724
+us_capture=199246
+us_score=252101
+POSTCLEAR id=17 nominal_accepted=1 degraded_rejected=1
+REC tag=TRIAL i=18 attempt=0 phase=degraded
+q=0.067826
+hash=3746F88A
+us_capture=146298
+us_score=273463
+REC tag=TRIAL i=18 attempt=1 phase=recapture_degraded
+q=0.068189
+hash=8848E88A
+us_capture=172990
+us_score=272883
+REC tag=TRIAL i=18 attempt=2 phase=recapture_degraded
+q=0.071503
+hash=C81C530C
+us_capture=172665
+us_score=273615
+OUTCOME t=18 result=escalated attempts=2
+ALERT id=18 nonce=a4972d33 ms=156581
+[23:06:33.031] OPERATOR id=18 human_response_ms=2038
+[23:06:33.031] HOST t_send_offset_ms=2260
+CLEARED id=18 ms=158852 alert_to_clear_ms=2271
+REC tag=POSTCLEAR i=18 attempt=0 phase=nominal
+q=0.600205
+hash=10C6C8C0
+us_capture=232589
+us_score=296655
+REC tag=POSTCLEAR i=18 attempt=1 phase=degraded
+q=0.059767
+hash=2529E254
+us_capture=200497
+us_score=271937
+POSTCLEAR id=18 nominal_accepted=0 degraded_rejected=1
+REC tag=TRIAL i=19 attempt=0 phase=degraded
+q=0.059096
+hash=921E0F58
+us_capture=192349
+us_score=272547
+REC tag=TRIAL i=19 attempt=1 phase=recapture_degraded
+q=0.057347
+hash=70AC25C1
+us_capture=173886
+us_score=272536
+REC tag=TRIAL i=19 attempt=2 phase=recapture_degraded
+q=0.055030
+hash=78545D75
+us_capture=173031
+us_score=271815
+OUTCOME t=19 result=escalated attempts=2
+ALERT id=19 nonce=0587dfbf ms=163402
+[23:06:38.735] OPERATOR id=19 human_response_ms=899
+[23:06:38.735] HOST t_send_offset_ms=1140
+CLEARED id=19 ms=164553 alert_to_clear_ms=1151
+REC tag=POSTCLEAR i=19 attempt=0 phase=nominal
+q=0.614281
+hash=A0C29568
+us_capture=293238
+us_score=296979
+REC tag=POSTCLEAR i=19 attempt=1 phase=degraded
+q=0.063163
+hash=B0891A01
+us_capture=200180
+us_score=272639
+POSTCLEAR id=19 nominal_accepted=0 degraded_rejected=1
+reject_bad_crc=0
+reject_bad_nonce=0
+reject_bad_id=0
+reject_no_latch=0
+reject_replay=0
+reject_malformed=0
+#E14_END

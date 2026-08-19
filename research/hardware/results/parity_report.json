@@ -1,0 +1,319 @@
+{
+  "fixtures": 9,
+  "golden": 3,
+  "dataset": 6,
+  "golden_bit_exact_double": true,
+  "q_min": 0.98,
+  "max_abs_dq_double_all": 9.037215420448774e-14,
+  "max_abs_dq_float_all": 7.193610393396721e-05,
+  "max_abs_dq_double_dataset": 9.037215420448774e-14,
+  "max_abs_dq_float_dataset": 7.193610393396721e-05,
+  "gate_decision_flips_double": [],
+  "gate_decision_flips_float": [],
+  "median_us_double_227": 309290,
+  "median_us_float_227": 99516,
+  "rows": [
+    {
+      "name": "golden_flat128",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "host": {
+        "lap_var": 0.0,
+        "rms_contrast": 0.0,
+        "clip_frac": 0.0,
+        "q_image": 1.0000000000000008e-06
+      },
+      "device_double": {
+        "lap_var": 0.0,
+        "rms_contrast": 0.0,
+        "clip_frac": 0.0,
+        "q_image": 1.0000000000000008e-06
+      },
+      "device_float": {
+        "lap_var": 0.0,
+        "rms_contrast": 0.0,
+        "clip_frac": 0.0,
+        "q_image": 9.999995427278918e-07
+      },
+      "abs_dq_double": 0.0,
+      "abs_dq_float": 4.572721089803668e-13,
+      "rel_dV_double": 0.0,
+      "rel_dC_double": 0.0,
+      "rel_dV_float": 0.0,
+      "us_double": 1190,
+      "us_float": 519
+    },
+    {
+      "name": "golden_stripes",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "host": {
+        "lap_var": 260100.0,
+        "rms_contrast": 0.5,
+        "clip_frac": 1.0,
+        "q_image": 0.0010000000000000005
+      },
+      "device_double": {
+        "lap_var": 260100.0,
+        "rms_contrast": 0.5,
+        "clip_frac": 1.0,
+        "q_image": 0.0010000000000000005
+      },
+      "device_float": {
+        "lap_var": 260100.0,
+        "rms_contrast": 0.5,
+        "clip_frac": 1.0,
+        "q_image": 0.0009999998146668077
+      },
+      "abs_dq_double": 0.0,
+      "abs_dq_float": 1.8533319280297778e-10,
+      "rel_dV_double": 0.0,
+      "rel_dC_double": 0.0,
+      "rel_dV_float": 0.0,
+      "us_double": 1525,
+      "us_float": 489
+    },
+    {
+      "name": "golden_halves",
+      "kind": "golden",
+      "uid": null,
+      "condition": null,
+      "w": 16,
+      "h": 16,
+      "host": {
+        "lap_var": 2450.0,
+        "rms_contrast": 0.27450980392156865,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "device_double": {
+        "lap_var": 2450.0,
+        "rms_contrast": 0.27450980392156865,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "device_float": {
+        "lap_var": 2450.0,
+        "rms_contrast": 0.27450981736183167,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "abs_dq_double": 0.0,
+      "abs_dq_float": 0.0,
+      "rel_dV_double": 0.0,
+      "rel_dC_double": 0.0,
+      "rel_dV_float": 0.0,
+      "us_double": 1343,
+      "us_float": 488
+    },
+    {
+      "name": "fx_n_00017_clean",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "clean",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 51.227040288327984,
+        "rms_contrast": 0.06687813093680861,
+        "clip_frac": 0.0012032059616914747,
+        "q_image": 0.9959731194604674
+      },
+      "device_double": {
+        "lap_var": 51.22704028832416,
+        "rms_contrast": 0.06687813093680836,
+        "clip_frac": 0.0012032059616914747,
+        "q_image": 0.9959731194604674
+      },
+      "device_float": {
+        "lap_var": 51.22724151611328,
+        "rms_contrast": 0.06687530130147934,
+        "clip_frac": 0.0012032060185447335,
+        "q_image": 0.9959731101989746
+      },
+      "abs_dq_double": 0.0,
+      "abs_dq_float": 9.26149279489863e-09,
+      "rel_dV_double": 7.462308766763441e-14,
+      "rel_dC_double": 3.735154930939829e-15,
+      "rel_dV_float": 3.928140171937022e-06,
+      "us_double": 312861,
+      "us_float": 99485
+    },
+    {
+      "name": "fx_n_00017_gauss_blur_k15",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "gauss_blur_k15",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 2.415707614194099,
+        "rms_contrast": 0.05624375509567318,
+        "clip_frac": 0.0,
+        "q_image": 0.619859554942957
+      },
+      "device_double": {
+        "lap_var": 2.415707614194597,
+        "rms_contrast": 0.05624375509567293,
+        "clip_frac": 0.0,
+        "q_image": 0.6198595549429996
+      },
+      "device_float": {
+        "lap_var": 2.4157071113586426,
+        "rms_contrast": 0.056243933737277985,
+        "clip_frac": 0.0,
+        "q_image": 0.619859516620636
+      },
+      "abs_dq_double": 4.263256414560601e-14,
+      "abs_dq_float": 3.8322320983219527e-08,
+      "rel_dV_double": 2.0607792156498047e-13,
+      "rel_dC_double": 4.441385183399273e-15,
+      "rel_dV_float": 2.0815244917453586e-07,
+      "us_double": 307355,
+      "us_float": 99516
+    },
+    {
+      "name": "fx_n_00017_lowcontrast_030",
+      "kind": "dataset",
+      "uid": "N_00017.jpg",
+      "condition": "lowcontrast_0.30",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 6.168892952290522,
+        "rms_contrast": 0.020091710723332913,
+        "clip_frac": 0.0,
+        "q_image": 0.8472552242269767
+      },
+      "device_double": {
+        "lap_var": 6.168892952289998,
+        "rms_contrast": 0.020091710723334676,
+        "clip_frac": 0.0,
+        "q_image": 0.8472552242269528
+      },
+      "device_float": {
+        "lap_var": 6.168891429901123,
+        "rms_contrast": 0.02009165659546852,
+        "clip_frac": 0.0,
+        "q_image": 0.8472551703453064
+      },
+      "abs_dq_double": 2.398081733190338e-14,
+      "abs_dq_float": 5.388167034769964e-08,
+      "rel_dV_double": 8.494640313518527e-14,
+      "rel_dC_double": 8.772170154458169e-14,
+      "rel_dV_float": 2.4678486242490587e-07,
+      "us_double": 309290,
+      "us_float": 99516
+    },
+    {
+      "name": "fx_p_00006_clean",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "clean",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 47.053211849732755,
+        "rms_contrast": 0.05167988494378678,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "device_double": {
+        "lap_var": 47.05321184973759,
+        "rms_contrast": 0.051679884943789424,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "device_float": {
+        "lap_var": 47.05320358276367,
+        "rms_contrast": 0.05168062821030617,
+        "clip_frac": 0.0,
+        "q_image": 1.0
+      },
+      "abs_dq_double": 0.0,
+      "abs_dq_float": 0.0,
+      "rel_dV_double": 1.0283667873680482e-13,
+      "rel_dC_double": 5.1155659116968684e-14,
+      "rel_dV_float": 1.7569404420313612e-07,
+      "us_double": 309992,
+      "us_float": 99504
+    },
+    {
+      "name": "fx_p_00006_motion_blur_25",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "motion_blur_25",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 2.293950743676525,
+        "rms_contrast": 0.03272482004201275,
+        "clip_frac": 0.0,
+        "q_image": 0.6092654347928064
+      },
+      "device_double": {
+        "lap_var": 2.2939507436758713,
+        "rms_contrast": 0.03272482004201395,
+        "clip_frac": 0.0,
+        "q_image": 0.6092654347927485
+      },
+      "device_float": {
+        "lap_var": 2.2939453125,
+        "rms_contrast": 0.03272473067045212,
+        "clip_frac": 0.0,
+        "q_image": 0.6092649698257446
+      },
+      "abs_dq_double": 5.784261958297066e-14,
+      "abs_dq_float": 4.649670617418167e-07,
+      "rel_dV_double": 2.849665881890757e-13,
+      "rel_dC_double": 3.66825132677513e-14,
+      "rel_dV_float": 2.3676081711575597e-06,
+      "us_double": 305505,
+      "us_float": 99516
+    },
+    {
+      "name": "fx_p_00006_underexpose_035",
+      "kind": "dataset",
+      "uid": "P_00006.jpg",
+      "condition": "underexpose_0.35",
+      "w": 227,
+      "h": 227,
+      "host": {
+        "lap_var": 7.01820329623722,
+        "rms_contrast": 0.01805694150820855,
+        "clip_frac": 0.0,
+        "q_image": 0.8661476902695834
+      },
+      "device_double": {
+        "lap_var": 7.018203296240312,
+        "rms_contrast": 0.018056941508206248,
+        "clip_frac": 0.0,
+        "q_image": 0.8661476902696738
+      },
+      "device_float": {
+        "lap_var": 7.018205642700195,
+        "rms_contrast": 0.018052436411380768,
+        "clip_frac": 0.0,
+        "q_image": 0.8660757541656494
+      },
+      "abs_dq_double": 9.037215420448774e-14,
+      "abs_dq_float": 7.193610393396721e-05,
+      "rel_dV_double": 4.405328470083507e-13,
+      "rel_dC_double": 1.275804529271997e-13,
+      "rel_dV_float": 3.343394443669823e-07,
+      "us_double": 306116,
+      "us_float": 99516
+    }
+  ],
+  "provenance": {
+    "device": "Sony Spresense CXD5602 (ARM Cortex-M4F), Spresense Arduino core 3.4.5, gcc-arm-none-eabi 9.2.1",
+    "host": "OpenCV 4.13.0, NumPy 2.4.4, float64",
+    "input": "identical decoded 8-bit grayscale byte arrays compiled into the firmware; no image decoder is compared"
+  }
+}

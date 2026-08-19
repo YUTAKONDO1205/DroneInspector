@@ -1,0 +1,14 @@
+2026-08-08 04:18:09,395 INFO content audit: total=1952 cached-hashes=174 scheduled=200
+2026-08-08 04:18:10,061 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-08-08 04:18:19,409 INFO processed 25/200; hashes=199 errors=0
+2026-08-08 04:18:27,304 INFO processed 50/200; hashes=224 errors=0
+2026-08-08 04:18:34,631 INFO processed 75/200; hashes=249 errors=0
+2026-08-08 04:18:41,716 INFO processed 100/200; hashes=274 errors=0
+2026-08-08 04:18:51,252 INFO processed 125/200; hashes=299 errors=0
+2026-08-08 04:18:57,851 INFO processed 150/200; hashes=324 errors=0
+2026-08-08 04:19:06,126 INFO processed 175/200; hashes=349 errors=0
+2026-08-08 04:19:16,229 INFO processed 200/200; hashes=374 errors=0
+2026-08-08 04:19:16,292 INFO audit_complete=False hashed=374 missing=1578
+2026-08-08 04:19:50,168 INFO content audit: total=1952 cached-hashes=374 scheduled=1
+2026-08-08 04:19:53,148 INFO processed 1/1; hashes=375 errors=0
+2026-08-08 04:19:53,227 INFO audit_complete=False hashed=375 missing=1577

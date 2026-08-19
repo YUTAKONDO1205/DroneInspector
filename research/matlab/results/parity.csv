@@ -1,0 +1,3 @@
+delta,margin_min,n_degraded_positive,n_miss,gate_caught,margin_caught,fused_caught,gate_clean_count,margin_clean_count,gate_clean_pct,margin_clean_pct,gate_degraded_pct,margin_degraded_pct,legacy_applicable,legacy_tau,legacy_caught,legacy_clean_count,legacy_clean_pct,legacy_degraded_pct,legacy_union_caught
+0.3,0.298584,4000,88,82,81,87,62,62,6.2,6.2,84.2625,20.5875,0,0.998244,NaN,NaN,NaN,NaN,NaN
+0.5,0.498244,4000,125,116,117,124,62,62,6.2,6.2,84.2625,27.55,1,0.998244,117,62,6.2,27.55,124

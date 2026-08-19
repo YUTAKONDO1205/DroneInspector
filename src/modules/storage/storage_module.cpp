@@ -84,7 +84,12 @@ void writeCsvHeaderIfNeeded() {
     return;
   }
 
-  f.println("run_id,frame_id,ts_ms,detected,confidence,image_name,ax,ay,az,gx,gy,gz,acc_norm,gyro_norm");
+  // 監督制御の判定はこの CSV 側に載る。証跡レコード (.REC) には載らない。
+  // .REC は観測そのもの、この CSV は観測から導いた判定であり、
+  // 壊れたら .REC を順に読んで作り直せる派生物として扱う。
+  f.println("run_id,frame_id,ts_ms,detected,confidence,score_valid,q,"
+            "decision_margin,frame_hash,state,transition,reason,retry_count,"
+            "rejected,human_review,image_name,ax,ay,az,gx,gy,gz,acc_norm,gyro_norm");
   f.close();
 
 #if ENABLE_SERIAL_DEBUG
@@ -145,16 +150,27 @@ bool appendEventCsv(const EventRecord& rec) {
     return false;
   }
 
-  char line[256];
+  char line[384];
   snprintf(
     line,
     sizeof(line),
-    "%s,%lu,%lu,%d,%.6f,%s,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f",
+    "%s,%lu,%lu,%d,%.6f,%d,%.6f,%.6f,%08lX,%u,%u,%u,%u,%d,%d,%s,"
+    "%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f",
     rec.run_id,
     static_cast<unsigned long>(rec.frame_id),
     static_cast<unsigned long>(rec.ts_ms),
     rec.detected ? 1 : 0,
     rec.confidence,
+    rec.score_valid ? 1 : 0,
+    rec.q,
+    rec.decision_margin,
+    static_cast<unsigned long>(rec.frame_hash),
+    static_cast<unsigned>(rec.state),
+    static_cast<unsigned>(rec.transition),
+    static_cast<unsigned>(rec.reason),
+    static_cast<unsigned>(rec.retry_count),
+    rec.rejected ? 1 : 0,
+    rec.human_review ? 1 : 0,
     rec.image_name,
     rec.imu.ax,
     rec.imu.ay,

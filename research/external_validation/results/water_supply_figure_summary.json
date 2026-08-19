@@ -1,0 +1,257 @@
+{
+  "status": "complete",
+  "scope": "three-panel published-figure OOD/quality sanity probe",
+  "accuracy_claimed": false,
+  "dataset_level_validation_claimed": false,
+  "source": {
+    "article": "A Method for Improving the Efficiency and Effectiveness of Automatic Image Analysis of Water Pipes",
+    "article_url": "https://www.mdpi.com/2073-4441/17/18/2781",
+    "doi": "10.3390/w17182781",
+    "figure": 2,
+    "figure_url": "https://mdpi-res.com/d_attachment/water/water-17-02781/article_deploy/html/images/water-17-02781-g002.png",
+    "source_sha256": "a43c4966a829dcce355b057c9a258c881609a097164e6235a02cd05e2b64bbed",
+    "source_bytes": 1491339,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "full_corpus_availability": "1,936-image corpus is available on request from the article authors, not downloaded here",
+    "figure_preprocessing": "Uniform central ROI y=220:680; pixelated privacy and publication-metadata bands excluded before all inference and IQA; horizontal panel bounds retained."
+  },
+  "panel_manifest": [
+    {
+      "panel": "corrosion",
+      "crop_box_left_top_right_bottom": [
+        27,
+        220,
+        1418,
+        680
+      ],
+      "crop_policy": "Uniform central ROI y=220:680; pixelated privacy and publication-metadata bands excluded before all inference and IQA; horizontal panel bounds retained.",
+      "local_path": "data/water_supply_mdpi/panel_corrosion.png",
+      "width": 1391,
+      "height": 460,
+      "bytes": 369392,
+      "sha256": "1dd1c34dfb846fd74d0a6897f2da10ebc3b838e7ac959198552c6ecfecb5260d"
+    },
+    {
+      "panel": "tuberculation",
+      "crop_box_left_top_right_bottom": [
+        1452,
+        220,
+        2882,
+        680
+      ],
+      "crop_policy": "Uniform central ROI y=220:680; pixelated privacy and publication-metadata bands excluded before all inference and IQA; horizontal panel bounds retained.",
+      "local_path": "data/water_supply_mdpi/panel_tuberculation.png",
+      "width": 1430,
+      "height": 460,
+      "bytes": 325234,
+      "sha256": "fb692834cc1c1062bfc4946d35864b7b798b5bb50ca5ce8f9e9efe88931476cb"
+    },
+    {
+      "panel": "foreign_matter",
+      "crop_box_left_top_right_bottom": [
+        2917,
+        220,
+        4331,
+        680
+      ],
+      "crop_policy": "Uniform central ROI y=220:680; pixelated privacy and publication-metadata bands excluded before all inference and IQA; horizontal panel bounds retained.",
+      "local_path": "data/water_supply_mdpi/panel_foreign_matter.png",
+      "width": 1414,
+      "height": 460,
+      "bytes": 284598,
+      "sha256": "45d7423d3c7989169eca35f832908fcf4aedb07ed8e0f7ab97941c41da7bde87"
+    }
+  ],
+  "counts": {
+    "published_panels": 3,
+    "conditions": 9,
+    "observation_rows": 27
+  },
+  "quality_gate": {
+    "q_min": 0.98,
+    "normalization_reference": {
+      "L_ref": 10.142954279589901,
+      "C_ref": 0.019227809594786666,
+      "T_clip": 0.1,
+      "basis": "Negative(smooth-surface) clean p5"
+    },
+    "retuned_on_panels": false
+  },
+  "monitor": {
+    "definition": "abs(damage_score-delta) < frozen source threshold",
+    "retuned_on_panels": false,
+    "thresholds": {
+      "0.30": {
+        "delta": 0.3,
+        "decision_margin_threshold": 0.298584,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      },
+      "0.50": {
+        "delta": 0.5,
+        "decision_margin_threshold": 0.498244,
+        "comparison": "strict margin < threshold",
+        "source_clean_referral_count": 62,
+        "source_clean_referral_rate": 0.062,
+        "source_clean_n": 1000,
+        "provenance": "_analysis_and_design/results/scientific_audit.json fixed_operating_points",
+        "scientific_audit_input_sha256": "EEF35BB2A69AE97BFE775D22DC5D8C63E21CAD56300EC182C883214B3222F636"
+      }
+    }
+  },
+  "clean": {
+    "q_values": [
+      0.940696667235922,
+      0.9785647938909018,
+      0.9521806013855996
+    ],
+    "damage_scores": [
+      0.9216793775558472,
+      0.9078133702278137,
+      0.9978722929954529
+    ],
+    "q_median": 0.9521806013855996,
+    "damage_score_median": 0.9216793775558472,
+    "q_reject_fraction": 1.0
+  },
+  "by_condition": [
+    {
+      "condition": "clean",
+      "n": 3,
+      "q_median": 0.9521806013855996,
+      "q_reject_fraction": 1.0,
+      "damage_score_median": 0.9216793775558472,
+      "monitor_referral_fraction_d30": 0.0,
+      "union_referral_fraction_d30": 1.0,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "gauss_blur_k5",
+      "n": 3,
+      "q_median": 0.9482535849546629,
+      "q_reject_fraction": 1.0,
+      "damage_score_median": 0.8086490631103516,
+      "monitor_referral_fraction_d30": 0.0,
+      "union_referral_fraction_d30": 1.0,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "gauss_blur_k9",
+      "n": 3,
+      "q_median": 0.7691575529126023,
+      "q_reject_fraction": 1.0,
+      "damage_score_median": 0.7978026270866394,
+      "monitor_referral_fraction_d30": 0.3333333333333333,
+      "union_referral_fraction_d30": 1.0,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "gauss_blur_k15",
+      "n": 3,
+      "q_median": 0.646478489483781,
+      "q_reject_fraction": 1.0,
+      "damage_score_median": 0.7548837661743164,
+      "monitor_referral_fraction_d30": 0.3333333333333333,
+      "union_referral_fraction_d30": 1.0,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "motion_blur_15",
+      "n": 3,
+      "q_median": 0.9851283087341228,
+      "q_reject_fraction": 0.3333333333333333,
+      "damage_score_median": 0.9485986232757568,
+      "monitor_referral_fraction_d30": 0.0,
+      "union_referral_fraction_d30": 0.3333333333333333,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "motion_blur_25",
+      "n": 3,
+      "q_median": 0.9978635486183968,
+      "q_reject_fraction": 0.3333333333333333,
+      "damage_score_median": 0.9673790335655212,
+      "monitor_referral_fraction_d30": 0.0,
+      "union_referral_fraction_d30": 0.3333333333333333,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "underexpose_0.35",
+      "n": 3,
+      "q_median": 0.9999538752478551,
+      "q_reject_fraction": 0.3333333333333333,
+      "damage_score_median": 0.22005002200603485,
+      "monitor_referral_fraction_d30": 0.6666666666666666,
+      "union_referral_fraction_d30": 0.6666666666666666,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "overexpose_2.2",
+      "n": 3,
+      "q_median": 0.0010000000000000005,
+      "q_reject_fraction": 1.0,
+      "damage_score_median": 0.4393514394760132,
+      "monitor_referral_fraction_d30": 0.6666666666666666,
+      "union_referral_fraction_d30": 1.0,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    },
+    {
+      "condition": "lowcontrast_0.30",
+      "n": 3,
+      "q_median": 1.0,
+      "q_reject_fraction": 0.3333333333333333,
+      "damage_score_median": 0.2178134173154831,
+      "monitor_referral_fraction_d30": 0.6666666666666666,
+      "union_referral_fraction_d30": 0.6666666666666666,
+      "monitor_referral_fraction_d50": 1.0,
+      "union_referral_fraction_d50": 1.0
+    }
+  ],
+  "model": {
+    "model_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+    "keras_metadata": {
+      "keras_version": "3.13.2",
+      "date_saved": "2026-03-25@10:21:02"
+    },
+    "input_shape": [
+      null,
+      160,
+      160,
+      3
+    ],
+    "first_layer_classes": [
+      "InputLayer",
+      "Multiply",
+      "TrueDivide",
+      "Subtract"
+    ],
+    "serialized_expression": "x * 255.0 / 127.5 - 1.0",
+    "required_host_input": "RGB float32 in [0,1]",
+    "preprocessing_selected_by_external_performance": false
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "tensorflow": "2.20.0",
+    "opencv": "5.0.0"
+  },
+  "limitations": [
+    "Only three panels from one composite published figure are available; the sample is not representative.",
+    "The panel labels are transcribed from the source caption and were not independently re-annotated.",
+    "The classifier target is concrete cracking, not corrosion, tuberculation, or foreign matter.",
+    "All scores are OOD responses and no correctness, prevalence, or transfer performance is inferred.",
+    "The central ROI intentionally excludes pixelated privacy and publication-metadata bands from the published composite figure."
+  ]
+}

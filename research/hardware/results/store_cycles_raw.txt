@@ -1,0 +1,25 @@
+﻿#E10_BEGIN
+cycles=600
+bytes=1024
+progress c=0 ok=1
+progress c=50 ok=51
+progress c=100 ok=101
+progress c=150 ok=151
+progress c=200 ok=201
+progress c=250 ok=251
+progress c=300 ok=301
+progress c=350 ok=351
+progress c=400 ok=401
+progress c=450 ok=451
+progress c=500 ok=501
+progress c=550 ok=551
+ok=600
+open_fail=0
+write_fail=0
+verify_fail=0
+us_min=66466
+us_max=74218
+us_sum_lo=41605166
+us_sum_hi=0
+spif_free=1609728
+#E10_END

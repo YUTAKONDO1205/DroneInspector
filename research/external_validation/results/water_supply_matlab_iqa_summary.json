@@ -1,0 +1,140 @@
+{
+  "status": "complete",
+  "scope": "three-panel published-figure standard-IQA sanity probe",
+  "accuracy_claimed": false,
+  "dataset_level_validation_claimed": false,
+  "source": {
+    "doi": "10.3390/w17182781",
+    "figure": 2,
+    "license": "CC BY 4.0",
+    "manifest": "results/water_supply_figure_manifest.csv",
+    "crop_policy": "uniform central ROI y=220:680; privacy/metadata bands excluded before all inference and IQA",
+    "full_corpus_availability": "available on request from article authors; not used here"
+  },
+  "counts": {
+    "panels": 3,
+    "conditions": 9,
+    "observation_rows": 27
+  },
+  "clean": {
+    "q": [
+      0.940696667235922,
+      0.97856479389090179,
+      0.95218060138559957
+    ],
+    "piqe": [
+      48.422761627502865,
+      57.689674941611649,
+      59.203311309189019
+    ],
+    "brisque": [
+      43.455767457921624,
+      43.457475223177,
+      41.548791025506411
+    ],
+    "niqe": [
+      7.5185829464785359,
+      8.3065756402672388,
+      5.819874523949327
+    ],
+    "q_median": 0.95218060138559957,
+    "piqe_median": 57.689674941611649,
+    "brisque_median": 43.455767457921624,
+    "niqe_median": 7.5185829464785359
+  },
+  "by_condition": [
+    {
+      "condition": "clean",
+      "n": 3,
+      "q_median": 0.95218060138559957,
+      "q_reject_0_98_pct": 100,
+      "piqe_median": 57.689674941611649,
+      "brisque_median": 43.455767457921624,
+      "niqe_median": 7.5185829464785359
+    },
+    {
+      "condition": "gauss_blur_k5",
+      "n": 3,
+      "q_median": 0.948363649638406,
+      "q_reject_0_98_pct": 100,
+      "piqe_median": 81.678826297593972,
+      "brisque_median": 54.680541341431855,
+      "niqe_median": 5.1098086783554457
+    },
+    {
+      "condition": "gauss_blur_k9",
+      "n": 3,
+      "q_median": 0.77062136990272545,
+      "q_reject_0_98_pct": 100,
+      "piqe_median": 90.321517626967619,
+      "brisque_median": 53.436434518705092,
+      "niqe_median": 5.6858236577191024
+    },
+    {
+      "condition": "gauss_blur_k15",
+      "n": 3,
+      "q_median": 0.64326038144681219,
+      "q_reject_0_98_pct": 100,
+      "piqe_median": 100,
+      "brisque_median": 56.692474948213011,
+      "niqe_median": 6.70861745116633
+    },
+    {
+      "condition": "motion_blur_15",
+      "n": 3,
+      "q_median": 0.98512830873412283,
+      "q_reject_0_98_pct": 33.333333333333329,
+      "piqe_median": 87.05568769325977,
+      "brisque_median": 42.129750744784481,
+      "niqe_median": 7.138957094992179
+    },
+    {
+      "condition": "motion_blur_25",
+      "n": 3,
+      "q_median": 0.99727132625545023,
+      "q_reject_0_98_pct": 33.333333333333329,
+      "piqe_median": 86.695461075412609,
+      "brisque_median": 42.537275033777711,
+      "niqe_median": 6.9880606682966091
+    },
+    {
+      "condition": "underexpose_0.35",
+      "n": 3,
+      "q_median": 0.99995387524785506,
+      "q_reject_0_98_pct": 33.333333333333329,
+      "piqe_median": 66.101589585888988,
+      "brisque_median": 37.976915027004146,
+      "niqe_median": 5.7740831727896014
+    },
+    {
+      "condition": "overexpose_2.2",
+      "n": 3,
+      "q_median": 0.0010000000000000005,
+      "q_reject_0_98_pct": 100,
+      "piqe_median": 57.6487592560635,
+      "brisque_median": 34.637280905683994,
+      "niqe_median": 6.4370819152344971
+    },
+    {
+      "condition": "lowcontrast_0.30",
+      "n": 3,
+      "q_median": 1,
+      "q_reject_0_98_pct": 33.333333333333329,
+      "piqe_median": 70.0823094350905,
+      "brisque_median": 39.958137247941792,
+      "niqe_median": 5.8366673755921505
+    }
+  ],
+  "matlab_version": "24.1.0.2603908 (R2024a) Update 3",
+  "release": "2024a",
+  "metric_implementations": {
+    "piqe": "MathWorks Image Processing Toolbox piqe",
+    "brisque": "MathWorks Image Processing Toolbox brisque",
+    "niqe": "MathWorks Image Processing Toolbox niqe"
+  },
+  "limitations": [
+    "Only three panels from a single published composite figure are used.",
+    "Source-caption labels are not independently re-annotated.",
+    "No accuracy, prevalence, calibration, or dataset-level transfer claim is made."
+  ]
+}

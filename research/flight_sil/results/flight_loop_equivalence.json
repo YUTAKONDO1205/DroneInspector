@@ -1,0 +1,367 @@
+{
+  "arms": {
+    "FIXED_0.30": {
+      "python_rows": 1000,
+      "matlab_rows": 1000,
+      "columns": {
+        "v": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px_exact": {
+          "max_abs_diff": 4.618527782440651e-14,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "reobs": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "identity_broken": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "overlap": {
+          "max_abs_diff": 2.220446049250313e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "d_b_m": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "escalated": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "elapsed_s": {
+          "max_abs_diff": 1.3642420526593924e-11,
+          "tolerance": 1e-09,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        }
+      },
+      "worst_abs_diff": 1.3642420526593924e-11,
+      "status": "EQUIVALENT"
+    },
+    "FIXED_0.60": {
+      "python_rows": 1000,
+      "matlab_rows": 1000,
+      "columns": {
+        "v": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px_exact": {
+          "max_abs_diff": 4.973799150320701e-14,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "reobs": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "identity_broken": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "overlap": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "d_b_m": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "escalated": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "elapsed_s": {
+          "max_abs_diff": 2.7057467377744615e-11,
+          "tolerance": 1e-09,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        }
+      },
+      "worst_abs_diff": 2.7057467377744615e-11,
+      "status": "EQUIVALENT"
+    },
+    "PA_1_1": {
+      "python_rows": 1000,
+      "matlab_rows": 1000,
+      "columns": {
+        "v": {
+          "max_abs_diff": 7.771561172376096e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px_exact": {
+          "max_abs_diff": 4.796163466380676e-14,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "reobs": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "identity_broken": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "overlap": {
+          "max_abs_diff": 2.220446049250313e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "d_b_m": {
+          "max_abs_diff": 5.10702591327572e-15,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "escalated": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "elapsed_s": {
+          "max_abs_diff": 1.000444171950221e-11,
+          "tolerance": 1e-09,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        }
+      },
+      "worst_abs_diff": 1.000444171950221e-11,
+      "status": "EQUIVALENT"
+    },
+    "TEXP_1PX_0.60": {
+      "python_rows": 1000,
+      "matlab_rows": 1000,
+      "columns": {
+        "v": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "blur_px_exact": {
+          "max_abs_diff": 5.329070518200751e-15,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_q": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "retained_s": {
+          "max_abs_diff": 5.551115123125783e-16,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "reobs": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "identity_broken": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "overlap": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "d_b_m": {
+          "max_abs_diff": 0.0,
+          "tolerance": 1e-12,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "escalated": {
+          "max_abs_diff": 0.0,
+          "tolerance": 0,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        },
+        "elapsed_s": {
+          "max_abs_diff": 7.275957614183426e-12,
+          "tolerance": 1e-09,
+          "rows_over_tolerance": 0,
+          "first_bad_station": -1
+        }
+      },
+      "worst_abs_diff": 7.275957614183426e-12,
+      "status": "EQUIVALENT"
+    }
+  },
+  "columns": [
+    "v",
+    "blur_px",
+    "blur_px_exact",
+    "q",
+    "s",
+    "retained_q",
+    "retained_s",
+    "reobs",
+    "identity_broken",
+    "overlap",
+    "d_b_m",
+    "escalated",
+    "elapsed_s"
+  ],
+  "worst_abs_diff_overall": 2.7057467377744615e-11,
+  "total_stations_compared": 4000,
+  "failures": [],
+  "verdict": "EQUIVALENT"
+}

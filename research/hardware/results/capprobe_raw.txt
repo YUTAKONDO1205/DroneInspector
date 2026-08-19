@@ -1,0 +1,17 @@
+﻿#CAPPROBE_BEGIN
+heap_arena=1387428
+heap_uordblks=48844
+heap_fordblks=1338584
+largest_contiguous=1337344
+spif_present=1
+spif_bsize=4096
+spif_total=4194304
+spif_free=4161536
+sd_begin=0
+spif_us_open=52520
+spif_us_write=327417
+spif_us_close=11382
+spif_bytes=65536
+spif_readback_bytes=65536
+spif_mismatch=0
+#CAPPROBE_END

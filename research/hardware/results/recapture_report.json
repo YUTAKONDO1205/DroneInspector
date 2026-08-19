@@ -1,0 +1,57 @@
+{
+  "header": {
+    "camera_begin": 0,
+    "still_format": 0,
+    "crop": 227,
+    "exp_degraded": 16,
+    "max_retry": 2
+  },
+  "threshold": {
+    "frozen_q_min": 0.98,
+    "selected": 0.919419,
+    "youden_j": 1.0
+  },
+  "frames_total": 90,
+  "frames_duplicate_hash": 0,
+  "degraded_frames": 45,
+  "degraded_duplicate_hash": 0,
+  "pilot": {
+    "n_nominal": 15,
+    "n_degraded": 15,
+    "nominal_q_min": 0.919419,
+    "nominal_q_median": 0.923533,
+    "nominal_q_max": 0.923684,
+    "degraded_q_min": 0.0762,
+    "degraded_q_median": 0.078527,
+    "degraded_q_max": 0.080085,
+    "nominal_mean_luma_median": 92.254168,
+    "degraded_mean_luma_median": 30.030701
+  },
+  "trials": {
+    "n": 30,
+    "recovered": 30,
+    "escalated": 0,
+    "false_accept": 0,
+    "recovery_probability": 1.0,
+    "recovery_ci95_clopper_pearson": [
+      0.8842966917779717,
+      1.0
+    ],
+    "attempts_1": 30,
+    "attempts_2": 0,
+    "recovery_ms_median": 1703.0,
+    "recovery_ms_min": 1691,
+    "recovery_ms_max": 1703
+  },
+  "frozen_threshold_transfer": {
+    "frozen_q_min": 0.98,
+    "nominal_pilot_passing_frozen": 0,
+    "nominal_pilot_n": 15,
+    "recapture_frames_passing_frozen": 0,
+    "recapture_frames_n": 30
+  },
+  "timing_us": {
+    "capture_median": 199422.5,
+    "score_median": 282801.0
+  }
+}

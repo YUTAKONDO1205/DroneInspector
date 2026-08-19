@@ -1,0 +1,55 @@
+{
+  "schema": "adv_check/v1",
+  "generator": "_flight_sil/tools/_verify_scratch/adv_check.py",
+  "python": "3.12.7",
+  "numpy": "2.5.1",
+  "seeds": {
+    "python_random": 0,
+    "numpy": 0
+  },
+  "deterministic": "no stochastic step; pure function of the inputs",
+  "inputs": {
+    "flight_params.json": {
+      "sha256": "cc904742d69457dc51ade7319d64886e107578cd634093c21c5f87f892e6f4df"
+    },
+    "flight_params.manifest.json": {
+      "sha256": "9b87d097296a130f8bd0041dffccac722fbdf44fc2aa2d67a3f6e7e0f47482ee"
+    },
+    "quality_calibration.json": {
+      "sha256": "a54edf493785ae9d937bfb8fe00b28e4f876241fd4e0451cf2242abdcbef2e12"
+    },
+    "00_README.md": {
+      "sha256": "ccd69e4b8de47e09b397d6dba7363aeb13a3e79edc4b9c4a1b45ed6526a6e1b6",
+      "lines": 314
+    },
+    "01_power_and_energy_budget.md": {
+      "sha256": "eebd14796077c4d503aba7d055ce5ddd24637eb7df94891d673dacf0b64ef086",
+      "lines": 563
+    },
+    "02_aerodynamics_and_confined_flight.md": {
+      "sha256": "f4e7d31f2222e2eb2b5f6a6e408f5b52e4ad34bae340c043fd4d9045b022e798",
+      "lines": 690
+    },
+    "03_control_and_reobservation_loop_design.md": {
+      "sha256": "1237ef9f28ce3ad21667fe2b16211ba1996e8f490b243d69359848348f5eba19",
+      "lines": 847
+    },
+    "04_electrical_architecture_and_schematics.md": {
+      "sha256": "9a1e02fb8a606759c9a491023ef5140ef9cdad0b66640be24e405326728b5529",
+      "lines": 1092
+    },
+    "05_cyber_physical_integration.md": {
+      "sha256": "6d46c9e5741cd1e4acec622528d011ff667650dc075e1562410318adf9e18b6c",
+      "lines": 841
+    }
+  },
+  "row_counts": {
+    "derivation_rows": 37,
+    "derivation_rows_passed": 37,
+    "ledger_self_checks_audited": 51,
+    "parameter_citations_checked": 155,
+    "distinct_cited_lines": 68,
+    "inline_citation_refs_checked": 370,
+    "problems": 0
+  }
+}

@@ -1,0 +1,173 @@
+﻿#QRECAP_BEGIN
+#camera_begin=0
+#still_format=0
+#crop=227
+#exp_nominal=300
+#exp_degraded=4
+#PILOT_BEGIN
+PILOT i=0 attempt=0 phase=nominal exp=300 V=3f496fc1c28b7e5f C=3ef99e22c8cdff8d K=0000000000000000 Q=3f72d5e61648d18b chk=5DC98F9B us_capture=364404 us_score=250942 ms=16322 accept=0
+PILOT i=1 attempt=0 phase=nominal exp=300 V=3f5a63f238b7bd0f C=3f021d365cb0ddfb K=0000000000000000 Q=3f7af758756d9de2 chk=51ADD12D us_capture=134915 us_score=271742 ms=16738 accept=0
+PILOT i=2 attempt=0 phase=nominal exp=300 V=3fa508ead1104180 C=3f279d9204e00342 K=0000000000000000 Q=3fa134d868e95271 chk=5CD16C42 us_capture=179990 us_score=271358 ms=17199 accept=0
+PILOT i=3 attempt=0 phase=nominal exp=300 V=40057f09e6c09294 C=3f5c0b037b9188a5 K=0000000000000000 Q=3fd25a5ffdd95eb9 chk=7DE89662 us_capture=180355 us_score=267073 ms=17656 accept=0
+PILOT i=4 attempt=0 phase=nominal exp=300 V=4006059d0d25c918 C=3f5c66235aef9b1c K=0000000000000000 Q=3fd294525503dad3 chk=122DECF9 us_capture=184658 us_score=287653 ms=18137 accept=0
+PILOT i=5 attempt=0 phase=nominal exp=300 V=40060090dd6bdcbf C=3f5c90ee90406c20 K=0000000000000000 Q=3fd29c368231b220 chk=35934C32 us_capture=164029 us_score=287764 ms=18598 accept=0
+PILOT i=6 attempt=0 phase=nominal exp=300 V=4005bffb3b0bab86 C=3f5ca4d67a0576c0 K=0000000000000000 Q=3fd28e3c63e425f2 chk=B613194E us_capture=163968 us_score=267207 ms=19039 accept=0
+PILOT i=7 attempt=0 phase=nominal exp=300 V=4005eae7ccf5ecb4 C=3f5cb71de2851cde K=0000000000000000 Q=3fd29e5d7f5eab56 chk=D294994D us_capture=184506 us_score=287653 ms=19521 accept=0
+PILOT i=8 attempt=0 phase=nominal exp=300 V=40065cbbeb74b3ad C=3f5d08172e6edc7d K=0000000000000000 Q=3fd2cfef7de9221c chk=8A29DE5 us_capture=164078 us_score=288172 ms=19982 accept=0
+PILOT i=9 attempt=0 phase=nominal exp=300 V=4006a464c5b2e4fb C=3f5d2a72ec04372b K=0000000000000000 Q=3fd2eb63332883f3 chk=9CB72539 us_capture=163480 us_score=288416 ms=20444 accept=0
+PILOT i=10 attempt=0 phase=nominal exp=300 V=400684b7966c1aa2 C=3f5cc41d823717cd K=0000000000000000 Q=3fd2cc5c19561d28 chk=6657FD97 us_capture=163285 us_score=288325 ms=20905 accept=0
+PILOT i=11 attempt=0 phase=nominal exp=300 V=40065b6c25626a69 C=3f5d06530d4a9ab3 K=0000000000000000 Q=3fd2cf2fab43ab0a chk=262AC8D6 us_capture=163358 us_score=287928 ms=21365 accept=0
+PILOT i=12 attempt=0 phase=nominal exp=300 V=400670ce0749bb71 C=3f5d02a1f50afdbe K=0000000000000000 Q=3fd2d460668836af chk=367E6C59 us_capture=163804 us_score=287989 ms=21826 accept=0
+PILOT i=13 attempt=0 phase=nominal exp=300 V=40063ce5ca9680e8 C=3f5d1b103802e61a K=0000000000000000 Q=3fd2cb1413ee889d chk=350CAC78 us_capture=163693 us_score=287989 ms=22287 accept=0
+PILOT i=14 attempt=0 phase=nominal exp=300 V=4006bae38941f963 C=3f5d2ee5c460986d K=0000000000000000 Q=3fd2f29ba1a1be1f chk=CF0255B6 us_capture=163694 us_score=288160 ms=22749 accept=0
+PILOT i=15 attempt=0 phase=nominal exp=300 V=4006b8d23a143efc C=3f5d6227ed91baf5 K=0000000000000000 Q=3fd2fd19a901e57f chk=F7515AA2 us_capture=163571 us_score=288203 ms=23210 accept=0
+PILOT i=16 attempt=0 phase=nominal exp=300 V=400674dbd6f7f0f4 C=3f5d01c612411105 K=0000000000000000 Q=3fd2d55304243069 chk=C867020A us_capture=163510 us_score=287977 ms=23671 accept=0
+PILOT i=17 attempt=0 phase=nominal exp=300 V=4006b9bc50b12ad1 C=3f5d7f4a3d41b656 K=0000000000000000 Q=3fd3039f7e6ec46e chk=9AB22C07 us_capture=163754 us_score=288661 ms=24133 accept=0
+PILOT i=18 attempt=0 phase=nominal exp=300 V=400666789745a8fb C=3f5d9b3f3e650140 K=0000000000000000 Q=3fd2f2429b68cfec chk=7B2419C1 us_capture=162992 us_score=288038 ms=24593 accept=0
+PILOT i=19 attempt=0 phase=nominal exp=300 V=400661a99298cd16 C=3f5d74c7c31e4b73 K=0000000000000000 Q=3fd2e8afde59ffc4 chk=A3F4F00E us_capture=163693 us_score=288264 ms=25054 accept=0
+PILOT i=0 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=157486 us_score=212215 ms=25835 accept=0
+PILOT i=1 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173641 us_score=212184 ms=26230 accept=0
+PILOT i=2 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212234 ms=26625 accept=0
+PILOT i=3 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212216 ms=27020 accept=0
+PILOT i=4 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173641 us_score=212215 ms=27415 accept=0
+PILOT i=5 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173660 us_score=212184 ms=27811 accept=0
+PILOT i=6 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212215 ms=28206 accept=0
+PILOT i=7 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212234 ms=28601 accept=0
+PILOT i=8 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173641 us_score=212215 ms=28996 accept=0
+PILOT i=9 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212185 ms=29392 accept=0
+PILOT i=10 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173660 us_score=212185 ms=29787 accept=0
+PILOT i=11 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212215 ms=30182 accept=0
+PILOT i=12 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212234 ms=30577 accept=0
+PILOT i=13 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212185 ms=30972 accept=0
+PILOT i=14 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173641 us_score=212184 ms=31368 accept=0
+PILOT i=15 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173661 us_score=212215 ms=31763 accept=0
+PILOT i=16 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212215 ms=32158 accept=0
+PILOT i=17 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173612 us_score=212204 ms=32553 accept=0
+PILOT i=18 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173641 us_score=212184 ms=32949 accept=0
+PILOT i=19 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=173642 us_score=212215 ms=33344 accept=0
+#PILOT_END
+#TRIALS_BEGIN
+#threshold=thr=3fef5c28f5c28f5c
+#max_retry=2
+TRIAL i=0 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=166867 us_score=212185 ms=34134 accept=0
+TRIAL i=0 attempt=1 phase=recapture exp=300 V=40010c50d82b8fe2 C=3f5a5b05b9df8f17 K=0000000000000000 Q=3fd0a3eb3e1fae46 chk=ED9E4FBA us_capture=167691 us_score=283381 ms=34996 accept=0
+TRIAL i=0 attempt=2 phase=recapture exp=300 V=400151f2b93c0ccb C=3f5a45e843ba664a K=0000000000000000 Q=3fd0b5fba668ec4e chk=E4C87924 us_capture=162369 us_score=283564 ms=35852 accept=0
+OUTCOME t=0 result=escalated attempts=2 recovery_ms=2105
+TRIAL i=1 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=161588 us_score=212234 ms=36637 accept=0
+TRIAL i=1 attempt=1 phase=recapture exp=300 V=4000e895d695c4e2 C=3f59e2bb906f0afe K=0000000000000000 Q=3fd07edd0a758259 chk=4087042 us_capture=167661 us_score=283564 ms=37499 accept=0
+TRIAL i=1 attempt=2 phase=recapture exp=300 V=40006adf89999ce5 C=3f5a5a1ea48157a7 K=0000000000000000 Q=3fd06e8b0489d640 chk=F2B65D85 us_capture=162137 us_score=282862 ms=38355 accept=0
+OUTCOME t=1 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=2 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162259 us_score=212185 ms=39140 accept=0
+TRIAL i=2 attempt=1 phase=recapture exp=300 V=400071e84251e112 C=3f59b73abc61c710 K=0000000000000000 Q=3fd04ebc89ee450f chk=45BF4AB0 us_capture=167691 us_score=283136 ms=40002 accept=0
+TRIAL i=2 attempt=2 phase=recapture exp=300 V=400014c94d6c03c4 C=3f594b63d02337b3 K=0000000000000000 Q=3fd018f997d1c0f9 chk=A4244014 us_capture=162614 us_score=282526 ms=40858 accept=0
+OUTCOME t=2 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=3 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162625 us_score=212234 ms=41644 accept=0
+TRIAL i=3 attempt=1 phase=recapture exp=300 V=400063adf24b72e0 C=3f5aed463a2f9b4a K=0000000000000000 Q=3fd08a7d9d9ef8df chk=9D237671 us_capture=167691 us_score=283198 ms=42505 accept=0
+TRIAL i=3 attempt=2 phase=recapture exp=300 V=3ffedf889b57152a C=3f5a7ae6ec5515a7 K=0000000000000000 Q=3fd01fb4cc9c71b9 chk=ED26752F us_capture=162503 us_score=282587 ms=43361 accept=0
+OUTCOME t=3 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=4 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162503 us_score=212185 ms=44147 accept=0
+TRIAL i=4 attempt=1 phase=recapture exp=300 V=40002b998da726b1 C=3f5a9cb83a7d09f8 K=0000000000000000 Q=3fd0670df86d33f9 chk=C12C9C92 us_capture=167691 us_score=282557 ms=45008 accept=0
+TRIAL i=4 attempt=2 phase=recapture exp=300 V=3fffb678eef57418 C=3f5a519b4b75c784 K=0000000000000000 Q=3fd03c50e07c3eb7 chk=A002C3D8 us_capture=163193 us_score=282618 ms=45864 accept=0
+OUTCOME t=4 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=5 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162503 us_score=212234 ms=46650 accept=0
+TRIAL i=5 attempt=1 phase=recapture exp=300 V=3fff68043f111469 C=3f5a750837358388 K=0000000000000000 Q=3fd03621d1782a4f chk=A7A507EB us_capture=167691 us_score=282770 ms=47511 accept=0
+TRIAL i=5 attempt=2 phase=recapture exp=300 V=3fff6f916d4c0a9b C=3f5a622cf52f1671 K=0000000000000000 Q=3fd03393285f6585 chk=11102C1E us_capture=162931 us_score=282374 ms=48367 accept=0
+OUTCOME t=5 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=6 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162717 us_score=212185 ms=49153 accept=0
+TRIAL i=6 attempt=1 phase=recapture exp=300 V=3ffe6d4ebfbce93e C=3f59f1a9dd69d990 K=0000000000000000 Q=3fcfdfa147621860 chk=98FA1BA1 us_capture=167691 us_score=261256 ms=49992 accept=0
+TRIAL i=6 attempt=2 phase=recapture exp=300 V=3ffe62196ad0c9ff C=3f5a3872882b26b6 K=0000000000000000 Q=3fcff895dad0274a chk=71D2389 us_capture=184494 us_score=282251 ms=50870 accept=0
+OUTCOME t=6 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=7 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=162900 us_score=212234 ms=51656 accept=0
+TRIAL i=7 attempt=1 phase=recapture exp=300 V=3ffde87b1a100d72 C=3f59d956a5c8977c K=0000000000000000 Q=3fcfa7110b4ed012 chk=1BBE9469 us_capture=167691 us_score=282099 ms=52516 accept=0
+TRIAL i=7 attempt=2 phase=recapture exp=300 V=3ffcb8469fe54fc4 C=3f593d47230a05e5 K=0000000000000000 Q=3fcefaf396b9c1d9 chk=4172F2F us_capture=163602 us_score=281580 ms=53372 accept=0
+OUTCOME t=7 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=8 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163541 us_score=212215 ms=54159 accept=0
+TRIAL i=8 attempt=1 phase=recapture exp=300 V=3ffce15ef9769d46 C=3f59daa48bf591cb K=0000000000000000 Q=3fcf49b09f119503 chk=B37767A us_capture=167691 us_score=281244 ms=55019 accept=0
+TRIAL i=8 attempt=2 phase=recapture exp=300 V=3ffcf0caed153779 C=3f59a03509e73746 K=0000000000000000 Q=3fcf3798be48df8a chk=FC6EF449 us_capture=164506 us_score=281275 ms=55875 accept=0
+OUTCOME t=8 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=9 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163845 us_score=212234 ms=56662 accept=0
+TRIAL i=9 attempt=1 phase=recapture exp=300 V=3ffcd492f30a4c6f C=3f59b7d07d1b05cd K=0000000000000000 Q=3fcf36fffff25769 chk=43399507 us_capture=167691 us_score=281703 ms=57522 accept=0
+TRIAL i=9 attempt=2 phase=recapture exp=300 V=3ffd76cfc12e9846 C=3f59d228dbe78bc4 K=0000000000000000 Q=3fcf7bd998253008 chk=EFDE5189 us_capture=164029 us_score=281825 ms=58379 accept=0
+OUTCOME t=9 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=10 attempt=0 phase=degraded exp=4 V=3f396fc1c28b7e5f C=3ef21d58ebd99ab7 K=0000000000000000 Q=3f6aa33779f0fe25 chk=EDD003BC us_capture=163296 us_score=250301 ms=59203 accept=0
+TRIAL i=10 attempt=1 phase=recapture exp=300 V=3ffcfccb5c94b258 C=3f59a7bf8502f9dd K=0000000000000000 Q=3fcf3ef8e0ae58ca chk=499EB3AD us_capture=195461 us_score=281825 ms=60091 accept=0
+TRIAL i=10 attempt=2 phase=recapture exp=300 V=3ffc83bbb084882f C=3f596a2e1997285c K=0000000000000000 Q=3fcefa4c9f34099d chk=E07F9A95 us_capture=163925 us_score=281642 ms=60947 accept=0
+OUTCOME t=10 result=escalated attempts=2 recovery_ms=2165
+TRIAL i=11 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163479 us_score=212234 ms=61734 accept=0
+TRIAL i=11 attempt=1 phase=recapture exp=300 V=3ffd3b4628ec96ac C=3f59c46e870bd2f7 K=0000000000000000 Q=3fcf6104e27cdda0 chk=9DD83B88 us_capture=167660 us_score=281447 ms=62594 accept=0
+TRIAL i=11 attempt=2 phase=recapture exp=300 V=3ffcebb48d782e9c C=3f5962fa9dee1a6c K=0000000000000000 Q=3fcf1cd518ac47d3 chk=F1482056 us_capture=164242 us_score=281367 ms=63450 accept=0
+OUTCOME t=11 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=12 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163724 us_score=212185 ms=64237 accept=0
+TRIAL i=12 attempt=1 phase=recapture exp=300 V=3ffd93aa85dc9cb9 C=3f59726e9df58f72 K=0000000000000000 Q=3fcf5ef7cf51e876 chk=F73F6CC2 us_capture=167691 us_score=281916 ms=65098 accept=0
+TRIAL i=12 attempt=2 phase=recapture exp=300 V=3ffdaf7cc1c96711 C=3f59a892346cdcf7 K=0000000000000000 Q=3fcf7f016a6cf36e chk=5ACB0BBF us_capture=163834 us_score=281916 ms=65954 accept=0
+OUTCOME t=12 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=13 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163205 us_score=212234 ms=66740 accept=0
+TRIAL i=13 attempt=1 phase=recapture exp=300 V=3ffd10d3a78e7142 C=3f5979b409a968a9 K=0000000000000000 Q=3fcf3368e8dd6e39 chk=ABE5785F us_capture=167691 us_score=281691 ms=67600 accept=0
+TRIAL i=13 attempt=2 phase=recapture exp=300 V=3ffe62f95905e092 C=3f59ed0bda6c5ab1 K=0000000000000000 Q=3fcfda2131c3de1a chk=719CBAD1 us_capture=164029 us_score=261378 ms=68436 accept=0
+OUTCOME t=13 result=escalated attempts=2 recovery_ms=2079
+TRIAL i=14 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=183712 us_score=212185 ms=69244 accept=0
+TRIAL i=14 attempt=1 phase=recapture exp=300 V=3ffd76bb664285ef C=3f5969b7a66b8684 K=0000000000000000 Q=3fcf5125a30f6fae chk=56D67F9C us_capture=167691 us_score=281947 ms=70104 accept=0
+TRIAL i=14 attempt=2 phase=recapture exp=300 V=3ffd5ca8d0c38bed C=3f599829a248b1d1 K=0000000000000000 Q=3fcf5ae903284f24 chk=E2BA0B52 us_capture=163803 us_score=281458 ms=70960 accept=0
+OUTCOME t=14 result=escalated attempts=2 recovery_ms=2120
+TRIAL i=15 attempt=0 phase=degraded exp=4 V=3f396fc1c28b7e5f C=3ef21d58ebd99aea K=0000000000000000 Q=3f6aa33779f0fe3e chk=5C67FF9E us_capture=163662 us_score=250331 ms=71785 accept=0
+TRIAL i=15 attempt=1 phase=recapture exp=300 V=3ffcc3b8d6e08334 C=3f594f926d25dd32 K=0000000000000000 Q=3fcf068c068ef832 chk=72DF1112 us_capture=195400 us_score=281813 ms=72673 accept=0
+TRIAL i=15 attempt=2 phase=recapture exp=300 V=3ffd16b57bec8a8f C=3f5976b050be79e2 K=0000000000000000 Q=3fcf3448659b767e chk=9687045 us_capture=163937 us_score=281306 ms=73528 accept=0
+OUTCOME t=15 result=escalated attempts=2 recovery_ms=2165
+TRIAL i=16 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163846 us_score=212215 ms=74316 accept=0
+TRIAL i=16 attempt=1 phase=recapture exp=300 V=3ffcccf159ea3c1d C=3f58fc8dead6e700 K=0000000000000000 Q=3fcee7c7b727f97d chk=E5D65E0 us_capture=167691 us_score=281703 ms=75176 accept=0
+TRIAL i=16 attempt=2 phase=recapture exp=300 V=3ffd2d5d0c12dfb6 C=3f57f00fe980193a K=0000000000000000 Q=3fce9959574181e8 chk=97328453 us_capture=163998 us_score=281794 ms=76032 accept=0
+OUTCOME t=16 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=17 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163346 us_score=212215 ms=76819 accept=0
+TRIAL i=17 attempt=1 phase=recapture exp=300 V=3ffc81aaadc48917 C=3f590d7fcf7d3bb3 K=0000000000000000 Q=3fced3b7eb67ec39 chk=671339AA us_capture=167691 us_score=281538 ms=77678 accept=0
+TRIAL i=17 attempt=2 phase=recapture exp=300 V=3ffd9b9d39cc3ce7 C=3f5919a9a7e22c4f K=0000000000000000 Q=3fcf3d1e7f00943e chk=3D5C27DC us_capture=164212 us_score=281508 ms=78535 accept=0
+OUTCOME t=17 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=18 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163602 us_score=212215 ms=79322 accept=0
+TRIAL i=18 attempt=1 phase=recapture exp=300 V=3ffcfb71b96b7b50 C=3f592e6950d470bc K=0000000000000000 Q=3fcf0cec9738d48a chk=E0D22675 us_capture=167691 us_score=281366 ms=80181 accept=0
+TRIAL i=18 attempt=2 phase=recapture exp=300 V=3ffc53901e93ed44 C=3f58eb35080c995c K=0000000000000000 Q=3fceb500f168c68d chk=59929678 us_capture=164365 us_score=281611 ms=81038 accept=0
+OUTCOME t=18 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=19 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163560 us_score=212215 ms=81825 accept=0
+TRIAL i=19 attempt=1 phase=recapture exp=300 V=3ffceb3a70fe27c1 C=3f58edce98f8b561 K=0000000000000000 Q=3fceec814b706944 chk=2A3D5A0 us_capture=167661 us_score=281203 ms=82684 accept=0
+TRIAL i=19 attempt=2 phase=recapture exp=300 V=3ffc7b8badbe2074 C=3f58ab38d5e089eb K=0000000000000000 Q=3fcea9016523f5a7 chk=7BAE37A9 us_capture=164517 us_score=281660 ms=83541 accept=0
+OUTCOME t=19 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=20 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163449 us_score=212185 ms=84328 accept=0
+TRIAL i=20 attempt=1 phase=recapture exp=300 V=3ff6d49a78f7d119 C=3f5759af9d194c52 K=0000000000000000 Q=3fcbf6d1333093ba chk=349DA3B3 us_capture=167691 us_score=279779 ms=85186 accept=0
+TRIAL i=20 attempt=2 phase=recapture exp=300 V=3ff75654896ee703 C=3f575050eff78b15 K=0000000000000000 Q=3fcc27a03cc8a014 chk=105E8936 us_capture=165952 us_score=279383 ms=86042 accept=0
+OUTCOME t=20 result=escalated attempts=2 recovery_ms=2097
+TRIAL i=21 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=165757 us_score=212215 ms=86831 accept=0
+TRIAL i=21 attempt=1 phase=recapture exp=300 V=3ff70b87b8746265 C=3f57782b997e1bdd K=0000000000000000 Q=3fcc195c15277129 chk=5D28BA20 us_capture=167661 us_score=279280 ms=87689 accept=0
+TRIAL i=21 attempt=2 phase=recapture exp=300 V=3ff747dcfc0f05fa C=3f574dac04817e6d K=0000000000000000 Q=3fcc20bd5ba7ba96 chk=583861D4 us_capture=166440 us_score=279829 ms=88546 accept=0
+OUTCOME t=21 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=22 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=165281 us_score=212185 ms=89334 accept=0
+TRIAL i=22 attempt=1 phase=recapture exp=300 V=3ff7a4635baa68cd C=3f57b85deaa5bbfc K=0000000000000000 Q=3fcc70b4addb5eda chk=3C383249 us_capture=167691 us_score=279596 ms=90192 accept=0
+TRIAL i=22 attempt=2 phase=recapture exp=300 V=3ff7a9141aae823a C=3f5752fba8ff6405 K=0000000000000000 Q=3fcc49d41b2d2d38 chk=D5829A79 us_capture=166135 us_score=279932 ms=91049 accept=0
+OUTCOME t=22 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=23 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=165238 us_score=212215 ms=91837 accept=0
+TRIAL i=23 attempt=1 phase=recapture exp=300 V=3ff6f508e70b97fd C=3f575504bd4ef3a4 K=0000000000000000 Q=3fcc022ab9628ac8 chk=16AF1AEA us_capture=167691 us_score=279371 ms=92695 accept=0
+TRIAL i=23 attempt=2 phase=recapture exp=300 V=3ffc2add42d4a89e C=3f588be2d877136a K=0000000000000000 Q=3fce7efe19cd8c24 chk=A9E58631 us_capture=166349 us_score=281904 ms=93554 accept=0
+OUTCOME t=23 result=escalated attempts=2 recovery_ms=2101
+TRIAL i=24 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163236 us_score=212184 ms=94340 accept=0
+TRIAL i=24 attempt=1 phase=recapture exp=300 V=3ffac53df0222af0 C=3f583002c1841370 K=0000000000000000 Q=3fcdd624bbe86dc0 chk=17F6AC84 us_capture=167691 us_score=281031 ms=95200 accept=0
+TRIAL i=24 attempt=2 phase=recapture exp=300 V=3ffb12aa376b5268 C=3f57fc4e246d4358 K=0000000000000000 Q=3fcddd663f06f8c4 chk=4BEEAFCF us_capture=164700 us_score=281001 ms=96056 accept=0
+OUTCOME t=24 result=escalated attempts=2 recovery_ms=2098
+TRIAL i=25 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=164170 us_score=212216 ms=96843 accept=0
+TRIAL i=25 attempt=1 phase=recapture exp=300 V=3ffa7d10edd2087c C=3f581fc4133eae16 K=0000000000000000 Q=3fcdb492a7b263ba chk=BE88FBF4 us_capture=167691 us_score=280897 ms=97703 accept=0
+TRIAL i=25 attempt=2 phase=recapture exp=300 V=3ffb2f472596af28 C=3f580dd9e5892f51 K=0000000000000000 Q=3fcdef31078fd49a chk=9AB5783 us_capture=164792 us_score=281050 ms=98559 accept=0
+OUTCOME t=25 result=escalated attempts=2 recovery_ms=2099
+TRIAL i=26 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=164089 us_score=212184 ms=99347 accept=0
+TRIAL i=26 attempt=1 phase=recapture exp=300 V=3ffb49fd53c1bd75 C=3f58048ee437a59c K=0000000000000000 Q=3fcdf51f28383a8f chk=ECE7DF62 us_capture=167691 us_score=260463 ms=100185 accept=0
+TRIAL i=26 attempt=2 phase=recapture exp=300 V=3ffbf084f9c060bc C=3f581b27e7ab1414 K=0000000000000000 Q=3fce3b0a2e1e075a chk=F84E302 us_capture=185238 us_score=281245 ms=101062 accept=0
+OUTCOME t=26 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=27 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=163926 us_score=212216 ms=101850 accept=0
+TRIAL i=27 attempt=1 phase=recapture exp=300 V=3ffacbae4babb7d0 C=3f57f219cdeb8f92 K=0000000000000000 Q=3fcdbefc388b0428 chk=62A75A78 us_capture=167660 us_score=281294 ms=102709 accept=0
+TRIAL i=27 attempt=2 phase=recapture exp=300 V=3ffb43de67582e3c C=3f580c0493a9cc4b K=0000000000000000 Q=3fcdf5fb0a6b2ca1 chk=AA4FDB98 us_capture=164425 us_score=281111 ms=103565 accept=0
+OUTCOME t=27 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=28 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=164059 us_score=212215 ms=104353 accept=0
+TRIAL i=28 attempt=1 phase=recapture exp=300 V=3ffb3cf38a3bc9b4 C=3f5818c76c605d98 K=0000000000000000 Q=3fcdf8bd8c29ac04 chk=EEE97D4F us_capture=167691 us_score=281184 ms=105212 accept=0
+TRIAL i=28 attempt=2 phase=recapture exp=300 V=3ffa98e329becfdd C=3f57edb51e42f730 K=0000000000000000 Q=3fcdaa5401441448 chk=A18ACB7A us_capture=164486 us_score=280848 ms=106068 accept=0
+OUTCOME t=28 result=escalated attempts=2 recovery_ms=2100
+TRIAL i=29 attempt=0 phase=degraded exp=4 V=0000000000000000 C=0000000000000000 K=0000000000000000 Q=3eb0c6f7a0b5ed91 chk=9F8B62F us_capture=164261 us_score=212216 ms=106856 accept=0
+TRIAL i=29 attempt=1 phase=recapture exp=300 V=3ff9cf8a8ffbbaf3 C=3f5792dc51968090 K=0000000000000000 Q=3fcd395dd5c4fa29 chk=E1FBDDCE us_capture=167690 us_score=280592 ms=107715 accept=0
+TRIAL i=29 attempt=2 phase=recapture exp=300 V=3ff9be87cf299fb3 C=3f576b336f26852a K=0000000000000000 Q=3fcd2287c6a21fd3 chk=3017D2CD us_capture=165127 us_score=280592 ms=108571 accept=0
+OUTCOME t=29 result=escalated attempts=2 recovery_ms=2099
+#TRIALS_END
+#QRECAP_END

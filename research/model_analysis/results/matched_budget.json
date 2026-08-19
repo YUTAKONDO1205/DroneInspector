@@ -1,0 +1,247 @@
+{
+ "input": "C:\\Users\\PC_User\\IEEE_ISR_SIAS_2026_Research_Package\\_analysis_and_design\\results\\joint_table.csv",
+ "q_min": 0.98,
+ "tau": {
+  "0.3": 0.298584,
+  "0.5": 0.498244
+ },
+ "what_this_adds": "joint_policy.py:44 hardcodes miss at delta=0.50, so joint_policy.json and risk_coverage.csv cover delta=0.50 only. This file adds the delta=0.30 counterparts, the gate-vs-margin paired test, and the matched clean-budget comparison, none of which existed in the package.",
+ "by_delta": {
+  "0.30": {
+   "mcnemar": {
+    "n_miss": 88,
+    "gate_caught": 82,
+    "margin_caught": 81,
+    "union_caught": 87,
+    "both_caught": 76,
+    "gate_only": 6,
+    "margin_only": 5,
+    "discordant": 11,
+    "exact_mcnemar_p_two_sided": 1.0,
+    "note": "対応のある同一 miss 集合上の比較. 有意差なしは同等性の証明ではない."
+   },
+   "matched_budget": {
+    "budget_clean_rejections": 117,
+    "n_miss": 88,
+    "posthoc_or": {
+     "clean_cost": 117,
+     "caught": 87
+    },
+    "best_single_gate_at_budget": {
+     "threshold": 0.980877,
+     "clean_cost": 62,
+     "caught": 83
+    },
+    "best_single_margin_at_budget": {
+     "threshold": 0.299239,
+     "clean_cost": 108,
+     "caught": 85
+    },
+    "best_single_at_budget": 85,
+    "or_uplift_over_best_single_at_matched_budget": 2,
+    "or_uplift_over_gate_at_its_own_budget": 5,
+    "note": "本文が報告している上積みは gate をその素の予算 (clean 62) で評価したもの. 予算を OR と同じにすると上積みは大きく縮む."
+   },
+   "cluster_bootstrap": {
+    "delta": 0.3,
+    "q_min": 0.98,
+    "n_boot": 5000,
+    "seed": 20260807,
+    "gate_miss_capture_pct_ci": [
+     86.13792629262926,
+     98.66666666666667
+    ],
+    "class_gap_pt_ci": [
+     23.067488698534955,
+     27.54412789786968
+    ],
+    "gate_minus_margin_capture_pt_ci": [
+     -7.575757575757578,
+     8.510638297872333
+    ],
+    "note": "patch を cluster とした bootstrap. 9,000 観測は 1,000 patch x 9 条件であり 独立標本ではない. gate_minus_margin の CI が 0 を跨ぐことは同等性の証明ではない."
+   },
+   "repeated_measures": {
+    "delta": 0.3,
+    "n_degraded_positive_obs": 4000,
+    "n_unique_patches": 500,
+    "n_miss_obs": 88,
+    "n_miss_unique_patches": 50,
+    "max_conditions_one_patch_misses": 7
+   },
+   "per_condition_capture": {
+    "gauss_blur_k15": {
+     "n_miss": 8,
+     "gate_caught": 8,
+     "margin_caught": 7,
+     "union_caught": 8
+    },
+    "gauss_blur_k5": {
+     "n_miss": 1,
+     "gate_caught": 1,
+     "margin_caught": 1,
+     "union_caught": 1
+    },
+    "gauss_blur_k9": {
+     "n_miss": 3,
+     "gate_caught": 3,
+     "margin_caught": 3,
+     "union_caught": 3
+    },
+    "lowcontrast_0.30": {
+     "n_miss": 34,
+     "gate_caught": 29,
+     "margin_caught": 31,
+     "union_caught": 33
+    },
+    "motion_blur_15": {
+     "n_miss": 7,
+     "gate_caught": 7,
+     "margin_caught": 6,
+     "union_caught": 7
+    },
+    "motion_blur_25": {
+     "n_miss": 24,
+     "gate_caught": 24,
+     "margin_caught": 22,
+     "union_caught": 24
+    },
+    "overexpose_2.2": {
+     "n_miss": 5,
+     "gate_caught": 5,
+     "margin_caught": 5,
+     "union_caught": 5
+    },
+    "underexpose_0.35": {
+     "n_miss": 6,
+     "gate_caught": 5,
+     "margin_caught": 6,
+     "union_caught": 6
+    },
+    "_class_rejection_pct": {
+     "degraded_positive": 71.6,
+     "degraded_negative": 96.925,
+     "gap_pt": 25.324999999999996
+    }
+   }
+  },
+  "0.50": {
+   "mcnemar": {
+    "n_miss": 125,
+    "gate_caught": 116,
+    "margin_caught": 117,
+    "union_caught": 124,
+    "both_caught": 109,
+    "gate_only": 7,
+    "margin_only": 8,
+    "discordant": 15,
+    "exact_mcnemar_p_two_sided": 1.0,
+    "note": "対応のある同一 miss 集合上の比較. 有意差なしは同等性の証明ではない."
+   },
+   "matched_budget": {
+    "budget_clean_rejections": 117,
+    "n_miss": 125,
+    "posthoc_or": {
+     "clean_cost": 117,
+     "caught": 124
+    },
+    "best_single_gate_at_budget": {
+     "threshold": 0.980877,
+     "clean_cost": 62,
+     "caught": 117
+    },
+    "best_single_margin_at_budget": {
+     "threshold": 0.499138,
+     "clean_cost": 113,
+     "caught": 121
+    },
+    "best_single_at_budget": 121,
+    "or_uplift_over_best_single_at_matched_budget": 3,
+    "or_uplift_over_gate_at_its_own_budget": 8,
+    "note": "本文が報告している上積みは gate をその素の予算 (clean 62) で評価したもの. 予算を OR と同じにすると上積みは大きく縮む."
+   },
+   "cluster_bootstrap": {
+    "delta": 0.5,
+    "q_min": 0.98,
+    "n_boot": 5000,
+    "seed": 20260807,
+    "gate_miss_capture_pct_ci": [
+     87.09607897664071,
+     97.2972972972973
+    ],
+    "class_gap_pt_ci": [
+     23.067488698534955,
+     27.54412789786968
+    ],
+    "gate_minus_margin_capture_pt_ci": [
+     -7.89473684210526,
+     5.343511450381669
+    ],
+    "note": "patch を cluster とした bootstrap. 9,000 観測は 1,000 patch x 9 条件であり 独立標本ではない. gate_minus_margin の CI が 0 を跨ぐことは同等性の証明ではない."
+   },
+   "repeated_measures": {
+    "delta": 0.5,
+    "n_degraded_positive_obs": 4000,
+    "n_unique_patches": 500,
+    "n_miss_obs": 125,
+    "n_miss_unique_patches": 70,
+    "max_conditions_one_patch_misses": 7
+   },
+   "per_condition_capture": {
+    "gauss_blur_k15": {
+     "n_miss": 13,
+     "gate_caught": 13,
+     "margin_caught": 12,
+     "union_caught": 13
+    },
+    "gauss_blur_k5": {
+     "n_miss": 2,
+     "gate_caught": 2,
+     "margin_caught": 2,
+     "union_caught": 2
+    },
+    "gauss_blur_k9": {
+     "n_miss": 6,
+     "gate_caught": 6,
+     "margin_caught": 6,
+     "union_caught": 6
+    },
+    "lowcontrast_0.30": {
+     "n_miss": 52,
+     "gate_caught": 44,
+     "margin_caught": 48,
+     "union_caught": 51
+    },
+    "motion_blur_15": {
+     "n_miss": 7,
+     "gate_caught": 7,
+     "margin_caught": 6,
+     "union_caught": 7
+    },
+    "motion_blur_25": {
+     "n_miss": 31,
+     "gate_caught": 31,
+     "margin_caught": 29,
+     "union_caught": 31
+    },
+    "overexpose_2.2": {
+     "n_miss": 6,
+     "gate_caught": 6,
+     "margin_caught": 6,
+     "union_caught": 6
+    },
+    "underexpose_0.35": {
+     "n_miss": 8,
+     "gate_caught": 7,
+     "margin_caught": 8,
+     "union_caught": 8
+    },
+    "_class_rejection_pct": {
+     "degraded_positive": 71.6,
+     "degraded_negative": 96.925,
+     "gap_pt": 25.324999999999996
+    }
+   }
+  }
+ }
+}

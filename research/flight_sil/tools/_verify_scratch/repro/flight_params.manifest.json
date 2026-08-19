@@ -1,0 +1,85 @@
+{
+  "schema": "flight_params_manifest/v1",
+  "generated_utc": "2026-08-10T04:47:24Z",
+  "generator": "_flight_sil/tools/extract_flight_params.py",
+  "python": "3.12.7",
+  "numpy": "2.5.1",
+  "seeds": {
+    "python_random": 0,
+    "numpy": 0
+  },
+  "deterministic": "no stochastic step; output is a pure function of the input files",
+  "inputs": {
+    "00_README.md": {
+      "path": "_supplementary/drone_deployment/00_README.md",
+      "sha256": "ccd69e4b8de47e09b397d6dba7363aeb13a3e79edc4b9c4a1b45ed6526a6e1b6",
+      "bytes": 24125,
+      "lines": 314
+    },
+    "01_power_and_energy_budget.md": {
+      "path": "_supplementary/drone_deployment/01_power_and_energy_budget.md",
+      "sha256": "eebd14796077c4d503aba7d055ce5ddd24637eb7df94891d673dacf0b64ef086",
+      "bytes": 34749,
+      "lines": 563
+    },
+    "02_aerodynamics_and_confined_flight.md": {
+      "path": "_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md",
+      "sha256": "f4e7d31f2222e2eb2b5f6a6e408f5b52e4ad34bae340c043fd4d9045b022e798",
+      "bytes": 49021,
+      "lines": 690
+    },
+    "03_control_and_reobservation_loop_design.md": {
+      "path": "_supplementary/drone_deployment/03_control_and_reobservation_loop_design.md",
+      "sha256": "1237ef9f28ce3ad21667fe2b16211ba1996e8f490b243d69359848348f5eba19",
+      "bytes": 51721,
+      "lines": 847
+    },
+    "04_electrical_architecture_and_schematics.md": {
+      "path": "_supplementary/drone_deployment/04_electrical_architecture_and_schematics.md",
+      "sha256": "9a1e02fb8a606759c9a491023ef5140ef9cdad0b66640be24e405326728b5529",
+      "bytes": 63063,
+      "lines": 1092
+    },
+    "05_cyber_physical_integration.md": {
+      "path": "_supplementary/drone_deployment/05_cyber_physical_integration.md",
+      "sha256": "6d46c9e5741cd1e4acec622528d011ff667650dc075e1562410318adf9e18b6c",
+      "bytes": 47987,
+      "lines": 841
+    },
+    "quality_calibration.json": {
+      "path": "_analysis_and_design/results/quality_calibration.json",
+      "sha256": "a54edf493785ae9d937bfb8fe00b28e4f876241fd4e0451cf2242abdcbef2e12"
+    },
+    "crack_classifier_best.keras": {
+      "path": "C:/Users/PC_User/crack_v11/models/crack_classifier_best.keras",
+      "sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+      "expected_sha256": "ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c",
+      "asserted": true,
+      "used_by_this_script": false
+    }
+  },
+  "outputs": {
+    "flight_params.json": {
+      "path": "_flight_sil/tools/_verify_scratch/repro/flight_params.json",
+      "sha256": "f5a1175e3802eaa7f901e8286bb1a4cc363013ada73f846cf82a1c056284c55c",
+      "rows": 78
+    }
+  },
+  "row_counts": {
+    "parameters": 78,
+    "conflicts": 10,
+    "conflicts_disclosed_by_study": 8,
+    "conflicts_found_by_extraction": 2,
+    "out_of_enum_tags": 2,
+    "self_checks": 51,
+    "self_checks_passed": 48,
+    "self_checks_expected_to_differ": 3,
+    "line_citations_verified": 114
+  },
+  "tag_histogram": {
+    "ASSUMED": 26,
+    "DATASHEET": 2,
+    "DERIVED": 49,
+    "SIB": 1
+  }
+}

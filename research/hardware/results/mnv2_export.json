@@ -1,0 +1,62 @@
+{
+  "plan_version": 3,
+  "tflite": "mnv2_full_int8_160.tflite",
+  "tflite_sha256": "521aae7441a53ee195b54007b1932c3b89a90d4df39b4da6aebc0938de103903",
+  "n_ops": 68,
+  "n_tensors": 179,
+  "const_bytes": 2259279,
+  "e7_weight_bytes": 2259279,
+  "arena_bytes": 768000,
+  "e7_arena_lower_bound": 768000,
+  "weights_bin_bytes": 2396736,
+  "plan_bin_bytes": 12648,
+  "plan_sha256": "4817dd4e3837821e6f8ec3cfe7bd40a3441df97878e8600ef639024fc77eca64",
+  "weights_sha256": "f97ecc3ac5c37d6de4694c404aed6008befd5edd9d8a32478d58c1d7dc106c52",
+  "max_weight_bytes_per_output_channel": 1280,
+  "logistic": {
+    "method": "256-entry table over the whole int8 domain of the logistic input",
+    "input_scale": 0.16373665630817413,
+    "input_zero_point": -47,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128
+  },
+  "mean_calibration": {
+    "method": "affine map identified from the interpreter, then verified",
+    "N": 25,
+    "K": 31,
+    "M": 97763959,
+    "B": 39174684115,
+    "a": 0.045524891007998856,
+    "b_interval": [
+      17.742070367356803,
+      17.742197302528496
+    ],
+    "b_used": 17.74213383494265,
+    "b_algebraically_exact": 17.67965122559633,
+    "b_offset_vs_exact": 0.06248260934631844,
+    "distinct_sums_observed": 2914,
+    "sum_range": [
+      -3200,
+      3172
+    ],
+    "mismatches_on_observed": 0
+  },
+  "op_histogram": {
+    "CONV_2D": 35,
+    "DEPTHWISE_CONV_2D": 17,
+    "ADD": 10,
+    "MUL": 2,
+    "SUB": 1,
+    "MEAN": 1,
+    "FULLY_CONNECTED": 1,
+    "LOGISTIC": 1
+  },
+  "simulation": {
+    "n_inputs": 4,
+    "inputs": "int8 extremes (-128, 127) plus PRNG-uniform, seed 20260810",
+    "ops_with_deviation": {},
+    "max_abs_deviation_any_op": 0,
+    "logistic_entries_exercised": 3,
+    "bitexact_vs_tflite": true
+  }
+}

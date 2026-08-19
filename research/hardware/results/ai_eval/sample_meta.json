@@ -1,0 +1,52 @@
+{
+  "experiment": "E20 -- on-target evaluation of the deployed classifier",
+  "seed": 20260813,
+  "delta": 0.3,
+  "artifact": "mnv2_full_int8_160.tflite",
+  "artifact_sha256": "521aae7441a53ee195b54007b1932c3b89a90d4df39b4da6aebc0938de103903",
+  "input_bytes": 76800,
+  "input_quant": {
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  },
+  "output_quant": {
+    "scale": 0.00390625,
+    "zero_point": -128,
+    "levels": 256,
+    "max_score": 0.99609375
+  },
+  "n_inferences": 66,
+  "n_unique_rows": 65,
+  "arms": {
+    "B_ceiling": 5,
+    "B_edge": 5,
+    "B_gap": 5,
+    "M_miss": 14,
+    "U_unbiased": 36,
+    "A_anchor": 1
+  },
+  "preprocessing_gate": {
+    "rows": 65,
+    "mismatches": 0,
+    "reference": "int8_target_inference.csv out_int8 (E19, BUILTIN_REF)"
+  },
+  "manifest_sha256": "3ece7ac5368e45f104e6090f96cc3bb0201ab533c1d74acbea53b8b6a3cbe282",
+  "e8_pinned_reference": {
+    "0": {
+      "out_int8": -86,
+      "in_fnv1a": "01658DC5"
+    },
+    "1": {
+      "out_int8": -117,
+      "in_fnv1a": "BE6F59C5"
+    },
+    "2": {
+      "out_int8": -117,
+      "in_fnv1a": "BA3CF61F"
+    },
+    "3": {
+      "out_int8": -122,
+      "in_fnv1a": "F38D8C09"
+    }
+  }
+}

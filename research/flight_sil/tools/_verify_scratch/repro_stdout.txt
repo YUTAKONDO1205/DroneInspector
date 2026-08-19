@@ -1,0 +1,75 @@
+wrote _flight_sil/tools/_verify_scratch/repro/flight_params.json
+wrote _flight_sil/tools/_verify_scratch/repro/flight_params.manifest.json
+study total lines = 4347 (expected 4347)
+model SHA-256 asserted = True (ac3081953737b07ed351c61b93a5268460ea3c7bb2f862ea5538bd8d10ea2e5c)
+parameters = 78
+tag histogram = {'ASSUMED': 26, 'DATASHEET': 2, 'DERIVED': 49, 'SIB': 1}
+citations by file = {'_supplementary/drone_deployment/01_power_and_energy_budget.md': 2, '_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md': 13, '_supplementary/drone_deployment/03_control_and_reobservation_loop_design.md': 63}
+conflicts = 10 (8 disclosed by the study, 2 found here)
+out-of-enum tags recorded = 2
+line citations verified by read-back = 114
+
+SELF-CHECKS (51): tolerance-tested 48, expected-to-differ 3
+  [PASS             ] S_w = px_w * pitch                                   recomputed=0.00384 study=0.00384 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] W = d_s*S_w/f                                        recomputed=0.8 study=0.8 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] H = d_s*S_h/f                                        recomputed=0.5 study=0.5 delta=+1.110e-16 rel=2.22e-16
+  [PASS             ] GSD_227 = H/227                                      recomputed=0.00220264317 study=0.002203 delta=-3.568e-07 rel=1.62e-04  <- study prints 2.203e-3; exact is 2.20264e-3
+  [PASS             ] GSD_native = W/1280                                  recomputed=0.000625 study=0.000625 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] GSD_160 = H/160                                      recomputed=0.003125 study=0.003125 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] smear budget = GSD/t_exp                             recomputed=0.2203 study=0.2203 delta=+0.000e+00 rel=0.00e+00  <- 03:212 prints 0.2203 m/s
+  [PASS             ] v_res = GSD/t_exp/2 (50/50 split)                    recomputed=0.110132159 study=0.110132 delta=+1.586e-07 rel=1.44e-06
+  [PASS             ] omega_res = v_res/d_s                                recomputed=0.146842667 study=0.1468 delta=+4.267e-05 rel=2.91e-04  <- 03:213 prints 0.1468 from the rounded 0.1101
+  [PASS             ] v_1 = a_dec*tau_v                                    recomputed=0.3 study=0.3 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] t_dec = (v-v_1)/a_dec                                recomputed=0.3 study=0.3 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] t_settle = tau_v*ln(v_1/v_res)                       recomputed=0.300630848 study=0.30063 delta=+8.485e-07 rel=2.82e-06
+  [PASS             ] x_stop = (v^2-v_1^2)/(2a)+tau_v(v_1-v_res)           recomputed=0.1919604 study=0.19196 delta=+4.000e-07 rel=2.08e-06
+  [PASS             ] t_acc = v/a_acc                                      recomputed=0.6 study=0.6 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] x_acc = v^2/(2 a_acc)                                recomputed=0.18 study=0.18 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] t_cap = t_exp + t_read                               recomputed=0.03 study=0.03 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] t_exp_pass_1px = GSD/v                               recomputed=0.00367166667 study=0.00367 delta=+1.667e-06 rel=4.54e-04
+  [PASS             ] t_q = 15*227^2/(0.5*4e8)                             recomputed=0.003864675 study=0.003865 delta=-3.250e-07 rel=8.41e-05
+  [PASS             ] tau_M7 = sum of its six components                   recomputed=0.633565 study=0.633556 delta=+9.000e-06 rel=1.42e-05  <- component sum vs the printed 0.633556 s
+  [PASS             ] tau_NPU = sum of its six components                  recomputed=0.057435 study=0.057431 delta=+4.000e-06 rel=6.96e-05  <- component sum vs the printed 0.057431 s
+  [PASS             ] T_obs_M7 = t_illum + tau_M7                          recomputed=0.833556 study=0.833556 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] T_obs_NPU_composition = t_illum + tau_NPU            recomputed=0.257431 study=0.2574 delta=+3.100e-05 rel=1.20e-04  <- study prints only 0.2574 s for the NPU class
+  [PASS             ] M = (t_dec+t_settle-x_stop/v)+(t_acc-x_acc/v)        recomputed=0.580696667 study=0.5807 delta=-3.333e-06 rel=5.74e-06
+  [PASS             ] T_reobs_1_M7 = M + T_obs_M7                          recomputed=1.414256 study=1.414 delta=+2.560e-04 rel=1.81e-04
+  [PASS             ] T_reobs_1_NPU = M + T_obs_NPU                        recomputed=0.8381 study=0.838 delta=+1.000e-04 rel=1.19e-04
+  [PASS             ] T_reobs_2_M7 = M + 2*T_obs_M7                        recomputed=2.247812 study=2.248 delta=-1.880e-04 rel=8.36e-05
+  [PASS             ] T_reobs_2_NPU = M + 2*(t_illum+tau_NPU)              recomputed=1.095562 study=1.096 delta=-4.380e-04 rel=4.00e-04  <- composed from t_illum + tau_NPU = 0.257431 s, not from the 4-sig-fig 0.2574 s printed at 03:368; using the printed value the delta is -5.0e-4
+  [PASS             ] d_b_M7 = v*tau_M7 + x_stop                           recomputed=0.5720936 study=0.572094 delta=-4.000e-07 rel=6.99e-07
+  [PASS             ] d_b_NPU = v*tau_NPU + x_stop                         recomputed=0.2264186 study=0.226419 delta=-4.000e-07 rel=1.77e-06
+  [PASS             ] t_back_M7 = 2 sqrt(d_b/a_b)                          recomputed=2.13933448 study=2.13933 delta=+4.476e-06 rel=2.09e-06
+  [PASS             ] t_back_NPU = 2 sqrt(d_b/a_b)                         recomputed=1.34586478 study=1.34587 delta=-5.222e-06 rel=3.88e-06
+  [PASS             ] T_reobs_back_R2_M7 = (5.76120-0.95349) + T_obs_M7    recomputed=5.641266 study=5.641 delta=+2.660e-04 rel=4.72e-05  <- composed from the unrounded 03:451-452 operands (4.80771 s), not from the 3-decimal 4.808 s printed at 03:453; using the printed value the delta is +5.6e-4
+  [PASS             ] T_reobs_back_R1_M7 printed vs its own operands       recomputed=4.80771 study=4.808 delta=-2.900e-04 rel=6.03e-05  <- 03:453 prints 4.808 s for 5.76120 - 0.95349 = 4.80771 s
+  [PASS             ] T_reobs_back_R2_NPU = R1 + T_obs_NPU                 recomputed=3.1194 study=3.119 delta=+4.000e-04 rel=1.28e-04
+  [PASS             ] omega_star = (v - v_jit)/d_s                         recomputed=0.6 study=0.6 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] omega_star_ds0p5 = (v - v_jit)/0.5                   recomputed=0.9 study=0.9 delta=-1.110e-16 rel=1.23e-16
+  [PASS             ] n_obs = 1/Delta                                      recomputed=5 study=5 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] along-bore overlap = (W-Delta)/W                     recomputed=0.75 study=0.75 delta=+1.110e-16 rel=1.48e-16
+  [PASS             ] t_settle_max = 5 tau_v                               recomputed=1.5 study=1.5 delta=+0.000e+00 rel=0.00e+00
+  [DIFFERS-BY-DESIGN] CONFLICT v_jit > v_res (02 jitter exceeds 03 release gate) recomputed=1.36200196 study=1 delta=+3.620e-01 rel=3.62e-01  <- expected to FAIL the tol test by construction: ratio is the conflict
+  [PASS             ] 03:220 pass smear = v*t_exp(10ms)                    recomputed=0.006 study=0.006 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] 02:621 pass smear = v*t_exp(5ms)                     recomputed=0.003 study=0.003 delta=+0.000e+00 rel=0.00e+00  <- 03:221 claims 02 gets 'the same 6.00 mm'; 02 gets 3.00 mm -> transcription error
+  [PASS             ] 02's 6.0 is PIXELS: 3.00mm / 0.5mm-per-px            recomputed=6 study=6 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] u_ret_D1p5 / v_res (03:273 claims 2.72x)             recomputed=2.73399194 study=2.72 delta=+1.399e-02 rel=5.14e-03  <- 03 computes 0.30/0.1101 = 2.72; exact values give 2.734
+  [DIFFERS-BY-DESIGN] omega_star recomputed at 03's v_res instead of 02's v_jit recomputed=0.653157333 study=0.6 delta=+5.316e-02 rel=8.86e-02  <- expected to differ: this is the conflict's numeric consequence
+  [DIFFERS-BY-DESIGN] H at 720 windowed rows (04/05 geometry)              recomputed=0.45 study=0.5 delta=-5.000e-02 rel=1.00e-01  <- expected to differ: 0.45 m vs the 0.500 m 03 assumes
+  [PASS             ] q_min matches quality_calibration.json               recomputed=0.98 study=0.98 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] Eq.(1) L_ref quoted at 03:833 matches frozen artifact recomputed=10.142954 study=10.142954 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] Eq.(1) C_ref quoted at 03:833 matches frozen artifact recomputed=0.019228 study=0.019228 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] q calibration basis is 227x227 (the adopted gate geometry) recomputed=227 study=227 delta=+0.000e+00 rel=0.00e+00
+  [PASS             ] study total line count                               recomputed=4347 study=4347 delta=+0.000e+00 rel=0.00e+00
+
+tolerance-tested self-checks failing = 0
+conflict: t_exp                                                disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:61
+conflict: v_jit vs v_res                                       disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:62
+conflict: pass smear 6.00 mm (cross-file transcription error)  disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:61
+conflict: GSD                                                  disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:55
+conflict: a_dec                                                disclosed_at=_supplementary/drone_deployment/03_control_and_reobservation_loop_design.md:254
+conflict: re-observation cost (accounting basis)               disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:57
+conflict: decision latency (t_det vs tau)                      disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:58
+conflict: d_s                                                  disclosed_at=_supplementary/drone_deployment/02_aerodynamics_and_confined_flight.md:56
+conflict: sensor rows / cross-bore footprint H                 disclosed_at=None
+conflict: t_cap                                                disclosed_at=None
