@@ -99,6 +99,25 @@ DroneInspector/
 - Camera / SDHCI / File ライブラリ
 - `Serial2` 経由の BLE UART 通信
 
+## Quick Start
+
+初見の方向けに、まず動作確認まで進むための最短手順をまとめる。
+
+1. Arduino IDE に `Arduino for Spresense` を導入する
+2. このスケッチで使うライブラリ (`Camera`, `SDHCI`, `TensorFlow Lite for Microcontrollers`) を利用可能な状態にする
+3. Spresense 本体にカメラボードと Multi-IMU Add-on Board を接続し、microSD カードと
+   NUS firmware 書き込み済み BLE1507 を準備する
+4. `DroneInspector.ino` を Arduino IDE で開く
+5. Spresense のボード設定とシリアルポートを選び、スケッチを書き込む
+6. シリアルモニタを開き、storage / camera / IMU / BLE / classifier / evidence / supervisor の
+   初期化ログと、起動時の索引再構築 (`evidence index rebuilt: indexed=... ms=...`) を確認する
+
+補足:
+
+- 変換済みの `src/model/model_data.cpp` / `model_data.h` を同梱しているので、
+  既定構成の動作確認だけなら Python スクリプトの実行は要らない
+- モデルを差し替えたときだけ `model_create.py` で C++ 配列を再生成する
+
 ## ビルド
 
 Arduino IDE で `DroneInspector.ino` を開く。または arduino-cli:
@@ -168,6 +187,25 @@ python tools/replay_supervisor.py /path/to/SD/EV --check-q   # q を計算し直
 - **学習の再現** — チェックポイントと学習マニフェストは同梱していない
 - **原子性の証明** — 316 回の中断掃引は「観測された範囲で損失窓がない」であって証明ではない
 - **分類器の実機入力経路** — 未実装。有効にしない限りすべての観測が人へ回る
+
+## モデル変換フロー
+
+`uav_model.py` に Colab ベースの MobileNetV2 学習フローが入っている。
+学習からファームウェア組み込みまでの流れ:
+
+1. `uav_model.py` で学習し、`.tflite` を出力する
+2. リポジトリ直下に `crack_classifier_mobilenetv2.tflite` として配置する
+3. C++ 配列を再生成する
+
+```bash
+python model_create.py
+```
+
+出力先は `src/model/` である。Arduino のビルダは `src/` 以下しかコンパイルしないので、
+ここ以外に置くと生成しても一度もビルドに入らない。
+
+`mdoel_create.py` は typo ではなく、古い参照や手元スクリプトとの互換のために残している
+エイリアスで、内部では `model_create.py` を呼び出す。
 
 ## 今後の課題
 
