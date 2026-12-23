@@ -103,6 +103,10 @@ Sony Spresense CXD5602 上で走らせた測定用スケッチ。製品ファー
 - `tools/deployment_inference.py` — 配備フォーマットでの再生。δ ごとの m_min もここ
 - `tools/joint_policy.py` — ゲートと棄却マージンの合成、risk–coverage
 - `tools/sram_frontier.py` — SRAM 制約と成果物サイズの関係
+- `tools/recalibrate_threshold.py` — 完全整数版の出力で m_min を選び直す。
+  選定 500 枚 / 評価 500 枚に 200 回分割し、分割の件数は評価側だけで数える
+- `tools/count_from_raw.py` — 損傷ありの受理件数 (完全整数版は集計済みの差分を加算) と、
+  隣の区画の画像で判定された区画数を数え直す
 - `results/` — 上記の出力。`quality_calibration.json` の値がファームウェアの
   `src/core/config.h` に入っている凍結パラメータそのもの
 
