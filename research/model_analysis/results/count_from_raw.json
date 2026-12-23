@@ -1,0 +1,46 @@
+{
+ "replay": {
+  "delta_030": {
+   "decisions": 33111,
+   "changed": 1379,
+   "accepted_damage_base": 4241,
+   "accepted_damage_int8": 4180
+  },
+  "delta_050": {
+   "decisions": 33111,
+   "changed": 12259,
+   "accepted_damage_base": 3888,
+   "accepted_damage_int8": 0
+  }
+ },
+ "reobservation": {
+  "FIXED_0.60": {
+   "sections": 1000,
+   "damaged": 500,
+   "escalated": 45,
+   "elapsed_s": 1431.0,
+   "reobserved_sections": 396,
+   "reobserved_with_zero_overlap": 396,
+   "judged_on_neighbour": 395,
+   "accepted_on_neighbour": 350,
+   "accepted_as_damaged": 643,
+   "accepted_as_damaged_but_undamaged": 167,
+   "accepted_as_undamaged_but_damaged": 20,
+   "overlap": 0.0
+  },
+  "FIXED_0.30": {
+   "sections": 1000,
+   "damaged": 500,
+   "escalated": 94,
+   "elapsed_s": 2092.2,
+   "reobserved_sections": 317,
+   "reobserved_with_zero_overlap": 0,
+   "judged_on_neighbour": 0,
+   "accepted_on_neighbour": 0,
+   "accepted_as_damaged": 486,
+   "accepted_as_damaged_but_undamaged": 1,
+   "accepted_as_undamaged_but_damaged": 0,
+   "overlap": 0.5060202247235948
+  }
+ }
+}

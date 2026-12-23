@@ -35,12 +35,18 @@ checkpoint gives TP/FP/FN/TN = 500/2/0/498 at delta 0.30 and
 
 ## Reproducibility limitation
 
-The checkpoint binary, original training program (`uav_model.py`), training
-filename manifest, initialization record, epoch log, and checkpoint-selection
-record are not present in this research package.  Consequently, the package
-cannot independently establish that the reconstructed test filenames were
-unseen during training, nor can it reproduce training from scratch.  It does
-support:
+The checkpoint binary, training filename manifest, initialization record, epoch
+log, and checkpoint-selection record are not present in this repository.  The
+training program is present: `uav_model.py` at the repository root uses the split
+procedure described above and saves a checkpoint under the same file name.
+
+Re-running that split on 2026-12-23 (file names `00001.jpg` to `10000.jpg` in
+each class) places all 1,000 reported evaluation files in the test partition,
+with 0 in train and 0 in validation.  This is a file-level result: patches cut
+from one source photograph can still fall on both sides.  No surviving record
+shows that the reported checkpoint was trained on that split.  Consequently, the
+repository cannot independently establish that the evaluation files were unseen
+during training, nor can it reproduce the reported checkpoint.  It does support:
 
 1. numerical/statistical replay from the stored score tables;
 2. image-to-score replay when the user supplies the hash-matching checkpoint;
