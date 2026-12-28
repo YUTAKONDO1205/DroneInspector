@@ -1,0 +1,8 @@
+A2_MobileNetV2_s0_f BUILTIN 枚数 100 完全一致 37 差の最大(刻み) 27 上限に達した枚数 13 14
+A2_MobileNetV2_s0_f REF 枚数 100 完全一致 34 差の最大(刻み) 26 上限に達した枚数 15 14
+A1_MobileNetV2_s0_f BUILTIN 枚数 100 完全一致 97 差の最大(刻み) 2 上限に達した枚数 50 50
+A1_MobileNetV2_s0_f REF 枚数 100 完全一致 98 差の最大(刻み) 12 上限に達した枚数 50 50
+A1_MobileNet_s0_f BUILTIN 枚数 100 完全一致 97 差の最大(刻み) 30 上限に達した枚数 49 49
+A1_MobileNet_s0_f REF 枚数 100 完全一致 97 差の最大(刻み) 30 上限に達した枚数 49 49
+A1_EfficientNetB0_s0_f BUILTIN 枚数 100 完全一致 93 差の最大(刻み) 62 上限に達した枚数 48 47
+A1_EfficientNetB0_s0_f REF 枚数 100 完全一致 91 差の最大(刻み) 68 上限に達した枚数 48 47
