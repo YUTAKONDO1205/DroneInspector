@@ -1,4 +1,4 @@
-"""実験Aの集計. 閾値の選び方 pick() は note_build/recalibrate_threshold.py と同じ.
+"""実験Aの集計. 閾値の選び方 pick() は research/model_analysis/tools/recalibrate_threshold.py と同じ.
 選定用と評価用は gt (A1は画像, A2は写真) の単位で半分に分け, 200回くり返す."""
 import sys, json, glob, re
 from pathlib import Path

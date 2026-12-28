@@ -1,4 +1,5 @@
-"""XNNPACK と標準の整数演算で, 整数版の出力がどれだけ違うかを一部の画像で測る."""
+"""XNNPACK と標準の整数演算で, 整数版の出力がどれだけ違うかを一部の画像で測る.
+使い方: python check_runtime.py <作業フォルダ>/exp/ea <作業フォルダ>/exp <モデル名 例 A1_MobileNet_s0_f> <枚数>"""
 import sys, os; os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"; import numpy as np, tensorflow as tf; from pathlib import Path
 EA, SDX, tag, n = Path(sys.argv[1]), sys.argv[2], sys.argv[3], int(sys.argv[4]); X = np.load(f"{SDX}/{tag.split('_')[0]}/Xt.npy", mmap_mode="r"); ix = np.linspace(0, len(X) - 1, n).astype(int); q = np.load(EA / f"{tag}.npz")["I8_q"][ix]; R = tf.lite.experimental.OpResolverType
 for name, r in (("BUILTIN", R.BUILTIN_WITHOUT_DEFAULT_DELEGATES), ("REF", R.BUILTIN_REF)):

@@ -1,6 +1,6 @@
 """実験Aの集計. 閾値の選び方 pick() は research/model_analysis/tools/recalibrate_threshold.py と同じ.
 選定用と評価用は gt (A1は画像, A2は写真) の単位で半分に分け, 200回くり返す.
-使い方: python ea_analyze.py ../note_exp_20261224/results/float_scores <出力フォルダ>"""
+使い方: python ea_analyze.py ../../note_exp_20261224/results/float_scores <出力フォルダ>"""
 import sys, json, glob, re
 from pathlib import Path
 import numpy as np, pandas as pd

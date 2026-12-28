@@ -1,4 +1,5 @@
-"""find_far_pairs.py で調べていない残りの対 (学習用どうし, 試験用どうしで, 番号が4以上離れたもの) を同じ規則で調べる. 分割を「同じ壁のまとまり」単位で作り直すため."""
+"""find_far_pairs.py で調べていない残りの対 (学習用どうし, 試験用どうしで, 番号が4以上離れたもの) を同じ規則で調べる. 分割を「同じ壁のまとまり」単位で作り直すため.
+使い方: python find_rest_pairs.py <SegCODEBRIM> <results/superseded_split/manifest_A2.csv> <出力 csv> <何番目> <いくつに分けるか>"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np, pandas as pd; from reg import *; cv2.setNumThreads(1)
 R, A2, out = Path(sys.argv[1]), sys.argv[2], sys.argv[3]; part, parts = int(sys.argv[4]), int(sys.argv[5])

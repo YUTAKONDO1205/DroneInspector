@@ -1,4 +1,5 @@
-"""番号が4以上離れた写真のうち, 学習用 x 試験用の対に同じ壁面が写っていないかを調べる (find_pairs.py と同じ規則. 画像の対応づけだけ)."""
+"""番号が4以上離れた写真のうち, 学習用 x 試験用の対に同じ壁面が写っていないかを調べる (find_pairs.py と同じ規則. 画像の対応づけだけ).
+使い方: python find_far_pairs.py <SegCODEBRIM> <results/superseded_split/manifest_A2.csv> <出力 csv> <何番目> <いくつに分けるか>"""
 import sys, time; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np, pandas as pd; from reg import *; cv2.setNumThreads(1)
 R, A2, out = Path(sys.argv[1]), sys.argv[2], sys.argv[3]; part, parts = int(sys.argv[4]), int(sys.argv[5])

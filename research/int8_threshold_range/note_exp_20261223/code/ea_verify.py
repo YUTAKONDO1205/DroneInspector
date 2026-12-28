@@ -1,5 +1,5 @@
 """ea_analyze.py とは別に書いた検算. 乱数も別 (seed 7). δ = 0.50, 棄権の上限 6.2%. 余裕の下限は「選定側で31番目に小さい余裕の次」を並べ替えだけで求める.
-使い方: python ea_verify.py ../note_exp_20261224/results/float_scores <出力フォルダ>"""
+使い方: python ea_verify.py ../../note_exp_20261224/results/float_scores <出力フォルダ>"""
 import sys, json, numpy as np, pandas as pd; from pathlib import Path
 EA, OUT = Path(sys.argv[1]), Path(sys.argv[2]); cl = pd.read_csv(Path(__file__).resolve().parent.parent / "results" / "photo_clusters.csv"); ph = cl.photo.to_numpy(); cl = cl.set_index("photo").cluster; out = []; OUT.mkdir(parents=True, exist_ok=True)
 for f in sorted(EA.glob("*_f.npz")) + sorted(EA.glob("A1L*_h.npz")):

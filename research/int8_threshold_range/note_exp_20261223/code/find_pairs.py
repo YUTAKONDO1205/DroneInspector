@@ -1,4 +1,5 @@
-"""別々に撮られた2枚の写真に同じ壁面が写っている対を, SIFT と射影変換で探す (画像の対応づけだけ. 分類器も検査も使わない)."""
+"""別々に撮られた2枚の写真に同じ壁面が写っている対を, SIFT と射影変換で探す (画像の対応づけだけ. 分類器も検査も使わない).
+使い方: python find_pairs.py <SegCODEBRIM> <出力 csv> <何番目> <いくつに分けるか>"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np, pandas as pd; from reg import *; from concurrent.futures import ThreadPoolExecutor; cv2.setNumThreads(1)
 R, out, part, parts = Path(sys.argv[1]), sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); names = sorted(p.stem for p in (R / "images").glob("*.png")); num = {n: int(photo(n).split("_")[1]) for n in names}

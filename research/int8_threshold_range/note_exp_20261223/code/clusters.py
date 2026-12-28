@@ -1,4 +1,4 @@
-"""同じ壁でつながる写真のまとまりを作る (変更の記録 17). 引数: 対応づけの csv のフォルダ. 出力: results/wall_pairs_all.csv (本物と見なした対), results/photo_clusters.csv."""
+"""同じ壁でつながる写真のまとまりを作る (変更の記録 17). 引数: 対応づけの csv (find_far_pairs.py が far_*.csv, find_rest_pairs.py が rest_*.csv の名前で書いたもの) のフォルダ, SegCODEBRIM の images フォルダ. 出力: results/wall_pairs_all.csv (本物と見なした対), results/photo_clusters.csv."""
 import sys, re, glob; from pathlib import Path; import numpy as np, pandas as pd
 F = Path(sys.argv[1]); RES = Path(__file__).parent.parent / "results"; ph = lambda n: re.sub(r"_\d+_\d+$", "", n)
 d = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(str(F / "far_*.csv")) + glob.glob(str(F / "rest_*.csv")))]); d["near"] = False
